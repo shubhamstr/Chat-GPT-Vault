@@ -2,9 +2,10 @@ import type { ManifestV3Export } from "@crxjs/vite-plugin";
 
 const manifest: ManifestV3Export = {
     manifest_version: 3,
-    name: "ChatGPT Vault",
+    name: "__MSG_extensionName__",
     version: "0.0.2",
-    description: "Manage chats in ChatGPT like a pro",
+    description: "__MSG_extensionDescription__",
+    default_locale: "en",
 
     permissions: ["storage", "contextMenus"],
 
