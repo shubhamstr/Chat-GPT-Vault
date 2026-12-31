@@ -100,6 +100,14 @@ export function initSavedStateSync(): void {
     });
 }
 
+export function removeInjectedButtons(): void {
+    document.querySelectorAll(".chatgpt-workspace-btn-container").forEach((el) => el.remove());
+    document.querySelectorAll("[data-cw-injected]").forEach((el) => {
+        el.removeAttribute("data-cw-injected");
+    });
+    trackedButtons.clear();
+}
+
 export function injectWorkspaceButtons(messageEl: HTMLElement, options: InjectOptions = {}) {
     const keyEl = options.keyEl ?? messageEl;
     const existing = injectedContainers.get(keyEl);

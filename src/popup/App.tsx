@@ -13,6 +13,9 @@ import {
     deletePrompt,
     savePrompt,
     onVaultChanged,
+    getExtensionEnabled,
+    setExtensionEnabled,
+    onExtensionEnabledChanged,
 } from "../services/storage";
 import { copyText } from "../services/clipboard";
 import { computeContentHash, extractTemplateVariables } from "../services/templates";
@@ -91,6 +94,7 @@ export default function App() {
     const [selectedTag, setSelectedTag] = useState<string | null>(null);
     const [sortBy, setSortBy] = useState<SortOption>("pinned-newest");
     const [loading, setLoading] = useState(true);
+    const [enabled, setEnabled] = useState(true);
     const [isChatGptTab, setIsChatGptTab] = useState(false);
     const [showDataModal, setShowDataModal] = useState(false);
     const [variablePrompt, setVariablePrompt] = useState<{
@@ -142,15 +146,22 @@ export default function App() {
             }
         }
         void initLoad();
+        void getExtensionEnabled().then((state) => {
+            if (!cancelled) setEnabled(state);
+        });
         void getActiveChatGptTab().then((t) => {
             if (!cancelled) setIsChatGptTab(Boolean(t));
         });
         const unsub = onVaultChanged(() => {
             void initLoad();
         });
+        const unsubEnabled = onExtensionEnabledChanged((state) => {
+            if (!cancelled) setEnabled(state);
+        });
         return () => {
             cancelled = true;
             unsub();
+            unsubEnabled();
             if (noticeTimerRef.current) clearTimeout(noticeTimerRef.current);
         };
     }, []);
@@ -279,6 +290,21 @@ export default function App() {
         }
     };
 
+    const handleToggleEnabled = async () => {
+        const next = !enabled;
+        try {
+            await setExtensionEnabled(next);
+            setEnabled(next);
+            notify(
+                next ? "ChatGPT Vault enabled on ChatGPT" : "ChatGPT Vault paused on ChatGPT",
+                next ? "success" : "info"
+            );
+        } catch (err) {
+            console.error("Failed to toggle extension state:", err);
+            notify("Failed to update extension state", "error");
+        }
+    };
+
     const handleSaveFullThread = async () => {
         const activeTab = await getActiveChatGptTab();
         if (!activeTab?.id) {
@@ -341,7 +367,7 @@ export default function App() {
         <div className="dashboard-container">
             <header className="dashboard-header">
                 <div className="brand">
-                    <span className="brand-icon">⚡</span>
+                    <span className={`brand-icon ${enabled ? "" : "brand-icon--disabled"}`}>⚡</span>
                     <h1 className="brand-title">ChatGPT Vault</h1>
                     <span className="version">v{version}</span>
                 </div>
@@ -369,8 +395,34 @@ export default function App() {
                             <line x1="12" y1="3" x2="12" y2="15"></line>
                         </svg>
                     </button>
+                    <button
+                        type="button"
+                        className={`header-btn header-btn--icon ${enabled ? "header-btn--toggle-on" : "header-btn--toggle-off"}`}
+                        onClick={() => void handleToggleEnabled()}
+                        aria-pressed={enabled}
+                        aria-label={enabled ? "Disable ChatGPT Vault on ChatGPT" : "Enable ChatGPT Vault on ChatGPT"}
+                        title={enabled ? "Enabled — click to disable on ChatGPT" : "Disabled — click to enable on ChatGPT"}
+                    >
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                            <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
+                            <line x1="12" y1="2" x2="12" y2="12"></line>
+                        </svg>
+                    </button>
                 </div>
             </header>
+
+            {!enabled && (
+                <div className="paused-banner" role="status">
+                    <span>Paused on ChatGPT — page buttons &amp; shortcut are hidden.</span>
+                    <button
+                        type="button"
+                        className="paused-banner-btn"
+                        onClick={() => void handleToggleEnabled()}
+                    >
+                        Enable
+                    </button>
+                </div>
+            )}
 
             <nav className="tabs">
                 <button

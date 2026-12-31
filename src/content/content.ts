@@ -1,11 +1,22 @@
-import { handleSaveFullThread, initSavedStateSync, injectWorkspaceButtons } from "./injectButtons";
+import {
+    handleSaveFullThread,
+    initSavedStateSync,
+    injectWorkspaceButtons,
+    removeInjectedButtons,
+} from "./injectButtons";
 import { insertTextIntoComposer } from "./chatExtractor";
 import { getActionBarRole, getMessageRoot, LEGACY_MESSAGE_SELECTOR } from "./domHelpers";
-import { initCommandPalette, openCommandPalette } from "./commandPalette";
+import {
+    destroyCommandPalette,
+    initCommandPalette,
+    openCommandPalette,
+} from "./commandPalette";
+import { getExtensionEnabled, onExtensionEnabledChanged } from "../services/storage";
 import { showToast } from "../utils/toast";
 import type { ExtensionMessage, ExtensionResponse } from "../types";
 
 const STYLE_ID = "chatgpt-workspace-content-styles";
+let isEnabled = false;
 
 function injectStyles() {
     if (document.getElementById(STYLE_ID)) return;
@@ -91,6 +102,8 @@ function injectStyles() {
 }
 
 function scanAndInject() {
+    if (!isEnabled) return;
+
     // 1. Legacy ChatGPT DOM ([data-message-author-role])
     const legacyMessages = document.querySelectorAll(LEGACY_MESSAGE_SELECTOR);
     legacyMessages.forEach((msg) => {
@@ -197,18 +210,28 @@ function registerMessageListener() {
     );
 }
 
-function init() {
-    if (!document.body) return;
-
+function enablePageFeatures() {
+    isEnabled = true;
     injectStyles();
     initSavedStateSync();
     initCommandPalette();
-    registerMessageListener();
     scanAndInject();
+}
+
+function disablePageFeatures() {
+    isEnabled = false;
+    removeInjectedButtons();
+    destroyCommandPalette();
+}
+
+function init() {
+    if (!document.body) return;
+
+    registerMessageListener();
 
     let scanScheduled = false;
     const scheduleScan = () => {
-        if (scanScheduled) return;
+        if (!isEnabled || scanScheduled) return;
         scanScheduled = true;
         requestAnimationFrame(() => {
             scanScheduled = false;
@@ -217,6 +240,7 @@ function init() {
     };
 
     const observer = new MutationObserver((mutations) => {
+        if (!isEnabled) return;
         let shouldScan = false;
         for (const mutation of mutations) {
             if (mutation.type === "attributes") {
@@ -247,6 +271,22 @@ function init() {
             "data-transcript-key",
             "data-talvt-turn-state",
         ],
+    });
+
+    void getExtensionEnabled().then((enabled) => {
+        if (enabled) {
+            enablePageFeatures();
+        } else {
+            disablePageFeatures();
+        }
+    });
+
+    onExtensionEnabledChanged((enabled) => {
+        if (enabled) {
+            enablePageFeatures();
+        } else {
+            disablePageFeatures();
+        }
     });
 }
 

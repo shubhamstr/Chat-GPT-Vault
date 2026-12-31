@@ -209,6 +209,39 @@ export async function importVaultData(
     };
 }
 
+export const EXTENSION_ENABLED_KEY = "extensionEnabled";
+
+export async function getExtensionEnabled(): Promise<boolean> {
+    if (!isStorageAvailable()) return true;
+    const result = await chrome.storage.local.get(EXTENSION_ENABLED_KEY);
+    return result[EXTENSION_ENABLED_KEY] !== false;
+}
+
+export async function setExtensionEnabled(enabled: boolean): Promise<void> {
+    assertStorage();
+    await chrome.storage.local.set({ [EXTENSION_ENABLED_KEY]: enabled });
+}
+
+export function onExtensionEnabledChanged(callback: (enabled: boolean) => void): () => void {
+    if (
+        typeof chrome === "undefined" ||
+        typeof chrome.storage === "undefined" ||
+        typeof chrome.storage.onChanged === "undefined"
+    ) {
+        return () => {};
+    }
+    const listener = (
+        changes: Record<string, chrome.storage.StorageChange>,
+        areaName: string
+    ) => {
+        if (areaName === "local" && EXTENSION_ENABLED_KEY in changes) {
+            callback(changes[EXTENSION_ENABLED_KEY].newValue !== false);
+        }
+    };
+    chrome.storage.onChanged.addListener(listener);
+    return () => chrome.storage.onChanged.removeListener(listener);
+}
+
 export function onVaultChanged(callback: () => void): () => void {
     if (
         typeof chrome === "undefined" ||

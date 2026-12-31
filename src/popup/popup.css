@@ -85,6 +85,12 @@ body {
 
 .brand-icon {
     font-size: 18px;
+    transition: filter 0.2s, opacity 0.2s;
+}
+
+.brand-icon--disabled {
+    filter: grayscale(1);
+    opacity: 0.45;
 }
 
 .brand-title {
@@ -139,6 +145,47 @@ body {
     border-color: var(--accent);
     color: var(--accent);
     background: var(--accent-light);
+}
+
+.header-btn--toggle-on {
+    border-color: rgba(16, 163, 127, 0.45);
+    color: var(--accent);
+    background: var(--accent-light);
+}
+
+.header-btn--toggle-off {
+    color: var(--text-muted);
+    background: var(--bg-secondary);
+    opacity: 0.85;
+}
+
+.paused-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 7px 16px;
+    background: rgba(107, 114, 128, 0.12);
+    border-bottom: 1px solid var(--border-color);
+    font-size: 11px;
+    color: var(--text-secondary);
+}
+
+.paused-banner-btn {
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #ffffff;
+    border-radius: var(--radius-sm);
+    padding: 3px 9px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.15s;
+}
+
+.paused-banner-btn:hover {
+    background: var(--accent-hover);
 }
 
 /* Tabs switcher */

@@ -307,6 +307,8 @@ let allPrompts: PromptItem[] = [];
 let filteredPrompts: PromptItem[] = [];
 let activeIndex = 0;
 let initialized = false;
+let keydownHandler: ((e: KeyboardEvent) => void) | null = null;
+let unsubscribeVault: (() => void) | null = null;
 
 function sortPrompts(prompts: PromptItem[]): PromptItem[] {
     return [...prompts].sort((a, b) => {
@@ -637,7 +639,7 @@ export function initCommandPalette() {
     injectPaletteStyles();
     injectFabTrigger();
 
-    document.addEventListener("keydown", (e) => {
+    keydownHandler = (e: KeyboardEvent) => {
         const isToggleShortcut =
             (e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "k";
         if (isToggleShortcut) {
@@ -651,9 +653,10 @@ export function initCommandPalette() {
         } else if (e.key === "Escape" && overlayEl) {
             closeCommandPalette();
         }
-    });
+    };
+    document.addEventListener("keydown", keydownHandler);
 
-    onVaultChanged(() => {
+    unsubscribeVault = onVaultChanged(() => {
         // If palette is currently open, no abrupt rerender; next open refreshes
         void getPrompts()
             .then((prompts) => {
@@ -661,4 +664,18 @@ export function initCommandPalette() {
             })
             .catch(() => {});
     });
+}
+
+export function destroyCommandPalette() {
+    closeCommandPalette();
+    document.querySelectorAll(`.${FAB_CLASS}`).forEach((el) => el.remove());
+    if (keydownHandler) {
+        document.removeEventListener("keydown", keydownHandler);
+        keydownHandler = null;
+    }
+    if (unsubscribeVault) {
+        unsubscribeVault();
+        unsubscribeVault = null;
+    }
+    initialized = false;
 }
