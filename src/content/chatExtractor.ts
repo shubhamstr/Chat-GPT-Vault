@@ -1,25 +1,25 @@
 import { htmlToMarkdown } from "../services/markdown";
 
-export function extractMessageText(messageEl: HTMLElement): string {
-    // If it's an assistant message, try to extract specifically from the .markdown block
-    // to bypass ChatGPT's own native action buttons (thumbs up, copy, read-aloud etc.)
-    const markdownContainer = messageEl.querySelector(".markdown") as HTMLElement;
-    if (markdownContainer) {
-        const clone = markdownContainer.cloneNode(true) as HTMLElement;
-        const injected = clone.querySelectorAll(".chatgpt-workspace-btn-container");
-        injected.forEach((el) => el.remove());
-        return clone.innerText || clone.textContent || "";
-    }
+const EXCLUDED_SELECTORS = [
+    ".chatgpt-workspace-btn-container",
+    '[data-markdown-copy="exclude"]',
+    ".turn-action-controls",
+    "[data-conversation-role]",
+    ".sr-only",
+].join(", ");
 
-    // Otherwise, clone the whole message block and remove our injected elements
-    const clone = messageEl.cloneNode(true) as HTMLElement;
-    const injected = clone.querySelectorAll(".chatgpt-workspace-btn-container");
-    injected.forEach((el) => el.remove());
-    return clone.innerText || clone.textContent || "";
+export function extractMessageText(messageEl: HTMLElement): string {
+    // If it's a legacy assistant message, prefer .markdown to bypass native chrome
+    const markdownContainer = messageEl.querySelector(".markdown") as HTMLElement | null;
+    const source = markdownContainer ?? messageEl;
+
+    const clone = source.cloneNode(true) as HTMLElement;
+    clone.querySelectorAll(EXCLUDED_SELECTORS).forEach((el) => el.remove());
+    return (clone.innerText || clone.textContent || "").trim();
 }
 
 export function extractMessageMarkdown(messageEl: HTMLElement): string {
-    const markdownContainer = messageEl.querySelector(".markdown") as HTMLElement;
+    const markdownContainer = messageEl.querySelector(".markdown") as HTMLElement | null;
     if (markdownContainer) {
         return htmlToMarkdown(markdownContainer);
     }

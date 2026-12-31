@@ -120,29 +120,29 @@ function injectStyles() {
         }
 
         /* Light mode support */
-        html:not(.dark) .cw-toast {
+        html:not(.dark):not([data-theme="dark"]):not([style*="color-scheme: dark"]) .cw-toast {
             background: rgba(255, 255, 255, 0.98);
             color: #1f2937;
             border: 1px solid rgba(0, 0, 0, 0.12);
             box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
         }
-        html:not(.dark) .cw-toast-input {
+        html:not(.dark):not([data-theme="dark"]):not([style*="color-scheme: dark"]) .cw-toast-input {
             background: rgba(0, 0, 0, 0.05);
             border: 1px solid rgba(0, 0, 0, 0.12);
             color: #1f2937;
         }
-        html:not(.dark) .cw-toast-input:focus {
+        html:not(.dark):not([data-theme="dark"]):not([style*="color-scheme: dark"]) .cw-toast-input:focus {
             border-color: #10a37f;
             background: rgba(0, 0, 0, 0.08);
         }
-        html:not(.dark) .cw-toast-label {
+        html:not(.dark):not([data-theme="dark"]):not([style*="color-scheme: dark"]) .cw-toast-label {
             color: #6b7280;
         }
-        html:not(.dark) .cw-toast-btn-secondary {
+        html:not(.dark):not([data-theme="dark"]):not([style*="color-scheme: dark"]) .cw-toast-btn-secondary {
             background: rgba(0, 0, 0, 0.05);
             color: #4b5563;
         }
-        html:not(.dark) .cw-toast-btn-secondary:hover {
+        html:not(.dark):not([data-theme="dark"]):not([style*="color-scheme: dark"]) .cw-toast-btn-secondary:hover {
             background: rgba(0, 0, 0, 0.08);
         }
     `;

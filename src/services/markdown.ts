@@ -17,8 +17,14 @@ function convertNodeToMarkdown(node: Node): string {
     const element = node as HTMLElement;
     const tagName = element.tagName.toUpperCase();
 
-    // Skip our own injected action buttons container
-    if (element.classList.contains("chatgpt-workspace-btn-container")) {
+    // Skip injected action buttons and ChatGPT UI chrome / screen-reader headers
+    if (
+        element.classList.contains("chatgpt-workspace-btn-container") ||
+        element.classList.contains("turn-action-controls") ||
+        element.classList.contains("sr-only") ||
+        element.getAttribute("data-markdown-copy") === "exclude" ||
+        element.hasAttribute("data-conversation-role")
+    ) {
         return "";
     }
 
