@@ -6,7 +6,7 @@ const manifest: ManifestV3Export = {
     version: "0.0.2",
     description: "Manage chats in ChatGPT like a pro",
 
-    permissions: ["storage"],
+    permissions: ["storage", "contextMenus"],
 
     host_permissions: [
         "https://chatgpt.com/*"

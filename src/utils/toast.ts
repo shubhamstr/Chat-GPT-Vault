@@ -7,8 +7,17 @@ interface ToastOptions {
     onSave?: (title: string, tags: string[]) => void;
 }
 
-// Inject styling once
 const STYLE_ID = "chatgpt-workspace-toast-styles";
+
+function escapeHtml(value: string): string {
+    return value
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+}
+
 function injectStyles() {
     if (document.getElementById(STYLE_ID)) return;
 
@@ -24,12 +33,14 @@ function injectStyles() {
             flex-direction: column;
             gap: 12px;
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            pointer-events: none;
         }
         .cw-toast {
-            background: rgba(32, 33, 35, 0.95);
+            pointer-events: auto;
+            background: rgba(32, 33, 35, 0.96);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.12);
             color: #f1f1f1;
             padding: 16px;
             border-radius: 12px;
@@ -37,11 +48,11 @@ function injectStyles() {
             display: flex;
             flex-direction: column;
             gap: 12px;
-            min-width: 320px;
+            min-width: 300px;
             max-width: 380px;
             opacity: 0;
             transform: translateY(-20px) scale(0.95);
-            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
         }
         .cw-toast.show {
             opacity: 1;
@@ -119,7 +130,6 @@ function injectStyles() {
             background: rgba(255, 255, 255, 0.15);
         }
 
-        /* Light mode support */
         html:not(.dark):not([data-theme="dark"]):not([style*="color-scheme: dark"]) .cw-toast {
             background: rgba(255, 255, 255, 0.98);
             color: #1f2937;
@@ -154,7 +164,6 @@ export function showToast(message: string, options: ToastOptions = {}) {
 
     injectStyles();
 
-    // Find or create container
     let container = document.querySelector(".cw-toast-container");
     if (!container) {
         container = document.createElement("div");
@@ -167,8 +176,8 @@ export function showToast(message: string, options: ToastOptions = {}) {
 
     const {
         type = "success",
-        duration = 3500,
         interactive = false,
+        duration = interactive ? 8000 : 3500,
         defaultTitle = "",
         defaultTags = [],
         onSave,
@@ -178,11 +187,10 @@ export function showToast(message: string, options: ToastOptions = {}) {
     if (type === "success") icon = "✅";
     if (type === "error") icon = "❌";
 
-    // Setup basic content
     let htmlContent = `
         <div class="cw-toast-header">
             <span>${icon}</span>
-            <span>${message}</span>
+            <span>${escapeHtml(message)}</span>
         </div>
     `;
 
@@ -191,15 +199,15 @@ export function showToast(message: string, options: ToastOptions = {}) {
             <div class="cw-toast-body">
                 <div class="cw-toast-input-group">
                     <label class="cw-toast-label">Title</label>
-                    <input type="text" class="cw-toast-input cw-title-input" value="${defaultTitle.replace(/"/g, "&quot;")}">
+                    <input type="text" class="cw-toast-input cw-title-input" value="${escapeHtml(defaultTitle)}">
                 </div>
                 <div class="cw-toast-input-group">
                     <label class="cw-toast-label">Tags (comma separated)</label>
-                    <input type="text" class="cw-toast-input cw-tags-input" value="${defaultTags.join(", ")}" placeholder="e.g. tutorial, python">
+                    <input type="text" class="cw-toast-input cw-tags-input" value="${escapeHtml(defaultTags.join(", "))}" placeholder="e.g. tutorial, python">
                 </div>
                 <div class="cw-toast-actions">
-                    <button class="cw-toast-btn-secondary cw-close-btn">Dismiss</button>
-                    <button class="cw-toast-btn cw-save-btn">Done</button>
+                    <button type="button" class="cw-toast-btn-secondary cw-close-btn">Dismiss</button>
+                    <button type="button" class="cw-toast-btn cw-save-btn">Done</button>
                 </div>
             </div>
         `;
@@ -208,19 +216,38 @@ export function showToast(message: string, options: ToastOptions = {}) {
     toast.innerHTML = htmlContent;
     container.appendChild(toast);
 
-    // Trigger animation
     setTimeout(() => toast.classList.add("show"), 10);
 
     let fadeTimer: ReturnType<typeof setTimeout> | null = null;
+    let dismissed = false;
 
     const dismiss = () => {
+        if (dismissed) return;
+        dismissed = true;
+        if (fadeTimer) {
+            clearTimeout(fadeTimer);
+            fadeTimer = null;
+        }
         toast.classList.remove("show");
-        toast.addEventListener("transitionend", () => {
-            toast.remove();
-            if (container && container.childNodes.length === 0) {
-                container.remove();
+        toast.addEventListener(
+            "transitionend",
+            () => {
+                toast.remove();
+                if (container && container.childNodes.length === 0) {
+                    container.remove();
+                }
+            },
+            { once: true }
+        );
+        // Safety cleanup if transition doesn't fire
+        setTimeout(() => {
+            if (toast.isConnected) {
+                toast.remove();
+                if (container && container.childNodes.length === 0) {
+                    container.remove();
+                }
             }
-        });
+        }, 400);
     };
 
     if (interactive && onSave) {
@@ -231,10 +258,14 @@ export function showToast(message: string, options: ToastOptions = {}) {
 
         const handleSave = () => {
             const finalTitle = titleInput.value.trim() || defaultTitle || "Untitled";
-            const tagsList = tagsInput.value
-                .split(",")
-                .map((t) => t.trim())
-                .filter((t) => t.length > 0);
+            const tagsList = Array.from(
+                new Set(
+                    tagsInput.value
+                        .split(",")
+                        .map((t) => t.trim())
+                        .filter((t) => t.length > 0)
+                )
+            );
             onSave(finalTitle, tagsList);
             dismiss();
         };
@@ -242,24 +273,22 @@ export function showToast(message: string, options: ToastOptions = {}) {
         saveBtn.addEventListener("click", handleSave);
         closeBtn.addEventListener("click", dismiss);
 
-        // Save on Enter
-        titleInput.addEventListener("keydown", (e) => {
-            if (e.key === "Enter") handleSave();
-        });
-        tagsInput.addEventListener("keydown", (e) => {
-            if (e.key === "Enter") handleSave();
-        });
+        const onKeyDown = (e: KeyboardEvent) => {
+            if (e.key === "Enter") {
+                e.preventDefault();
+                handleSave();
+            } else if (e.key === "Escape") {
+                dismiss();
+            }
+        };
+        titleInput.addEventListener("keydown", onKeyDown);
+        tagsInput.addEventListener("keydown", onKeyDown);
 
-        // Set longer auto-dismiss duration for interactive, but let it auto-save default values if untouched
-        fadeTimer = setTimeout(() => {
-            handleSave();
-        }, duration || 8000);
+        fadeTimer = setTimeout(dismiss, duration);
     } else {
-        // Auto-dismiss for standard notification toasts
         fadeTimer = setTimeout(dismiss, duration);
     }
 
-    // Pause timer on hover
     toast.addEventListener("mouseenter", () => {
         if (fadeTimer) {
             clearTimeout(fadeTimer);
@@ -268,8 +297,8 @@ export function showToast(message: string, options: ToastOptions = {}) {
     });
 
     toast.addEventListener("mouseleave", () => {
-        if (!fadeTimer && !interactive) {
-            fadeTimer = setTimeout(dismiss, duration);
+        if (!fadeTimer && !dismissed) {
+            fadeTimer = setTimeout(dismiss, interactive ? 4000 : duration);
         }
     });
 }
