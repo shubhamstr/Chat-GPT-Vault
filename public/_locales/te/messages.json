@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "ప్రో లాగా ChatGPT చాట్‌లను నిర్వహించండి"
+  },
+  "untitled": {
+    "message": "శీర్షిక లేనిది"
+  },
+  "cancel": {
+    "message": "రద్దు చేయండి"
+  },
+  "save": {
+    "message": "సేవ్ చేయండి"
+  },
+  "close": {
+    "message": "మూసివేయండి"
+  },
+  "done": {
+    "message": "పూర్తయింది"
+  },
+  "dismiss": {
+    "message": "వదిలేయండి"
+  },
+  "back": {
+    "message": "వెనుకకు"
+  },
+  "copyFailed": {
+    "message": "కాపీ విఫలమైంది"
+  },
+  "copiedToClipboard": {
+    "message": "క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది"
+  },
+  "errorExtensionUpdated": {
+    "message": "ఎక్స్‌టెన్షన్ అప్‌డేట్ చేయబడింది! దయచేసి పేజీని రిఫ్రెష్ చేయండి."
+  },
+  "storageUnavailableError": {
+    "message": "ఎక్స్‌టెన్షన్ స్టోరేజ్ అందుబాటులో లేదు. దయచేసి పేజీని రిఫ్రెష్ చేయండి."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (నిలిపివేయబడింది)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (సక్రియం చేయడానికి chatgpt.com తెరవండి)"
+  },
+  "menuSaveNote": {
+    "message": "ఎంపికను నోట్‌గా సేవ్ చేయండి"
+  },
+  "menuSavePrompt": {
+    "message": "ఎంపికను ప్రాంప్ట్‌గా సేవ్ చేయండి"
+  },
+  "toastSelectionSavedNote": {
+    "message": "ఎంపిక నోట్‌గా సేవ్ చేయబడింది!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "ఎంపిక ప్రాంప్ట్‌గా సేవ్ చేయబడింది!"
+  },
+  "btnSavePrompt": {
+    "message": "ప్రాంప్ట్ సేవ్ చేయండి"
+  },
+  "btnSavedPrompt": {
+    "message": "సేవ్ చేసిన ప్రాంప్ట్"
+  },
+  "btnSaveNote": {
+    "message": "నోట్ సేవ్ చేయండి"
+  },
+  "btnSavedNote": {
+    "message": "సేవ్ చేసిన నోట్"
+  },
+  "btnSavedTitle": {
+    "message": "ఇప్పటికే ChatGPT Vault లో ఉంది — శీర్షిక లేదా ట్యాగ్‌లను సవరించడానికి క్లిక్ చేయండి"
+  },
+  "btnCopy": {
+    "message": "కాపీ"
+  },
+  "btnCopyTitle": {
+    "message": "సాదా వచనాన్ని కాపీ చేయండి"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown కాపీ చేయండి"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "ఫార్మాట్ చేసిన Markdown కాపీ చేయండి"
+  },
+  "toastPromptInserted": {
+    "message": "ప్రాంప్ట్ జోడించబడింది!"
+  },
+  "errorComposerNotFound": {
+    "message": "ChatGPT ఇన్‌పుట్ బాక్స్ కనుగొనబడలేదు."
+  },
+  "toastNoteUpdated": {
+    "message": "నోట్ అప్‌డేట్ చేయబడింది!"
+  },
+  "toastPromptUpdated": {
+    "message": "ప్రాంప్ట్ అప్‌డేట్ చేయబడింది!"
+  },
+  "errorUpdateNote": {
+    "message": "నోట్ అప్‌డేట్ చేయడంలో లోపం"
+  },
+  "errorUpdatePrompt": {
+    "message": "ప్రాంప్ట్ అప్‌డేట్ చేయడంలో లోపం"
+  },
+  "errorEmptyPrompt": {
+    "message": "ఖాళీ ప్రాంప్ట్‌ను సేవ్ చేయలేరు"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "ఇప్పటికే సేవ్ చేయబడింది — శీర్షిక/ట్యాగ్‌లను సవరించండి"
+  },
+  "toastPromptSaved": {
+    "message": "ప్రాంప్ట్ సేవ్ చేయబడింది!"
+  },
+  "errorSavePrompt": {
+    "message": "ప్రాంప్ట్ సేవ్ చేయడంలో లోపం"
+  },
+  "errorEmptyNote": {
+    "message": "ఖాళీ నోట్‌ను సేవ్ చేయలేరు"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "నోట్ Markdown గా సేవ్ చేయబడింది!"
+  },
+  "errorSaveNote": {
+    "message": "నోట్ సేవ్ చేయడంలో లోపం"
+  },
+  "errorNoMessagesFound": {
+    "message": "సేవ్ చేయడానికి సందేశాలు ఏవీ కనుగొనబడలేదు"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "ఈ పేజీలో సందేశాలు ఏవీ కనుగొనబడలేదు."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "థ్రెడ్ ఇప్పటికే సేవ్ చేయబడింది — శీర్షిక/ట్యాగ్‌లను సవరించండి"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 సందేశాలు)"
+  },
+  "threadSavedWithCount": {
+    "message": "థ్రెడ్ సేవ్ చేయబడింది ($1 సందేశాలు)!"
+  },
+  "errorSaveFullThread": {
+    "message": "పూర్తి థ్రెడ్‌ను సేవ్ చేయడంలో లోపం"
+  },
+  "toastCopiedPlain": {
+    "message": "క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది!"
+  },
+  "errorCopyText": {
+    "message": "వచనాన్ని కాపీ చేయడంలో లోపం"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Markdown కాపీ చేయడంలో లోపం"
+  },
+  "toastLabelTitle": {
+    "message": "శీర్షిక"
+  },
+  "toastLabelTags": {
+    "message": "ట్యాగ్‌లు (కామాతో వేరు చేయబడినవి)"
+  },
+  "toastPlaceholderTags": {
+    "message": "ఉదా. ట్యుటోరియల్, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "కంపోజర్ కనుగొనబడలేదు — బదులుగా ప్రాంప్ట్ కాపీ చేయబడింది"
+  },
+  "paletteFillVarsTitle": {
+    "message": "\"$1\" కోసం వేరియబుల్స్ పూరించండి"
+  },
+  "paletteVarPlaceholder": {
+    "message": "$1 కోసం విలువను నమోదు చేయండి..."
+  },
+  "paletteInsertPrompt": {
+    "message": "ప్రాంప్ట్ చేర్చండి"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "శీర్షిక, కంటెంట్ లేదా ట్యాగ్ ద్వారా సేవ్ చేసిన ప్రాంప్ట్‌లను శోధించండి..."
+  },
+  "paletteSaveThread": {
+    "message": "థ్రెడ్ సేవ్ చేయండి"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "మొత్తం సంభాషణను Markdown నోట్‌గా సేవ్ చేయండి"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ నావిగేట్ · Enter చేర్చండి · Esc మూసివేయండి"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "ఇంకా ప్రాంప్ట్‌లు ఏవీ సేవ్ చేయబడలేదు. ChatGPT లోని ఏదైనా సందేశంపై \"ప్రాంప్ట్ సేవ్ చేయండి\" క్లిక్ చేయండి."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "సరిపోలే ప్రాంప్ట్‌లు ఏవీ కనుగొనబడలేదు."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 వేరియబుల్}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 వేరియబుల్స్}}"
+  },
+  "fabLabel": {
+    "message": "ప్రాంప్ట్‌లు"
+  },
+  "fabTitle": {
+    "message": "ChatGPT Vault ప్రాంప్ట్ పికర్ తెరవండి ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "నోట్ తొలగించబడింది"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "నోట్ తొలగించడంలో విఫలమైంది"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "ప్రాంప్ట్ తొలగించబడింది"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "ప్రాంప్ట్ తొలగించడంలో విఫలమైంది"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "నోట్ అప్‌డేట్ చేయడంలో విఫలమైంది"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "ప్రాంప్ట్ అప్‌డేట్ చేయడంలో విఫలమైంది"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "సక్రియ ChatGPT ట్యాబ్ లేదు — బదులుగా ప్రాంప్ట్ కాపీ చేయబడింది"
+  },
+  "popupNoticeInserted": {
+    "message": "ChatGPT లో చేర్చబడింది!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "బదులుగా కాపీ చేయబడింది — నేరుగా చేర్చడానికి ChatGPT ట్యాబ్‌ను రిఫ్రెష్ చేయండి"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "పూరించిన ప్రాంప్ట్ కాపీ చేయబడింది!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT లో ChatGPT Vault సక్రియం చేయబడింది"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT లో ChatGPT Vault పాజ్ చేయబడింది"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "ఎక్స్‌టెన్షన్ స్థితిని అప్‌డేట్ చేయడంలో విఫలమైంది"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "ముందుగా ChatGPT సంభాషణను తెరవండి"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "థ్రెడ్ సేవ్ చేయబడింది!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "ChatGPT ట్యాబ్‌ను రిఫ్రెష్ చేసి మళ్ళీ ప్రయత్నించండి"
+  },
+  "headerSaveThreadTitle": {
+    "message": "మొత్తం ChatGPT సంభాషణను Markdown నోట్‌గా సేవ్ చేయండి"
+  },
+  "headerExportImportTitle": {
+    "message": "వాల్ట్ ఎగుమతి / దిగుమతి (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT లో ChatGPT Vault ను నిలిపివేయండి"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT లో ChatGPT Vault ను సక్రియం చేయండి"
+  },
+  "headerDisableTitle": {
+    "message": "సక్రియం — ChatGPT లో నిలిపివేయడానికి క్లిక్ చేయండి"
+  },
+  "headerEnableTitle": {
+    "message": "నిలిపివేయబడింది — ChatGPT లో సక్రియం చేయడానికి క్లిక్ చేయండి"
+  },
+  "pausedBannerText": {
+    "message": "ChatGPT లో పాజ్ చేయబడింది — పేజీ బటన్లు మరియు షార్ట్‌కట్ దాచబడ్డాయి."
+  },
+  "pausedBannerEnable": {
+    "message": "సక్రియం చేయండి"
+  },
+  "tabNotes": {
+    "message": "నోట్స్"
+  },
+  "tabPrompts": {
+    "message": "ప్రాంప్ట్‌లు"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "శోధించండి..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "నోట్స్, కంటెంట్ లేదా ట్యాగ్‌లను శోధించండి..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "ప్రాంప్ట్‌లు, కంటెంట్ లేదా ట్యాగ్‌లను శోధించండి..."
+  },
+  "searchClearTitle": {
+    "message": "శోధనను క్లియర్ చేయండి"
+  },
+  "sortTitle": {
+    "message": "అంశాలను క్రమబద్ధీకరించండి"
+  },
+  "sortPinnedNewest": {
+    "message": "పిన్ చేసినవి + కొత్తవి"
+  },
+  "sortNewest": {
+    "message": "కొత్తవి"
+  },
+  "sortOldest": {
+    "message": "పాతవి"
+  },
+  "sortTitleAZ": {
+    "message": "శీర్షిక A–Z"
+  },
+  "tagFilterAll": {
+    "message": "అన్నీ"
+  },
+  "loadingVault": {
+    "message": "వాల్ట్ లోడ్ అవుతోంది..."
+  },
+  "itemNoteUpdated": {
+    "message": "నోట్ అప్‌డేట్ చేయబడింది"
+  },
+  "itemPromptUpdated": {
+    "message": "ప్రాంప్ట్ అప్‌డేట్ చేయబడింది"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown క్లిప్‌బోర్డ్‌కు కాపీ చేయబడింది"
+  },
+  "itemUnknownDate": {
+    "message": "తెలియని తేదీ"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "సరిపోలే నోట్స్ ఏవీ కనుగొనబడలేదు"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "సరిపోలే ప్రాంప్ట్‌లు ఏవీ కనుగొనబడలేదు"
+  },
+  "emptyNoNotes": {
+    "message": "ఇంకా నోట్స్ ఏవీ సేవ్ చేయబడలేదు"
+  },
+  "emptyNoPrompts": {
+    "message": "ఇంకా ప్రాంప్ట్‌లు ఏవీ సేవ్ చేయబడలేదు"
+  },
+  "emptyClearFilterHint": {
+    "message": "మీ శోధన లేదా ట్యాగ్ ఫిల్టర్‌ను క్లియర్ చేసి ప్రయత్నించండి."
+  },
+  "emptyNotesHint": {
+    "message": "ChatGPT లోని ఏదైనా అసిస్టెంట్ సమాధానంపై \"నోట్ సేవ్ చేయండి\" క్లిక్ చేయండి."
+  },
+  "emptyPromptsHint": {
+    "message": "ChatGPT లోని ఏదైనా సందేశంపై \"ప్రాంప్ట్ సేవ్ చేయండి\" క్లిక్ చేయండి, లేదా ఎంచుకున్న వచనంపై రైట్-క్లిక్ చేయండి."
+  },
+  "editTitlePlaceholder": {
+    "message": "శీర్షిక"
+  },
+  "editContentPlaceholder": {
+    "message": "కంటెంట్..."
+  },
+  "pinIndicatorTitle": {
+    "message": "పిన్ చేయబడింది"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Markdown గా సేవ్ చేయబడింది"
+  },
+  "badgeVarsTitle": {
+    "message": "టెంప్లేట్ వేరియబుల్స్: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "అడిగినది:"
+  },
+  "showLess": {
+    "message": "తక్కువ చూపించు"
+  },
+  "showMore": {
+    "message": "మరింత చూపించు"
+  },
+  "tagRemoveTitle": {
+    "message": "ట్యాగ్‌ను తీసివేయడానికి క్లిక్ చేయండి"
+  },
+  "tagAddPlaceholder": {
+    "message": "ట్యాగ్(లను) జోడించండి..."
+  },
+  "tagAddButton": {
+    "message": "ట్యాగ్ జోడించండి"
+  },
+  "itemSourceLinkTitle": {
+    "message": "మూల చాట్ తెరవండి"
+  },
+  "itemSourceLinkLabel": {
+    "message": "మూలం"
+  },
+  "itemInsertTitle": {
+    "message": "నేరుగా ChatGPT కంపోజర్‌లో చేర్చండి"
+  },
+  "itemInsertLabel": {
+    "message": "చేర్చండి"
+  },
+  "itemUnpinTitle": {
+    "message": "అన్‌పిన్ చేయండి"
+  },
+  "itemPinTitle": {
+    "message": "పైకి పిన్ చేయండి"
+  },
+  "itemCancelEditTitle": {
+    "message": "సవరణను రద్దు చేయండి"
+  },
+  "itemEditTitle": {
+    "message": "శీర్షిక మరియు కంటెంట్‌ను సవరించండి"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "వేరియబుల్స్ పూరించి కాపీ చేయండి"
+  },
+  "itemCopyTextTitle": {
+    "message": "వచనాన్ని కాపీ చేయండి"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Markdown గా కాపీ చేయండి (మెటాడేటాతో)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md ఫైల్ డౌన్‌లోడ్ చేయబడింది"
+  },
+  "itemExportMdTitle": {
+    "message": ".md ఫైల్‌గా ఎగుమతి చేయండి"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "నోట్ తొలగించండి"
+  },
+  "itemDeletePromptTitle": {
+    "message": "ప్రాంప్ట్ తొలగించండి"
+  },
+  "varModalTitle": {
+    "message": "టెంప్లేట్ వేరియబుల్స్ పూరించండి"
+  },
+  "varModalPlaceholder": {
+    "message": "$1 నమోదు చేయండి..."
+  },
+  "varModalPreview": {
+    "message": "ప్రివ్యూ"
+  },
+  "varModalInsertBtn": {
+    "message": "ChatGPT లో చేర్చండి"
+  },
+  "varModalCopyBtn": {
+    "message": "పూరించిన ప్రాంప్ట్ కాపీ చేయండి"
+  },
+  "dataModalTitle": {
+    "message": "వాల్ట్ ఎగుమతి / దిగుమతి"
+  },
+  "dataModalExportLabel": {
+    "message": "ఎగుమతి ($1 నోట్స్, $2 ప్రాంప్ట్‌లు)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON బ్యాకప్ ఎగుమతి చేయండి"
+  },
+  "dataModalExportMdBtn": {
+    "message": "అన్నీ ఎగుమతి చేయండి (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON బ్యాకప్ దిగుమతి చేయండి"
+  },
+  "dataModalImportMerge": {
+    "message": "విలీనం చేయండి (ఉన్నవి ఉంచండి)"
+  },
+  "dataModalImportReplace": {
+    "message": "అన్నీ భర్తీ చేయండి"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "JSON ఫైల్ ఎంచుకోండి..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 నోట్స్ & $2 ప్రాంప్ట్‌లు JSON గా ఎగుమతి చేయబడ్డాయి."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON ఎగుమతి విఫలమైంది."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 నోట్స్ & $2 ప్రాంప్ట్‌లు Markdown గా ఎగుమతి చేయబడ్డాయి."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdown ఎగుమతి విఫలమైంది."
+  },
+  "dataModalMergedStatus": {
+    "message": "విలీనం చేయబడింది! వాల్ట్‌లో ఇప్పుడు $1 నోట్స్ & $2 ప్రాంప్ట్‌లు ఉన్నాయి."
+  },
+  "dataModalReplacedStatus": {
+    "message": "భర్తీ చేయబడింది! $1 నోట్స్ & $2 ప్రాంప్ట్‌లు దిగుమతి చేయబడ్డాయి."
+  },
+  "dataModalImportFailed": {
+    "message": "బ్యాకప్ ఫైల్ దిగుమతి విఫలమైంది."
+  },
+  "errorInvalidBackupObject": {
+    "message": "చెల్లని బ్యాకప్ ఫైల్: ఒక JSON ఆబ్జెక్ట్ ఆశించబడింది."
+  },
+  "errorEmptyBackup": {
+    "message": "బ్యాకప్ ఫైల్‌లో చెల్లుబాటు అయ్యే నోట్స్ లేదా ప్రాంప్ట్‌లు లేవు."
   }
 }

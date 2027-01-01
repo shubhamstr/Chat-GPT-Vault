@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "أدِر محادثاتك في ChatGPT باحترافية"
+  },
+  "untitled": {
+    "message": "بدون عنوان"
+  },
+  "cancel": {
+    "message": "إلغاء"
+  },
+  "save": {
+    "message": "حفظ"
+  },
+  "close": {
+    "message": "إغلاق"
+  },
+  "done": {
+    "message": "تم"
+  },
+  "dismiss": {
+    "message": "تجاهل"
+  },
+  "back": {
+    "message": "رجوع"
+  },
+  "copyFailed": {
+    "message": "فشل النسخ"
+  },
+  "copiedToClipboard": {
+    "message": "تم النسخ إلى الحافظة"
+  },
+  "errorExtensionUpdated": {
+    "message": "تم تحديث الإضافة! يُرجى تحديث الصفحة."
+  },
+  "storageUnavailableError": {
+    "message": "مساحة تخزين الإضافة غير متاحة. يُرجى تحديث الصفحة."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (معطّل)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (افتح chatgpt.com للتفعيل)"
+  },
+  "menuSaveNote": {
+    "message": "حفظ التحديد كملاحظة"
+  },
+  "menuSavePrompt": {
+    "message": "حفظ التحديد كمطالبة"
+  },
+  "toastSelectionSavedNote": {
+    "message": "تم حفظ التحديد كملاحظة!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "تم حفظ التحديد كمطالبة!"
+  },
+  "btnSavePrompt": {
+    "message": "حفظ المطالبة"
+  },
+  "btnSavedPrompt": {
+    "message": "مطالبة محفوظة"
+  },
+  "btnSaveNote": {
+    "message": "حفظ الملاحظة"
+  },
+  "btnSavedNote": {
+    "message": "ملاحظة محفوظة"
+  },
+  "btnSavedTitle": {
+    "message": "موجود بالفعل في ChatGPT Vault — انقر لتعديل العنوان أو الوسوم"
+  },
+  "btnCopy": {
+    "message": "نسخ"
+  },
+  "btnCopyTitle": {
+    "message": "نسخ نص عادي"
+  },
+  "btnCopyMarkdown": {
+    "message": "نسخ Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "نسخ Markdown منسّق"
+  },
+  "toastPromptInserted": {
+    "message": "تم إدراج المطالبة!"
+  },
+  "errorComposerNotFound": {
+    "message": "تعذّر العثور على مربع إدخال ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "تم تحديث الملاحظة!"
+  },
+  "toastPromptUpdated": {
+    "message": "تم تحديث المطالبة!"
+  },
+  "errorUpdateNote": {
+    "message": "خطأ في تحديث الملاحظة"
+  },
+  "errorUpdatePrompt": {
+    "message": "خطأ في تحديث المطالبة"
+  },
+  "errorEmptyPrompt": {
+    "message": "لا يمكن حفظ مطالبة فارغة"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "محفوظ بالفعل — عدّل العنوان/الوسوم"
+  },
+  "toastPromptSaved": {
+    "message": "تم حفظ المطالبة!"
+  },
+  "errorSavePrompt": {
+    "message": "خطأ في حفظ المطالبة"
+  },
+  "errorEmptyNote": {
+    "message": "لا يمكن حفظ ملاحظة فارغة"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "تم حفظ الملاحظة بصيغة Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "خطأ في حفظ الملاحظة"
+  },
+  "errorNoMessagesFound": {
+    "message": "لم يتم العثور على رسائل لحفظها"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "لم يتم العثور على رسائل في هذه الصفحة."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "المحادثة محفوظة بالفعل — عدّل العنوان/الوسوم"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 رسالة)"
+  },
+  "threadSavedWithCount": {
+    "message": "تم حفظ المحادثة ($1 رسالة)!"
+  },
+  "errorSaveFullThread": {
+    "message": "خطأ في حفظ المحادثة بالكامل"
+  },
+  "toastCopiedPlain": {
+    "message": "تم النسخ إلى الحافظة!"
+  },
+  "errorCopyText": {
+    "message": "خطأ في نسخ النص"
+  },
+  "toastCopiedMarkdown": {
+    "message": "تم نسخ Markdown إلى الحافظة!"
+  },
+  "errorCopyMarkdown": {
+    "message": "خطأ في نسخ Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "العنوان"
+  },
+  "toastLabelTags": {
+    "message": "الوسوم (مفصولة بفواصل)"
+  },
+  "toastPlaceholderTags": {
+    "message": "مثال: شرح، python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "لم يتم العثور على حقل الإدخال — تم نسخ المطالبة بدلاً من ذلك"
+  },
+  "paletteFillVarsTitle": {
+    "message": "تعبئة المتغيرات لـ \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "أدخل قيمة $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "إدراج المطالبة"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "ابحث في المطالبات المحفوظة بالعنوان أو المحتوى أو الوسم..."
+  },
+  "paletteSaveThread": {
+    "message": "حفظ المحادثة"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "حفظ المحادثة بالكامل كملاحظة Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ تنقّل · Enter إدراج · Esc إغلاق"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "لا توجد مطالبات محفوظة بعد. انقر على \"حفظ المطالبة\" في أي رسالة داخل ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "لم يتم العثور على مطالبات مطابقة."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 متغير}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 متغيرات}}"
+  },
+  "fabLabel": {
+    "message": "المطالبات"
+  },
+  "fabTitle": {
+    "message": "فتح منتقي مطالبات ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "تم حذف الملاحظة"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "فشل حذف الملاحظة"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "تم حذف المطالبة"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "فشل حذف المطالبة"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "فشل تحديث الملاحظة"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "فشل تحديث المطالبة"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "لا توجد علامة تبويب نشطة لـ ChatGPT — تم نسخ المطالبة بدلاً من ذلك"
+  },
+  "popupNoticeInserted": {
+    "message": "تم الإدراج في ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "تم النسخ بدلاً من ذلك — حدّث علامة تبويب ChatGPT للإدراج مباشرةً"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "تم نسخ المطالبة المعبّأة!"
+  },
+  "popupNoticeEnabled": {
+    "message": "تم تفعيل ChatGPT Vault على ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "تم إيقاف ChatGPT Vault مؤقتًا على ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "فشل تحديث حالة الإضافة"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "افتح محادثة ChatGPT أولاً"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "تم حفظ المحادثة!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "حدّث علامة تبويب ChatGPT وحاول مجددًا"
+  },
+  "headerSaveThreadTitle": {
+    "message": "حفظ محادثة ChatGPT بالكامل كملاحظة Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "تصدير / استيراد الخزنة (JSON وMarkdown)"
+  },
+  "headerDisableAria": {
+    "message": "تعطيل ChatGPT Vault على ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "تفعيل ChatGPT Vault على ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "مفعّل — انقر للتعطيل على ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "معطّل — انقر للتفعيل على ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "متوقف مؤقتًا على ChatGPT — أزرار الصفحة والاختصار مخفية."
+  },
+  "pausedBannerEnable": {
+    "message": "تفعيل"
+  },
+  "tabNotes": {
+    "message": "الملاحظات"
+  },
+  "tabPrompts": {
+    "message": "المطالبات"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "بحث..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "ابحث في الملاحظات أو المحتوى أو الوسوم..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "ابحث في المطالبات أو المحتوى أو الوسوم..."
+  },
+  "searchClearTitle": {
+    "message": "مسح البحث"
+  },
+  "sortTitle": {
+    "message": "ترتيب العناصر"
+  },
+  "sortPinnedNewest": {
+    "message": "المثبّتة + الأحدث"
+  },
+  "sortNewest": {
+    "message": "الأحدث"
+  },
+  "sortOldest": {
+    "message": "الأقدم"
+  },
+  "sortTitleAZ": {
+    "message": "العنوان أ–ي"
+  },
+  "tagFilterAll": {
+    "message": "الكل"
+  },
+  "loadingVault": {
+    "message": "جارٍ تحميل الخزنة..."
+  },
+  "itemNoteUpdated": {
+    "message": "تم تحديث الملاحظة"
+  },
+  "itemPromptUpdated": {
+    "message": "تم تحديث المطالبة"
+  },
+  "itemCopiedMarkdown": {
+    "message": "تم نسخ Markdown إلى الحافظة"
+  },
+  "itemUnknownDate": {
+    "message": "تاريخ غير معروف"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "لم يتم العثور على ملاحظات مطابقة"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "لم يتم العثور على مطالبات مطابقة"
+  },
+  "emptyNoNotes": {
+    "message": "لا توجد ملاحظات محفوظة بعد"
+  },
+  "emptyNoPrompts": {
+    "message": "لا توجد مطالبات محفوظة بعد"
+  },
+  "emptyClearFilterHint": {
+    "message": "جرّب مسح البحث أو فلتر الوسوم."
+  },
+  "emptyNotesHint": {
+    "message": "انقر على \"حفظ الملاحظة\" في أي رد للمساعد داخل ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "انقر على \"حفظ المطالبة\" في أي رسالة داخل ChatGPT، أو انقر بزر الفأرة الأيمن على النص المحدد."
+  },
+  "editTitlePlaceholder": {
+    "message": "العنوان"
+  },
+  "editContentPlaceholder": {
+    "message": "المحتوى..."
+  },
+  "pinIndicatorTitle": {
+    "message": "مثبّت"
+  },
+  "badgeMarkdownTitle": {
+    "message": "محفوظ بصيغة Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "متغيرات القالب: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "السؤال:"
+  },
+  "showLess": {
+    "message": "عرض أقل"
+  },
+  "showMore": {
+    "message": "عرض المزيد"
+  },
+  "tagRemoveTitle": {
+    "message": "انقر لإزالة الوسم"
+  },
+  "tagAddPlaceholder": {
+    "message": "أضف وسمًا أو أكثر..."
+  },
+  "tagAddButton": {
+    "message": "إضافة وسم"
+  },
+  "itemSourceLinkTitle": {
+    "message": "فتح المحادثة المصدر"
+  },
+  "itemSourceLinkLabel": {
+    "message": "المصدر"
+  },
+  "itemInsertTitle": {
+    "message": "إدراج مباشرةً في حقل إدخال ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "إدراج"
+  },
+  "itemUnpinTitle": {
+    "message": "إلغاء التثبيت"
+  },
+  "itemPinTitle": {
+    "message": "تثبيت في الأعلى"
+  },
+  "itemCancelEditTitle": {
+    "message": "إلغاء التعديل"
+  },
+  "itemEditTitle": {
+    "message": "تعديل العنوان والمحتوى"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "تعبئة المتغيرات والنسخ"
+  },
+  "itemCopyTextTitle": {
+    "message": "نسخ النص"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "نسخ بصيغة Markdown (مع البيانات الوصفية)"
+  },
+  "itemDownloadedMd": {
+    "message": "تم تنزيل ملف .md"
+  },
+  "itemExportMdTitle": {
+    "message": "تصدير كملف .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "حذف الملاحظة"
+  },
+  "itemDeletePromptTitle": {
+    "message": "حذف المطالبة"
+  },
+  "varModalTitle": {
+    "message": "تعبئة متغيرات القالب"
+  },
+  "varModalPlaceholder": {
+    "message": "أدخل $1..."
+  },
+  "varModalPreview": {
+    "message": "معاينة"
+  },
+  "varModalInsertBtn": {
+    "message": "إدراج في ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "نسخ المطالبة المعبّأة"
+  },
+  "dataModalTitle": {
+    "message": "تصدير / استيراد الخزنة"
+  },
+  "dataModalExportLabel": {
+    "message": "تصدير ($1 ملاحظة، $2 مطالبة)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "تصدير نسخة احتياطية JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "تصدير الكل (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "استيراد نسخة احتياطية JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "دمج (الاحتفاظ بالموجود)"
+  },
+  "dataModalImportReplace": {
+    "message": "استبدال الكل"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "اختيار ملف JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "تم تصدير $1 ملاحظة و$2 مطالبة بصيغة JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "فشل تصدير JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "تم تصدير $1 ملاحظة و$2 مطالبة بصيغة Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "فشل تصدير Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "تم الدمج! تحتوي الخزنة الآن على $1 ملاحظة و$2 مطالبة."
+  },
+  "dataModalReplacedStatus": {
+    "message": "تم الاستبدال! تم استيراد $1 ملاحظة و$2 مطالبة."
+  },
+  "dataModalImportFailed": {
+    "message": "فشل استيراد ملف النسخة الاحتياطية."
+  },
+  "errorInvalidBackupObject": {
+    "message": "ملف نسخة احتياطية غير صالح: يُتوقّع كائن JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "لا يحتوي ملف النسخة الاحتياطية على ملاحظات أو مطالبات صالحة."
   }
 }

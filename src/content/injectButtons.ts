@@ -14,6 +14,7 @@ import { copyText, copyMarkdown } from "../services/clipboard";
 import { conversationToMarkdown, generateMarkdown } from "../services/markdown";
 import { computeContentHash } from "../services/templates";
 import { showToast } from "../utils/toast";
+import { t } from "../utils/i18n";
 import type { ExtensionResponse, NoteItem, PromptItem, SavedItem, VaultKind } from "../types";
 
 // SVGs for buttons
@@ -43,12 +44,12 @@ let savedPromptHashes = new Map<string, PromptItem>();
 let syncInitialized = false;
 
 function setButtonSavedState(btn: HTMLButtonElement, kind: VaultKind, isSaved: boolean) {
-    const label = kind === "prompt" ? "Save Prompt" : "Save Note";
-    const savedLabel = kind === "prompt" ? "Saved Prompt" : "Saved Note";
+    const label = kind === "prompt" ? t("btnSavePrompt") : t("btnSaveNote");
+    const savedLabel = kind === "prompt" ? t("btnSavedPrompt") : t("btnSavedNote");
     if (isSaved) {
         btn.classList.add("chatgpt-workspace-btn--saved");
         btn.innerHTML = `${CHECK_ICON}<span>${savedLabel}</span>`;
-        btn.title = "Already in ChatGPT Vault — click to edit title or tags";
+        btn.title = t("btnSavedTitle");
     } else {
         btn.classList.remove("chatgpt-workspace-btn--saved");
         btn.innerHTML = `${SAVE_ICON}<span>${label}</span>`;
@@ -149,16 +150,16 @@ export function injectWorkspaceButtons(messageEl: HTMLElement, options: InjectOp
         const copyBtn = document.createElement("button");
         copyBtn.type = "button";
         copyBtn.className = "chatgpt-workspace-btn";
-        copyBtn.innerHTML = `${COPY_ICON}<span>Copy</span>`;
-        copyBtn.title = "Copy plain text";
+        copyBtn.innerHTML = `${COPY_ICON}<span>${t("btnCopy")}</span>`;
+        copyBtn.title = t("btnCopyTitle");
         copyBtn.addEventListener("click", () => handleCopyText(messageEl));
         container.appendChild(copyBtn);
 
         const copyMDBtn = document.createElement("button");
         copyMDBtn.type = "button";
         copyMDBtn.className = "chatgpt-workspace-btn";
-        copyMDBtn.innerHTML = `${MARKDOWN_ICON}<span>Copy Markdown</span>`;
-        copyMDBtn.title = "Copy formatted Markdown";
+        copyMDBtn.innerHTML = `${MARKDOWN_ICON}<span>${t("btnCopyMarkdown")}</span>`;
+        copyMDBtn.title = t("btnCopyMarkdownTitle");
         copyMDBtn.addEventListener("click", () => handleCopyMarkdown(messageEl));
         container.appendChild(copyMDBtn);
     }
@@ -182,7 +183,7 @@ function getDefaultTitle(content: string): string {
         .trim()
         .replace(/\s+/g, " ");
     if (cleanStr.length <= 42) {
-        return cleanStr || "Untitled";
+        return cleanStr || t("untitled");
     }
     return cleanStr.substring(0, 39) + "...";
 }
@@ -190,14 +191,15 @@ function getDefaultTitle(content: string): string {
 function getFriendlyErrorMessage(err: unknown, fallback: string): string {
     const errMsg = err instanceof Error ? err.message : String(err);
     if (errMsg.includes("storage is unavailable") || errMsg.includes("Extension context invalidated")) {
-        return "Extension updated! Please refresh the page.";
+        return t("errorExtensionUpdated");
     }
     return fallback;
 }
 
 function openEditToast(kind: VaultKind, item: SavedItem, message: string) {
     const saveFn = kind === "note" ? saveNote : savePrompt;
-    const label = kind === "note" ? "Note" : "Prompt";
+    const updatedMsg = kind === "note" ? t("toastNoteUpdated") : t("toastPromptUpdated");
+    const updateErrMsg = kind === "note" ? t("errorUpdateNote") : t("errorUpdatePrompt");
     showToast(message, {
         type: "success",
         interactive: true,
@@ -213,10 +215,10 @@ function openEditToast(kind: VaultKind, item: SavedItem, message: string) {
                     updatedAt: new Date().toISOString(),
                 };
                 await saveFn(updated);
-                showToast(`${label} updated!`, { type: "success", duration: 1500 });
+                showToast(updatedMsg, { type: "success", duration: 1500 });
             } catch (err) {
                 console.error(`Failed to update ${kind}:`, err);
-                showToast(getFriendlyErrorMessage(err, `Error updating ${kind}`), { type: "error" });
+                showToast(getFriendlyErrorMessage(err, updateErrMsg), { type: "error" });
             }
         },
     });
@@ -226,14 +228,14 @@ async function handleSavePrompt(messageEl: HTMLElement, btn: HTMLButtonElement) 
     try {
         const text = extractMessageText(messageEl);
         if (!text) {
-            showToast("Cannot save empty prompt", { type: "error" });
+            showToast(t("errorEmptyPrompt"), { type: "error" });
             return;
         }
 
         const hash = computeContentHash(text);
         const existing = savedPromptHashes.get(hash);
         if (existing) {
-            openEditToast("prompt", existing, "Already saved — edit title/tags");
+            openEditToast("prompt", existing, t("toastAlreadySavedEdit"));
             return;
         }
 
@@ -252,10 +254,10 @@ async function handleSavePrompt(messageEl: HTMLElement, btn: HTMLButtonElement) 
         await savePrompt(promptItem);
         savedPromptHashes.set(hash, promptItem);
         setButtonSavedState(btn, "prompt", true);
-        openEditToast("prompt", promptItem, "Prompt saved!");
+        openEditToast("prompt", promptItem, t("toastPromptSaved"));
     } catch (err) {
         console.error("Failed to save prompt:", err);
-        showToast(getFriendlyErrorMessage(err, "Error saving prompt"), { type: "error" });
+        showToast(getFriendlyErrorMessage(err, t("errorSavePrompt")), { type: "error" });
     }
 }
 
@@ -265,7 +267,7 @@ async function handleSaveNote(messageEl: HTMLElement, btn: HTMLButtonElement) {
         const plainText = extractMessageText(messageEl);
         const content = markdown || plainText;
         if (!content) {
-            showToast("Cannot save empty note", { type: "error" });
+            showToast(t("errorEmptyNote"), { type: "error" });
             return;
         }
 
@@ -273,7 +275,7 @@ async function handleSaveNote(messageEl: HTMLElement, btn: HTMLButtonElement) {
         const textHash = computeContentHash(plainText);
         const existing = savedNoteHashes.get(mdHash) ?? savedNoteHashes.get(textHash);
         if (existing) {
-            openEditToast("note", existing, "Already saved — edit title/tags");
+            openEditToast("note", existing, t("toastAlreadySavedEdit"));
             return;
         }
 
@@ -294,10 +296,10 @@ async function handleSaveNote(messageEl: HTMLElement, btn: HTMLButtonElement) {
         await saveNote(noteItem);
         savedNoteHashes.set(mdHash, noteItem);
         setButtonSavedState(btn, "note", true);
-        openEditToast("note", noteItem, "Note saved as Markdown!");
+        openEditToast("note", noteItem, t("toastNoteSavedMarkdown"));
     } catch (err) {
         console.error("Failed to save note:", err);
-        showToast(getFriendlyErrorMessage(err, "Error saving note"), { type: "error" });
+        showToast(getFriendlyErrorMessage(err, t("errorSaveNote")), { type: "error" });
     }
 }
 
@@ -305,21 +307,21 @@ export async function handleSaveFullThread(): Promise<ExtensionResponse> {
     try {
         const { title, url, messages } = extractConversation();
         if (messages.length === 0) {
-            showToast("No messages found to save", { type: "error" });
-            return { ok: false, error: "No messages found on this page." };
+            showToast(t("errorNoMessagesFound"), { type: "error" });
+            return { ok: false, error: t("errorNoMessagesOnPage") };
         }
 
         const markdown = conversationToMarkdown(title, url, messages);
         const hash = computeContentHash(markdown);
         const existing = savedNoteHashes.get(hash);
         if (existing) {
-            openEditToast("note", existing, "Thread already saved — edit title/tags");
+            openEditToast("note", existing, t("toastThreadAlreadySaved"));
             return { ok: true, count: messages.length, title: existing.title };
         }
 
         const noteItem: NoteItem = {
             id: crypto.randomUUID(),
-            title: `${title} (${messages.length} msgs)`,
+            title: t("threadTitleWithCount", [title, String(messages.length)]),
             content: markdown,
             createdAt: new Date().toISOString(),
             chatUrl: url,
@@ -330,11 +332,11 @@ export async function handleSaveFullThread(): Promise<ExtensionResponse> {
 
         await saveNote(noteItem);
         savedNoteHashes.set(hash, noteItem);
-        openEditToast("note", noteItem, `Saved thread (${messages.length} messages)!`);
+        openEditToast("note", noteItem, t("threadSavedWithCount", [String(messages.length)]));
         return { ok: true, count: messages.length, title: noteItem.title };
     } catch (err) {
         console.error("Failed to save thread:", err);
-        const message = getFriendlyErrorMessage(err, "Error saving full thread");
+        const message = getFriendlyErrorMessage(err, t("errorSaveFullThread"));
         showToast(message, { type: "error" });
         return { ok: false, error: message };
     }
@@ -344,10 +346,10 @@ async function handleCopyText(messageEl: HTMLElement) {
     try {
         const text = extractMessageText(messageEl);
         await copyText(text);
-        showToast("Copied to Clipboard!", { type: "success", duration: 2000 });
+        showToast(t("toastCopiedPlain"), { type: "success", duration: 2000 });
     } catch (err) {
         console.error("Failed to copy text:", err);
-        showToast("Error copying text", { type: "error" });
+        showToast(t("errorCopyText"), { type: "error" });
     }
 }
 
@@ -356,9 +358,9 @@ async function handleCopyMarkdown(messageEl: HTMLElement) {
         const rawMarkdown = extractMessageMarkdown(messageEl);
         const formattedMarkdown = generateMarkdown(rawMarkdown);
         await copyMarkdown(formattedMarkdown);
-        showToast("Copied Markdown to Clipboard!", { type: "success", duration: 2000 });
+        showToast(t("toastCopiedMarkdown"), { type: "success", duration: 2000 });
     } catch (err) {
         console.error("Failed to copy markdown:", err);
-        showToast("Error copying markdown", { type: "error" });
+        showToast(t("errorCopyMarkdown"), { type: "error" });
     }
 }

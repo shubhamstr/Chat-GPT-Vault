@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Spravujte chaty v ChatGPT ako profesionál"
+  },
+  "untitled": {
+    "message": "Bez názvu"
+  },
+  "cancel": {
+    "message": "Zrušiť"
+  },
+  "save": {
+    "message": "Uložiť"
+  },
+  "close": {
+    "message": "Zavrieť"
+  },
+  "done": {
+    "message": "Hotovo"
+  },
+  "dismiss": {
+    "message": "Zavrieť"
+  },
+  "back": {
+    "message": "Späť"
+  },
+  "copyFailed": {
+    "message": "Kopírovanie zlyhalo"
+  },
+  "copiedToClipboard": {
+    "message": "Skopírované do schránky"
+  },
+  "errorExtensionUpdated": {
+    "message": "Rozšírenie bolo aktualizované! Obnovte stránku."
+  },
+  "storageUnavailableError": {
+    "message": "Úložisko rozšírenia je nedostupné. Obnovte stránku."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Vypnuté)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Otvorte chatgpt.com pre aktiváciu)"
+  },
+  "menuSaveNote": {
+    "message": "Uložiť výber ako poznámku"
+  },
+  "menuSavePrompt": {
+    "message": "Uložiť výber ako prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Výber uložený ako poznámka!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Výber uložený ako prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Uložiť prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Uložený prompt"
+  },
+  "btnSaveNote": {
+    "message": "Uložiť poznámku"
+  },
+  "btnSavedNote": {
+    "message": "Uložená poznámka"
+  },
+  "btnSavedTitle": {
+    "message": "Už v ChatGPT Vault — kliknutím upravíte názov alebo štítky"
+  },
+  "btnCopy": {
+    "message": "Kopírovať"
+  },
+  "btnCopyTitle": {
+    "message": "Kopírovať čistý text"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopírovať Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopírovať formátovaný Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt vložený!"
+  },
+  "errorComposerNotFound": {
+    "message": "Nepodarilo sa nájsť vstupné pole ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Poznámka aktualizovaná!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt aktualizovaný!"
+  },
+  "errorUpdateNote": {
+    "message": "Chyba pri aktualizácii poznámky"
+  },
+  "errorUpdatePrompt": {
+    "message": "Chyba pri aktualizácii promptu"
+  },
+  "errorEmptyPrompt": {
+    "message": "Prázdny prompt nie je možné uložiť"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Už uložené — upravte názov/štítky"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt uložený!"
+  },
+  "errorSavePrompt": {
+    "message": "Chyba pri ukladaní promptu"
+  },
+  "errorEmptyNote": {
+    "message": "Prázdnu poznámku nie je možné uložiť"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Poznámka uložená ako Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Chyba pri ukladaní poznámky"
+  },
+  "errorNoMessagesFound": {
+    "message": "Nenašli sa žiadne správy na uloženie"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Na tejto stránke sa nenašli žiadne správy."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Konverzácia je už uložená — upravte názov/štítky"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 správ)"
+  },
+  "threadSavedWithCount": {
+    "message": "Konverzácia uložená ($1 správ)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Chyba pri ukladaní celej konverzácie"
+  },
+  "toastCopiedPlain": {
+    "message": "Skopírované do schránky!"
+  },
+  "errorCopyText": {
+    "message": "Chyba pri kopírovaní textu"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown skopírovaný do schránky!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Chyba pri kopírovaní Markdownu"
+  },
+  "toastLabelTitle": {
+    "message": "Názov"
+  },
+  "toastLabelTags": {
+    "message": "Štítky (oddelené čiarkou)"
+  },
+  "toastPlaceholderTags": {
+    "message": "napr. návod, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Vstupné pole sa nenašlo — prompt bol skopírovaný"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Vyplniť premenné pre \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Zadajte hodnotu pre $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Vložiť prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Hľadať uložené prompty podľa názvu, obsahu alebo štítku..."
+  },
+  "paletteSaveThread": {
+    "message": "Uložiť konverzáciu"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Uložiť celú konverzáciu ako poznámku Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigácia · Enter Vložiť · Esc Zavrieť"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Zatiaľ žiadne uložené prompty. Kliknite na \"Uložiť prompt\" pri ľubovoľnej správe v ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Nenašli sa žiadne zodpovedajúce prompty."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 prem.}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 prem.}}"
+  },
+  "fabLabel": {
+    "message": "Prompty"
+  },
+  "fabTitle": {
+    "message": "Otvoriť výber promptov ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Poznámka odstránená"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Nepodarilo sa odstrániť poznámku"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt odstránený"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Nepodarilo sa odstrániť prompt"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Nepodarilo sa aktualizovať poznámku"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Nepodarilo sa aktualizovať prompt"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Žiadna aktívna karta ChatGPT — prompt bol skopírovaný"
+  },
+  "popupNoticeInserted": {
+    "message": "Vložené do ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Skopírované — obnovte kartu ChatGPT pre priame vloženie"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Vyplnený prompt skopírovaný!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault zapnutý v ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault pozastavený v ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Nepodarilo sa aktualizovať stav rozšírenia"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Najprv otvorte konverzáciu v ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Konverzácia uložená!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Obnovte kartu ChatGPT a skúste to znova"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Uložiť celú konverzáciu ChatGPT ako poznámku Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Export / Import trezora (JSON a Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Vypnúť ChatGPT Vault v ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Zapnúť ChatGPT Vault v ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Zapnuté — kliknutím vypnete v ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Vypnuté — kliknutím zapnete v ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Pozastavené v ChatGPT — tlačidlá na stránke a skratka sú skryté."
+  },
+  "pausedBannerEnable": {
+    "message": "Zapnúť"
+  },
+  "tabNotes": {
+    "message": "Poznámky"
+  },
+  "tabPrompts": {
+    "message": "Prompty"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Hľadať..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Hľadať poznámky, obsah alebo štítky..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Hľadať prompty, obsah alebo štítky..."
+  },
+  "searchClearTitle": {
+    "message": "Vymazať vyhľadávanie"
+  },
+  "sortTitle": {
+    "message": "Zoradiť položky"
+  },
+  "sortPinnedNewest": {
+    "message": "Pripnuté + Nové"
+  },
+  "sortNewest": {
+    "message": "Najnovšie"
+  },
+  "sortOldest": {
+    "message": "Najstaršie"
+  },
+  "sortTitleAZ": {
+    "message": "Názov A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Všetky"
+  },
+  "loadingVault": {
+    "message": "Načítava sa trezor..."
+  },
+  "itemNoteUpdated": {
+    "message": "Poznámka aktualizovaná"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt aktualizovaný"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown skopírovaný do schránky"
+  },
+  "itemUnknownDate": {
+    "message": "Neznámy dátum"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Nenašli sa žiadne zodpovedajúce poznámky"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Nenašli sa žiadne zodpovedajúce prompty"
+  },
+  "emptyNoNotes": {
+    "message": "Zatiaľ nie sú uložené žiadne poznámky"
+  },
+  "emptyNoPrompts": {
+    "message": "Zatiaľ nie sú uložené žiadne prompty"
+  },
+  "emptyClearFilterHint": {
+    "message": "Skúste vymazať vyhľadávanie alebo filter štítkov."
+  },
+  "emptyNotesHint": {
+    "message": "Kliknite na \"Uložiť poznámku\" pri ľubovoľnej odpovedi asistenta v ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Kliknite na \"Uložiť prompt\" pri ľubovoľnej správe v ChatGPT alebo kliknite pravým tlačidlom na vybraný text."
+  },
+  "editTitlePlaceholder": {
+    "message": "Názov"
+  },
+  "editContentPlaceholder": {
+    "message": "Obsah..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Pripnuté"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Uložené ako Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Premenné šablóny: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Otázka:"
+  },
+  "showLess": {
+    "message": "Zobraziť menej"
+  },
+  "showMore": {
+    "message": "Zobraziť viac"
+  },
+  "tagRemoveTitle": {
+    "message": "Kliknutím odstránite štítok"
+  },
+  "tagAddPlaceholder": {
+    "message": "Pridať štítky..."
+  },
+  "tagAddButton": {
+    "message": "Pridať štítok"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Otvoriť zdrojový chat"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Zdroj"
+  },
+  "itemInsertTitle": {
+    "message": "Vložiť priamo do poľa ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Vložiť"
+  },
+  "itemUnpinTitle": {
+    "message": "Odopnúť"
+  },
+  "itemPinTitle": {
+    "message": "Pripnúť navrch"
+  },
+  "itemCancelEditTitle": {
+    "message": "Zrušiť úpravy"
+  },
+  "itemEditTitle": {
+    "message": "Upraviť názov a obsah"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Vyplniť premenné a kopírovať"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopírovať text"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopírovať ako Markdown (s metadátami)"
+  },
+  "itemDownloadedMd": {
+    "message": "Súbor .md stiahnutý"
+  },
+  "itemExportMdTitle": {
+    "message": "Exportovať ako súbor .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Odstrániť poznámku"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Odstrániť prompt"
+  },
+  "varModalTitle": {
+    "message": "Vyplniť premenné šablóny"
+  },
+  "varModalPlaceholder": {
+    "message": "Zadajte $1..."
+  },
+  "varModalPreview": {
+    "message": "Náhľad"
+  },
+  "varModalInsertBtn": {
+    "message": "Vložiť do ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopírovať vyplnený prompt"
+  },
+  "dataModalTitle": {
+    "message": "Export / Import trezora"
+  },
+  "dataModalExportLabel": {
+    "message": "Export ($1 poznámok, $2 promptov)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Exportovať zálohu JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Exportovať všetko (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importovať zálohu JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Zlúčiť (ponechať existujúce)"
+  },
+  "dataModalImportReplace": {
+    "message": "Nahradiť všetko"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Vybrať súbor JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Exportovaných $1 poznámok a $2 promptov ako JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Export do JSON zlyhal."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Exportovaných $1 poznámok a $2 promptov ako Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Export do Markdownu zlyhal."
+  },
+  "dataModalMergedStatus": {
+    "message": "Zlúčené! Trezor teraz obsahuje $1 poznámok a $2 promptov."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Nahradené! Importovaných $1 poznámok a $2 promptov."
+  },
+  "dataModalImportFailed": {
+    "message": "Nepodarilo sa importovať súbor zálohy."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Neplatný súbor zálohy: očakáva sa objekt JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "Súbor zálohy neobsahuje žiadne platné poznámky ani prompty."
   }
 }

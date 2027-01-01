@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "ChatGPT sohbetlerini bir profesyonel gibi yönetin"
+  },
+  "untitled": {
+    "message": "Adsız"
+  },
+  "cancel": {
+    "message": "İptal"
+  },
+  "save": {
+    "message": "Kaydet"
+  },
+  "close": {
+    "message": "Kapat"
+  },
+  "done": {
+    "message": "Bitti"
+  },
+  "dismiss": {
+    "message": "Kapat"
+  },
+  "back": {
+    "message": "Geri"
+  },
+  "copyFailed": {
+    "message": "Kopyalama başarısız"
+  },
+  "copiedToClipboard": {
+    "message": "Panoya kopyalandı"
+  },
+  "errorExtensionUpdated": {
+    "message": "Uzantı güncellendi! Lütfen sayfayı yenileyin."
+  },
+  "storageUnavailableError": {
+    "message": "Uzantı depolaması kullanılamıyor. Lütfen sayfayı yenileyin."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Devre Dışı)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Etkinleştirmek için chatgpt.com'u açın)"
+  },
+  "menuSaveNote": {
+    "message": "Seçimi Not olarak kaydet"
+  },
+  "menuSavePrompt": {
+    "message": "Seçimi İstem olarak kaydet"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Seçim Not olarak kaydedildi!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Seçim İstem olarak kaydedildi!"
+  },
+  "btnSavePrompt": {
+    "message": "İstemi Kaydet"
+  },
+  "btnSavedPrompt": {
+    "message": "Kayıtlı İstem"
+  },
+  "btnSaveNote": {
+    "message": "Notu Kaydet"
+  },
+  "btnSavedNote": {
+    "message": "Kayıtlı Not"
+  },
+  "btnSavedTitle": {
+    "message": "ChatGPT Vault'ta mevcut — başlığı veya etiketleri düzenlemek için tıklayın"
+  },
+  "btnCopy": {
+    "message": "Kopyala"
+  },
+  "btnCopyTitle": {
+    "message": "Düz metni kopyala"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown Kopyala"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Biçimlendirilmiş Markdown kopyala"
+  },
+  "toastPromptInserted": {
+    "message": "İstem eklendi!"
+  },
+  "errorComposerNotFound": {
+    "message": "ChatGPT giriş kutusu bulunamadı."
+  },
+  "toastNoteUpdated": {
+    "message": "Not güncellendi!"
+  },
+  "toastPromptUpdated": {
+    "message": "İstem güncellendi!"
+  },
+  "errorUpdateNote": {
+    "message": "Not güncellenirken hata oluştu"
+  },
+  "errorUpdatePrompt": {
+    "message": "İstem güncellenirken hata oluştu"
+  },
+  "errorEmptyPrompt": {
+    "message": "Boş istem kaydedilemez"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Zaten kayıtlı — başlığı/etiketleri düzenle"
+  },
+  "toastPromptSaved": {
+    "message": "İstem kaydedildi!"
+  },
+  "errorSavePrompt": {
+    "message": "İstem kaydedilirken hata oluştu"
+  },
+  "errorEmptyNote": {
+    "message": "Boş not kaydedilemez"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Not Markdown olarak kaydedildi!"
+  },
+  "errorSaveNote": {
+    "message": "Not kaydedilirken hata oluştu"
+  },
+  "errorNoMessagesFound": {
+    "message": "Kaydedilecek mesaj bulunamadı"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Bu sayfada mesaj bulunamadı."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Sohbet zaten kayıtlı — başlığı/etiketleri düzenle"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 mesaj)"
+  },
+  "threadSavedWithCount": {
+    "message": "Sohbet kaydedildi ($1 mesaj)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Tüm sohbet kaydedilirken hata oluştu"
+  },
+  "toastCopiedPlain": {
+    "message": "Panoya kopyalandı!"
+  },
+  "errorCopyText": {
+    "message": "Metin kopyalanırken hata oluştu"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown panoya kopyalandı!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Markdown kopyalanırken hata oluştu"
+  },
+  "toastLabelTitle": {
+    "message": "Başlık"
+  },
+  "toastLabelTags": {
+    "message": "Etiketler (virgülle ayrılmış)"
+  },
+  "toastPlaceholderTags": {
+    "message": "örn. rehber, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Giriş alanı bulunamadı — istem kopyalandı"
+  },
+  "paletteFillVarsTitle": {
+    "message": "\"$1\" için değişkenleri doldur"
+  },
+  "paletteVarPlaceholder": {
+    "message": "$1 için değer girin..."
+  },
+  "paletteInsertPrompt": {
+    "message": "İstemi Ekle"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Kayıtlı istemleri başlık, içerik veya etikete göre ara..."
+  },
+  "paletteSaveThread": {
+    "message": "Sohbeti Kaydet"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Tüm sohbeti Markdown notu olarak kaydet"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Gezin · Enter Ekle · Esc Kapat"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Henüz kayıtlı istem yok. ChatGPT'de herhangi bir mesajda \"İstemi Kaydet\"e tıklayın."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Eşleşen istem bulunamadı."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 değ.}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 değ.}}"
+  },
+  "fabLabel": {
+    "message": "İstemler"
+  },
+  "fabTitle": {
+    "message": "ChatGPT Vault İstem Seçiciyi Aç ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Not silindi"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Not silinemedi"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "İstem silindi"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "İstem silinemedi"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Not güncellenemedi"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "İstem güncellenemedi"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Etkin ChatGPT sekmesi yok — istem kopyalandı"
+  },
+  "popupNoticeInserted": {
+    "message": "ChatGPT'ye eklendi!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Kopyalandı — doğrudan eklemek için ChatGPT sekmesini yenileyin"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Doldurulmuş istem kopyalandı!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault, ChatGPT üzerinde etkinleştirildi"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault, ChatGPT üzerinde duraklatıldı"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Uzantı durumu güncellenemedi"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Önce bir ChatGPT sohbeti açın"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Sohbet kaydedildi!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "ChatGPT sekmesini yenileyip tekrar deneyin"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Tüm ChatGPT sohbetini Markdown notu olarak kaydet"
+  },
+  "headerExportImportTitle": {
+    "message": "Kasayı Dışa / İçe Aktar (JSON ve Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT üzerinde ChatGPT Vault'u devre dışı bırak"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT üzerinde ChatGPT Vault'u etkinleştir"
+  },
+  "headerDisableTitle": {
+    "message": "Etkin — ChatGPT'de devre dışı bırakmak için tıklayın"
+  },
+  "headerEnableTitle": {
+    "message": "Devre dışı — ChatGPT'de etkinleştirmek için tıklayın"
+  },
+  "pausedBannerText": {
+    "message": "ChatGPT üzerinde duraklatıldı — sayfa düğmeleri ve kısayol gizli."
+  },
+  "pausedBannerEnable": {
+    "message": "Etkinleştir"
+  },
+  "tabNotes": {
+    "message": "Notlar"
+  },
+  "tabPrompts": {
+    "message": "İstemler"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Ara..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Notları, içeriği veya etiketleri ara..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "İstemleri, içeriği veya etiketleri ara..."
+  },
+  "searchClearTitle": {
+    "message": "Aramayı temizle"
+  },
+  "sortTitle": {
+    "message": "Öğeleri sırala"
+  },
+  "sortPinnedNewest": {
+    "message": "Sabitlenenler + Yeni"
+  },
+  "sortNewest": {
+    "message": "En yeni"
+  },
+  "sortOldest": {
+    "message": "En eski"
+  },
+  "sortTitleAZ": {
+    "message": "Başlık A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Tümü"
+  },
+  "loadingVault": {
+    "message": "Kasa yükleniyor..."
+  },
+  "itemNoteUpdated": {
+    "message": "Not güncellendi"
+  },
+  "itemPromptUpdated": {
+    "message": "İstem güncellendi"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown panoya kopyalandı"
+  },
+  "itemUnknownDate": {
+    "message": "Bilinmeyen Tarih"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Eşleşen not bulunamadı"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Eşleşen istem bulunamadı"
+  },
+  "emptyNoNotes": {
+    "message": "Henüz kayıtlı not yok"
+  },
+  "emptyNoPrompts": {
+    "message": "Henüz kayıtlı istem yok"
+  },
+  "emptyClearFilterHint": {
+    "message": "Aramayı veya etiket filtresini temizlemeyi deneyin."
+  },
+  "emptyNotesHint": {
+    "message": "ChatGPT'deki herhangi bir asistan yanıtında \"Notu Kaydet\"e tıklayın."
+  },
+  "emptyPromptsHint": {
+    "message": "ChatGPT'deki herhangi bir mesajda \"İstemi Kaydet\"e tıklayın veya seçili metne sağ tıklayın."
+  },
+  "editTitlePlaceholder": {
+    "message": "Başlık"
+  },
+  "editContentPlaceholder": {
+    "message": "İçerik..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Sabitlendi"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Markdown olarak kaydedildi"
+  },
+  "badgeVarsTitle": {
+    "message": "Şablon değişkenleri: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Sorulan:"
+  },
+  "showLess": {
+    "message": "Daha az göster"
+  },
+  "showMore": {
+    "message": "Daha fazla göster"
+  },
+  "tagRemoveTitle": {
+    "message": "Etiketi kaldırmak için tıklayın"
+  },
+  "tagAddPlaceholder": {
+    "message": "Etiket ekle..."
+  },
+  "tagAddButton": {
+    "message": "Etiket Ekle"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Kaynak sohbeti aç"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Kaynak"
+  },
+  "itemInsertTitle": {
+    "message": "Doğrudan ChatGPT giriş alanına ekle"
+  },
+  "itemInsertLabel": {
+    "message": "Ekle"
+  },
+  "itemUnpinTitle": {
+    "message": "Sabitlemeyi kaldır"
+  },
+  "itemPinTitle": {
+    "message": "Üste sabitle"
+  },
+  "itemCancelEditTitle": {
+    "message": "Düzenlemeyi iptal et"
+  },
+  "itemEditTitle": {
+    "message": "Başlığı ve içeriği düzenle"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Değişkenleri doldur ve kopyala"
+  },
+  "itemCopyTextTitle": {
+    "message": "Metni kopyala"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Markdown olarak kopyala (meta verilerle)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md dosyası indirildi"
+  },
+  "itemExportMdTitle": {
+    "message": ".md dosyası olarak dışa aktar"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Notu sil"
+  },
+  "itemDeletePromptTitle": {
+    "message": "İstemi sil"
+  },
+  "varModalTitle": {
+    "message": "Şablon Değişkenlerini Doldur"
+  },
+  "varModalPlaceholder": {
+    "message": "$1 girin..."
+  },
+  "varModalPreview": {
+    "message": "Önizleme"
+  },
+  "varModalInsertBtn": {
+    "message": "ChatGPT'ye Ekle"
+  },
+  "varModalCopyBtn": {
+    "message": "Doldurulmuş İstemi Kopyala"
+  },
+  "dataModalTitle": {
+    "message": "Kasayı Dışa / İçe Aktar"
+  },
+  "dataModalExportLabel": {
+    "message": "Dışa Aktar ($1 not, $2 istem)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON Yedeğini Dışa Aktar"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Tümünü Dışa Aktar (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON Yedeğini İçe Aktar"
+  },
+  "dataModalImportMerge": {
+    "message": "Birleştir (mevcutları koru)"
+  },
+  "dataModalImportReplace": {
+    "message": "Tümünü değiştir"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "JSON Dosyası Seç..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 not ve $2 istem JSON olarak dışa aktarıldı."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON dışa aktarılamadı."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 not ve $2 istem Markdown olarak dışa aktarıldı."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdown dışa aktarılamadı."
+  },
+  "dataModalMergedStatus": {
+    "message": "Birleştirildi! Kasada artık $1 not ve $2 istem var."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Değiştirildi! $1 not ve $2 istem içe aktarıldı."
+  },
+  "dataModalImportFailed": {
+    "message": "Yedek dosyası içe aktarılamadı."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Geçersiz yedek dosyası: JSON nesnesi bekleniyordu."
+  },
+  "errorEmptyBackup": {
+    "message": "Yedek dosyası geçerli not veya istem içermiyor."
   }
 }

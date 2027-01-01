@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "പ്രോ പോലെ ChatGPT ചാറ്റുകൾ മാനേജ് ചെയ്യൂ"
+  },
+  "untitled": {
+    "message": "ശീർഷകമില്ലാത്തത്"
+  },
+  "cancel": {
+    "message": "റദ്ദാക്കുക"
+  },
+  "save": {
+    "message": "സേവ് ചെയ്യുക"
+  },
+  "close": {
+    "message": "അടയ്ക്കുക"
+  },
+  "done": {
+    "message": "പൂർത്തിയായി"
+  },
+  "dismiss": {
+    "message": "ഒഴിവാക്കുക"
+  },
+  "back": {
+    "message": "തിരികെ"
+  },
+  "copyFailed": {
+    "message": "പകർത്തൽ പരാജയപ്പെട്ടു"
+  },
+  "copiedToClipboard": {
+    "message": "ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി"
+  },
+  "errorExtensionUpdated": {
+    "message": "എക്സ്റ്റൻഷൻ അപ്‌ഡേറ്റ് ചെയ്തു! ദയവായി പേജ് റീഫ്രഷ് ചെയ്യുക."
+  },
+  "storageUnavailableError": {
+    "message": "എക്സ്റ്റൻഷൻ സ്റ്റോറേജ് ലഭ്യമല്ല. ദയവായി പേജ് റീഫ്രഷ് ചെയ്യുക."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (നിഷ്‌ക്രിയം)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (സജീവമാക്കാൻ chatgpt.com തുറക്കുക)"
+  },
+  "menuSaveNote": {
+    "message": "തിരഞ്ഞെടുത്തത് കുറിപ്പായി സേവ് ചെയ്യുക"
+  },
+  "menuSavePrompt": {
+    "message": "തിരഞ്ഞെടുത്തത് പ്രോംപ്റ്റായി സേവ് ചെയ്യുക"
+  },
+  "toastSelectionSavedNote": {
+    "message": "തിരഞ്ഞെടുത്തത് കുറിപ്പായി സേവ് ചെയ്തു!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "തിരഞ്ഞെടുത്തത് പ്രോംപ്റ്റായി സേവ് ചെയ്തു!"
+  },
+  "btnSavePrompt": {
+    "message": "പ്രോംപ്റ്റ് സേവ് ചെയ്യുക"
+  },
+  "btnSavedPrompt": {
+    "message": "സേവ് ചെയ്ത പ്രോംപ്റ്റ്"
+  },
+  "btnSaveNote": {
+    "message": "കുറിപ്പ് സേവ് ചെയ്യുക"
+  },
+  "btnSavedNote": {
+    "message": "സേവ് ചെയ്ത കുറിപ്പ്"
+  },
+  "btnSavedTitle": {
+    "message": "ഇതിനകം ChatGPT Vault-ൽ ഉണ്ട് — ശീർഷകമോ ടാഗുകളോ എഡിറ്റ് ചെയ്യാൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "btnCopy": {
+    "message": "പകർത്തുക"
+  },
+  "btnCopyTitle": {
+    "message": "സാധാരണ ടെക്സ്റ്റ് പകർത്തുക"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown പകർത്തുക"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "ഫോർമാറ്റ് ചെയ്ത Markdown പകർത്തുക"
+  },
+  "toastPromptInserted": {
+    "message": "പ്രോംപ്റ്റ് ചേർത്തു!"
+  },
+  "errorComposerNotFound": {
+    "message": "ChatGPT ഇൻപുട്ട് ബോക്സ് കണ്ടെത്താനായില്ല."
+  },
+  "toastNoteUpdated": {
+    "message": "കുറിപ്പ് അപ്‌ഡേറ്റ് ചെയ്തു!"
+  },
+  "toastPromptUpdated": {
+    "message": "പ്രോംപ്റ്റ് അപ്‌ഡേറ്റ് ചെയ്തു!"
+  },
+  "errorUpdateNote": {
+    "message": "കുറിപ്പ് അപ്‌ഡേറ്റ് ചെയ്യുന്നതിൽ പിശക്"
+  },
+  "errorUpdatePrompt": {
+    "message": "പ്രോംപ്റ്റ് അപ്‌ഡേറ്റ് ചെയ്യുന്നതിൽ പിശക്"
+  },
+  "errorEmptyPrompt": {
+    "message": "ശൂന്യമായ പ്രോംപ്റ്റ് സേവ് ചെയ്യാനാവില്ല"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "ഇതിനകം സേവ് ചെയ്തു — ശീർഷകം/ടാഗുകൾ എഡിറ്റ് ചെയ്യുക"
+  },
+  "toastPromptSaved": {
+    "message": "പ്രോംപ്റ്റ് സേവ് ചെയ്തു!"
+  },
+  "errorSavePrompt": {
+    "message": "പ്രോംപ്റ്റ് സേവ് ചെയ്യുന്നതിൽ പിശക്"
+  },
+  "errorEmptyNote": {
+    "message": "ശൂന്യമായ കുറിപ്പ് സേവ് ചെയ്യാനാവില്ല"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "കുറിപ്പ് Markdown ആയി സേവ് ചെയ്തു!"
+  },
+  "errorSaveNote": {
+    "message": "കുറിപ്പ് സേവ് ചെയ്യുന്നതിൽ പിശക്"
+  },
+  "errorNoMessagesFound": {
+    "message": "സേവ് ചെയ്യാൻ സന്ദേശങ്ങളൊന്നും കണ്ടെത്തിയില്ല"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "ഈ പേജിൽ സന്ദേശങ്ങളൊന്നും കണ്ടെത്തിയില്ല."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "ത്രെഡ് ഇതിനകം സേവ് ചെയ്തു — ശീർഷകം/ടാഗുകൾ എഡിറ്റ് ചെയ്യുക"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 സന്ദേശങ്ങൾ)"
+  },
+  "threadSavedWithCount": {
+    "message": "ത്രെഡ് സേവ് ചെയ്തു ($1 സന്ദേശങ്ങൾ)!"
+  },
+  "errorSaveFullThread": {
+    "message": "പൂർണ്ണ ത്രെഡ് സേവ് ചെയ്യുന്നതിൽ പിശക്"
+  },
+  "toastCopiedPlain": {
+    "message": "ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി!"
+  },
+  "errorCopyText": {
+    "message": "ടെക്സ്റ്റ് പകർത്തുന്നതിൽ പിശക്"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Markdown പകർത്തുന്നതിൽ പിശക്"
+  },
+  "toastLabelTitle": {
+    "message": "ശീർഷകം"
+  },
+  "toastLabelTags": {
+    "message": "ടാഗുകൾ (കോമ ഉപയോഗിച്ച് വേർതിരിച്ചത്)"
+  },
+  "toastPlaceholderTags": {
+    "message": "ഉദാ. ട്യൂട്ടോറിയൽ, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "കമ്പോസർ കണ്ടെത്തിയില്ല — പകരം പ്രോംപ്റ്റ് പകർത്തി"
+  },
+  "paletteFillVarsTitle": {
+    "message": "\"$1\" എന്നതിനായുള്ള വേരിയബിളുകൾ പൂരിപ്പിക്കുക"
+  },
+  "paletteVarPlaceholder": {
+    "message": "$1 എന്നതിനുള്ള മൂല്യം നൽകുക..."
+  },
+  "paletteInsertPrompt": {
+    "message": "പ്രോംപ്റ്റ് ചേർക്കുക"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "ശീർഷകം, ഉള്ളടക്കം അല്ലെങ്കിൽ ടാഗ് വഴി സേവ് ചെയ്ത പ്രോംപ്റ്റുകൾ തിരയുക..."
+  },
+  "paletteSaveThread": {
+    "message": "ത്രെഡ് സേവ് ചെയ്യുക"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "മുഴുവൻ സംഭാഷണവും ഒരു Markdown കുറിപ്പായി സേവ് ചെയ്യുക"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ നാവിഗേറ്റ് · Enter ചേർക്കുക · Esc അടയ്ക്കുക"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "ഇതുവരെ പ്രോംപ്റ്റുകളൊന്നും സേവ് ചെയ്തിട്ടില്ല. ChatGPT-യിലെ ഏതെങ്കിലും സന്ദേശത്തിൽ \"പ്രോംപ്റ്റ് സേവ് ചെയ്യുക\" ക്ലിക്ക് ചെയ്യുക."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "പൊരുത്തപ്പെടുന്ന പ്രോംപ്റ്റുകളൊന്നും കണ്ടെത്തിയില്ല."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 വേരിയബിൾ}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 വേരിയബിൾ}}"
+  },
+  "fabLabel": {
+    "message": "പ്രോംപ്റ്റുകൾ"
+  },
+  "fabTitle": {
+    "message": "ChatGPT Vault പ്രോംപ്റ്റ് പിക്കർ തുറക്കുക ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "കുറിപ്പ് ഇല്ലാതാക്കി"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "കുറിപ്പ് ഇല്ലാതാക്കുന്നതിൽ പരാജയപ്പെട്ടു"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "പ്രോംപ്റ്റ് ഇല്ലാതാക്കി"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "പ്രോംപ്റ്റ് ഇല്ലാതാക്കുന്നതിൽ പരാജയപ്പെട്ടു"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "കുറിപ്പ് അപ്‌ഡേറ്റ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "പ്രോംപ്റ്റ് അപ്‌ഡേറ്റ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "സജീവ ChatGPT ടാബ് ഇല്ല — പകരം പ്രോംപ്റ്റ് പകർത്തി"
+  },
+  "popupNoticeInserted": {
+    "message": "ChatGPT-ലേക്ക് ചേർത്തു!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "പകരം പകർത്തി — നേരിട്ട് ചേർക്കാൻ ChatGPT ടാബ് റീഫ്രഷ് ചെയ്യുക"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "പൂരിപ്പിച്ച പ്രോംപ്റ്റ് പകർത്തി!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT-യിൽ ChatGPT Vault സജീവമാക്കി"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT-യിൽ ChatGPT Vault താൽക്കാലികമായി നിർത്തി"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "എക്സ്റ്റൻഷൻ നില അപ്‌ഡേറ്റ് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "ആദ്യം ഒരു ChatGPT സംഭാഷണം തുറക്കുക"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "ത്രെഡ് സേവ് ചെയ്തു!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "ChatGPT ടാബ് റീഫ്രഷ് ചെയ്ത് വീണ്ടും ശ്രമിക്കുക"
+  },
+  "headerSaveThreadTitle": {
+    "message": "മുഴുവൻ ChatGPT സംഭാഷണവും ഒരു Markdown കുറിപ്പായി സേവ് ചെയ്യുക"
+  },
+  "headerExportImportTitle": {
+    "message": "വോൾട്ട് എക്‌സ്‌പോർട്ട് / ഇംപോർട്ട് (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT-യിൽ ChatGPT Vault നിഷ്‌ക്രിയമാക്കുക"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT-യിൽ ChatGPT Vault സജീവമാക്കുക"
+  },
+  "headerDisableTitle": {
+    "message": "സജീവം — ChatGPT-യിൽ നിഷ്‌ക്രിയമാക്കാൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "headerEnableTitle": {
+    "message": "നിഷ്‌ക്രിയം — ChatGPT-യിൽ സജീവമാക്കാൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "pausedBannerText": {
+    "message": "ChatGPT-യിൽ താൽക്കാലികമായി നിർത്തി — പേജ് ബട്ടണുകളും ഷോർട്ട്കട്ടും മറച്ചിരിക്കുന്നു."
+  },
+  "pausedBannerEnable": {
+    "message": "സജീവമാക്കുക"
+  },
+  "tabNotes": {
+    "message": "കുറിപ്പുകൾ"
+  },
+  "tabPrompts": {
+    "message": "പ്രോംപ്റ്റുകൾ"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "തിരയുക..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "കുറിപ്പുകൾ, ഉള്ളടക്കം അല്ലെങ്കിൽ ടാഗുകൾ തിരയുക..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "പ്രോംപ്റ്റുകൾ, ഉള്ളടക്കം അല്ലെങ്കിൽ ടാഗുകൾ തിരയുക..."
+  },
+  "searchClearTitle": {
+    "message": "തിരയൽ മായ്ക്കുക"
+  },
+  "sortTitle": {
+    "message": "ഇനങ്ങൾ ക്രമീകരിക്കുക"
+  },
+  "sortPinnedNewest": {
+    "message": "പിൻ ചെയ്തത് + പുതിയത്"
+  },
+  "sortNewest": {
+    "message": "ഏറ്റവും പുതിയത്"
+  },
+  "sortOldest": {
+    "message": "ഏറ്റവും പഴയത്"
+  },
+  "sortTitleAZ": {
+    "message": "ശീർഷകം A–Z"
+  },
+  "tagFilterAll": {
+    "message": "എല്ലാം"
+  },
+  "loadingVault": {
+    "message": "വോൾട്ട് ലോഡ് ചെയ്യുന്നു..."
+  },
+  "itemNoteUpdated": {
+    "message": "കുറിപ്പ് അപ്‌ഡേറ്റ് ചെയ്തു"
+  },
+  "itemPromptUpdated": {
+    "message": "പ്രോംപ്റ്റ് അപ്‌ഡേറ്റ് ചെയ്തു"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown ക്ലിപ്പ്ബോർഡിലേക്ക് പകർത്തി"
+  },
+  "itemUnknownDate": {
+    "message": "അജ്ഞാത തീയതി"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "പൊരുത്തപ്പെടുന്ന കുറിപ്പുകളൊന്നും കണ്ടെത്തിയില്ല"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "പൊരുത്തപ്പെടുന്ന പ്രോംപ്റ്റുകളൊന്നും കണ്ടെത്തിയില്ല"
+  },
+  "emptyNoNotes": {
+    "message": "ഇതുവരെ കുറിപ്പുകളൊന്നും സേവ് ചെയ്തിട്ടില്ല"
+  },
+  "emptyNoPrompts": {
+    "message": "ഇതുവരെ പ്രോംപ്റ്റുകളൊന്നും സേവ് ചെയ്തിട്ടില്ല"
+  },
+  "emptyClearFilterHint": {
+    "message": "നിങ്ങളുടെ തിരയലോ ടാഗ് ഫിൽട്ടറോ മായ്ച്ചുനോക്കുക."
+  },
+  "emptyNotesHint": {
+    "message": "ChatGPT-യിലെ ഏതെങ്കിലും അസിസ്റ്റന്റ് ഉത്തരത്തിൽ \"കുറിപ്പ് സേവ് ചെയ്യുക\" ക്ലിക്ക് ചെയ്യുക."
+  },
+  "emptyPromptsHint": {
+    "message": "ChatGPT-യിലെ ഏതെങ്കിലും സന്ദേശത്തിൽ \"പ്രോംപ്റ്റ് സേവ് ചെയ്യുക\" ക്ലിക്ക് ചെയ്യുക, അല്ലെങ്കിൽ തിരഞ്ഞെടുത്ത ടെക്സ്റ്റിൽ റൈറ്റ്-ക്ലിക്ക് ചെയ്യുക."
+  },
+  "editTitlePlaceholder": {
+    "message": "ശീർഷകം"
+  },
+  "editContentPlaceholder": {
+    "message": "ഉള്ളടക്കം..."
+  },
+  "pinIndicatorTitle": {
+    "message": "പിൻ ചെയ്തത്"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Markdown ആയി സേവ് ചെയ്തത്"
+  },
+  "badgeVarsTitle": {
+    "message": "ടെംപ്ലേറ്റ് വേരിയബിളുകൾ: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "ചോദിച്ചത്:"
+  },
+  "showLess": {
+    "message": "കുറച്ച് കാണിക്കുക"
+  },
+  "showMore": {
+    "message": "കൂടുതൽ കാണിക്കുക"
+  },
+  "tagRemoveTitle": {
+    "message": "ടാഗ് നീക്കംചെയ്യാൻ ക്ലിക്ക് ചെയ്യുക"
+  },
+  "tagAddPlaceholder": {
+    "message": "ടാഗ് ചേർക്കുക..."
+  },
+  "tagAddButton": {
+    "message": "ടാഗ് ചേർക്കുക"
+  },
+  "itemSourceLinkTitle": {
+    "message": "ഉറവിട ചാറ്റ് തുറക്കുക"
+  },
+  "itemSourceLinkLabel": {
+    "message": "ഉറവിടം"
+  },
+  "itemInsertTitle": {
+    "message": "നേരിട്ട് ChatGPT കമ്പോസറിലേക്ക് ചേർക്കുക"
+  },
+  "itemInsertLabel": {
+    "message": "ചേർക്കുക"
+  },
+  "itemUnpinTitle": {
+    "message": "അൺപിൻ ചെയ്യുക"
+  },
+  "itemPinTitle": {
+    "message": "മുകളിൽ പിൻ ചെയ്യുക"
+  },
+  "itemCancelEditTitle": {
+    "message": "എഡിറ്റിംഗ് റദ്ദാക്കുക"
+  },
+  "itemEditTitle": {
+    "message": "ശീർഷകവും ഉള്ളടക്കവും എഡിറ്റ് ചെയ്യുക"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "വേരിയബിളുകൾ പൂരിപ്പിച്ച് പകർത്തുക"
+  },
+  "itemCopyTextTitle": {
+    "message": "ടെക്സ്റ്റ് പകർത്തുക"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Markdown ആയി പകർത്തുക (മെറ്റാഡാറ്റ സഹിതം)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md ഫയൽ ഡൗൺലോഡ് ചെയ്തു"
+  },
+  "itemExportMdTitle": {
+    "message": ".md ഫയലായി എക്‌സ്‌പോർട്ട് ചെയ്യുക"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "കുറിപ്പ് ഇല്ലാതാക്കുക"
+  },
+  "itemDeletePromptTitle": {
+    "message": "പ്രോംപ്റ്റ് ഇല്ലാതാക്കുക"
+  },
+  "varModalTitle": {
+    "message": "ടെംപ്ലേറ്റ് വേരിയബിളുകൾ പൂരിപ്പിക്കുക"
+  },
+  "varModalPlaceholder": {
+    "message": "$1 നൽകുക..."
+  },
+  "varModalPreview": {
+    "message": "പ്രിവ്യൂ"
+  },
+  "varModalInsertBtn": {
+    "message": "ChatGPT-ലേക്ക് ചേർക്കുക"
+  },
+  "varModalCopyBtn": {
+    "message": "പൂരിപ്പിച്ച പ്രോംപ്റ്റ് പകർത്തുക"
+  },
+  "dataModalTitle": {
+    "message": "വോൾട്ട് എക്‌സ്‌പോർട്ട് / ഇംപോർട്ട്"
+  },
+  "dataModalExportLabel": {
+    "message": "എക്‌സ്‌പോർട്ട് ($1 കുറിപ്പുകൾ, $2 പ്രോംപ്റ്റുകൾ)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON ബാക്കപ്പ് എക്‌സ്‌പോർട്ട് ചെയ്യുക"
+  },
+  "dataModalExportMdBtn": {
+    "message": "എല്ലാം എക്‌സ്‌പോർട്ട് ചെയ്യുക (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON ബാക്കപ്പ് ഇംപോർട്ട് ചെയ്യുക"
+  },
+  "dataModalImportMerge": {
+    "message": "ലയിപ്പിക്കുക (നിലവിലുള്ളത് നിലനിർത്തുക)"
+  },
+  "dataModalImportReplace": {
+    "message": "എല്ലാം മാറ്റിസ്ഥാപിക്കുക"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "JSON ഫയൽ തിരഞ്ഞെടുക്കുക..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 കുറിപ്പുകളും $2 പ്രോംപ്റ്റുകളും JSON ആയി എക്‌സ്‌പോർട്ട് ചെയ്തു."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON എക്‌സ്‌പോർട്ട് പരാജയപ്പെട്ടു."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 കുറിപ്പുകളും $2 പ്രോംപ്റ്റുകളും Markdown ആയി എക്‌സ്‌പോർട്ട് ചെയ്തു."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdown എക്‌സ്‌പോർട്ട് പരാജയപ്പെട്ടു."
+  },
+  "dataModalMergedStatus": {
+    "message": "ലയിപ്പിച്ചു! വോൾട്ടിൽ ഇപ്പോൾ $1 കുറിപ്പുകളും $2 പ്രോംപ്റ്റുകളും ഉണ്ട്."
+  },
+  "dataModalReplacedStatus": {
+    "message": "മാറ്റിസ്ഥാപിച്ചു! $1 കുറിപ്പുകളും $2 പ്രോംപ്റ്റുകളും ഇംപോർട്ട് ചെയ്തു."
+  },
+  "dataModalImportFailed": {
+    "message": "ബാക്കപ്പ് ഫയൽ ഇംപോർട്ട് ചെയ്യുന്നതിൽ പരാജയപ്പെട്ടു."
+  },
+  "errorInvalidBackupObject": {
+    "message": "അസാധുവായ ബാക്കപ്പ് ഫയൽ: ഒരു JSON ഒബ്‌ജക്റ്റ് പ്രതീക്ഷിച്ചിരുന്നു."
+  },
+  "errorEmptyBackup": {
+    "message": "ബാക്കപ്പ് ഫയലിൽ സാധുവായ കുറിപ്പുകളോ പ്രോംപ്റ്റുകളോ ഇല്ല."
   }
 }

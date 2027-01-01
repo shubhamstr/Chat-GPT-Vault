@@ -1,11 +1,14 @@
 
+import { t } from "../utils/i18n";
+
 interface SearchBarProps {
     value: string;
     onChange: (value: string) => void;
     placeholder?: string;
 }
 
-export default function SearchBar({ value, onChange, placeholder = "Search..." }: SearchBarProps) {
+export default function SearchBar({ value, onChange, placeholder }: SearchBarProps) {
+    const resolvedPlaceholder = placeholder ?? t("searchDefaultPlaceholder");
     const handleClear = () => {
         onChange("");
     };
@@ -30,12 +33,12 @@ export default function SearchBar({ value, onChange, placeholder = "Search..." }
                 <input
                     type="text"
                     className="search-input"
-                    placeholder={placeholder}
+                    placeholder={resolvedPlaceholder}
                     value={value}
                     onChange={(e) => onChange(e.target.value)}
                 />
                 {value && (
-                    <button className="search-clear-btn" onClick={handleClear} title="Clear search">
+                    <button className="search-clear-btn" onClick={handleClear} title={t("searchClearTitle")}>
                         <svg
                             width="14"
                             height="14"

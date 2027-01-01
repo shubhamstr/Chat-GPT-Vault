@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Kezeld a ChatGPT-csevegéseidet profi módon"
+  },
+  "untitled": {
+    "message": "Névtelen"
+  },
+  "cancel": {
+    "message": "Mégse"
+  },
+  "save": {
+    "message": "Mentés"
+  },
+  "close": {
+    "message": "Bezárás"
+  },
+  "done": {
+    "message": "Kész"
+  },
+  "dismiss": {
+    "message": "Elvetés"
+  },
+  "back": {
+    "message": "Vissza"
+  },
+  "copyFailed": {
+    "message": "A másolás sikertelen"
+  },
+  "copiedToClipboard": {
+    "message": "Vágólapra másolva"
+  },
+  "errorExtensionUpdated": {
+    "message": "A bővítmény frissült! Kérjük, frissítse az oldalt."
+  },
+  "storageUnavailableError": {
+    "message": "A bővítmény tárhelye nem érhető el. Kérjük, frissítse az oldalt."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Letiltva)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Nyissa meg a chatgpt.com oldalt az aktiváláshoz)"
+  },
+  "menuSaveNote": {
+    "message": "Kijelölés mentése jegyzetként"
+  },
+  "menuSavePrompt": {
+    "message": "Kijelölés mentése promptként"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Kijelölés elmentve jegyzetként!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Kijelölés elmentve promptként!"
+  },
+  "btnSavePrompt": {
+    "message": "Prompt mentése"
+  },
+  "btnSavedPrompt": {
+    "message": "Mentett prompt"
+  },
+  "btnSaveNote": {
+    "message": "Jegyzet mentése"
+  },
+  "btnSavedNote": {
+    "message": "Mentett jegyzet"
+  },
+  "btnSavedTitle": {
+    "message": "Már a ChatGPT Vaultban van — kattintson a cím vagy a címkék szerkesztéséhez"
+  },
+  "btnCopy": {
+    "message": "Másolás"
+  },
+  "btnCopyTitle": {
+    "message": "Egyszerű szöveg másolása"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown másolása"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Formázott Markdown másolása"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt beillesztve!"
+  },
+  "errorComposerNotFound": {
+    "message": "Nem található a ChatGPT beviteli mező."
+  },
+  "toastNoteUpdated": {
+    "message": "Jegyzet frissítve!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt frissítve!"
+  },
+  "errorUpdateNote": {
+    "message": "Hiba a jegyzet frissítésekor"
+  },
+  "errorUpdatePrompt": {
+    "message": "Hiba a prompt frissítésekor"
+  },
+  "errorEmptyPrompt": {
+    "message": "Üres prompt nem menthető"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Már mentve — szerkessze a címet/címkéket"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt elmentve!"
+  },
+  "errorSavePrompt": {
+    "message": "Hiba a prompt mentésekor"
+  },
+  "errorEmptyNote": {
+    "message": "Üres jegyzet nem menthető"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Jegyzet elmentve Markdownként!"
+  },
+  "errorSaveNote": {
+    "message": "Hiba a jegyzet mentésekor"
+  },
+  "errorNoMessagesFound": {
+    "message": "Nem találhatók menthető üzenetek"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Nem találhatók üzenetek ezen az oldalon."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "A beszélgetés már mentve van — szerkessze a címet/címkéket"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 üzenet)"
+  },
+  "threadSavedWithCount": {
+    "message": "Beszélgetés elmentve ($1 üzenet)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Hiba a teljes beszélgetés mentésekor"
+  },
+  "toastCopiedPlain": {
+    "message": "Vágólapra másolva!"
+  },
+  "errorCopyText": {
+    "message": "Hiba a szöveg másolásakor"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown vágólapra másolva!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Hiba a Markdown másolásakor"
+  },
+  "toastLabelTitle": {
+    "message": "Cím"
+  },
+  "toastLabelTags": {
+    "message": "Címkék (vesszővel elválasztva)"
+  },
+  "toastPlaceholderTags": {
+    "message": "pl. útmutató, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "A beviteli mező nem található — a prompt vágólapra másolva"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Változók kitöltése ehhez: \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Adja meg a(z) $1 értékét..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Prompt beillesztése"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Mentett promptok keresése cím, tartalom vagy címke alapján..."
+  },
+  "paletteSaveThread": {
+    "message": "Beszélgetés mentése"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Teljes beszélgetés mentése Markdown jegyzetként"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigáció · Enter Beillesztés · Esc Bezárás"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Még nincsenek mentett promptok. Kattintson a \"Prompt mentése\" gombra bármelyik ChatGPT-üzenetnél."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Nincs találat a promptok között."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Promptok"
+  },
+  "fabTitle": {
+    "message": "ChatGPT Vault promptválasztó megnyitása ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Jegyzet törölve"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "A jegyzet törlése sikertelen"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt törölve"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "A prompt törlése sikertelen"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "A jegyzet frissítése sikertelen"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "A prompt frissítése sikertelen"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Nincs aktív ChatGPT-lap — a prompt vágólapra másolva"
+  },
+  "popupNoticeInserted": {
+    "message": "Beillesztve a ChatGPT-be!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Másolva — frissítse a ChatGPT-lapot a közvetlen beillesztéshez"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Kitöltött prompt másolva!"
+  },
+  "popupNoticeEnabled": {
+    "message": "A ChatGPT Vault engedélyezve a ChatGPT-n"
+  },
+  "popupNoticePaused": {
+    "message": "A ChatGPT Vault szüneteltetve a ChatGPT-n"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "A bővítmény állapotának frissítése sikertelen"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Először nyisson meg egy ChatGPT-beszélgetést"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Beszélgetés elmentve!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Frissítse a ChatGPT-lapot, és próbálja újra"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Teljes ChatGPT-beszélgetés mentése Markdown jegyzetként"
+  },
+  "headerExportImportTitle": {
+    "message": "Vault exportálása / importálása (JSON és Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT Vault letiltása a ChatGPT-n"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT Vault engedélyezése a ChatGPT-n"
+  },
+  "headerDisableTitle": {
+    "message": "Engedélyezve — kattintson a letiltáshoz a ChatGPT-n"
+  },
+  "headerEnableTitle": {
+    "message": "Letiltva — kattintson az engedélyezéshez a ChatGPT-n"
+  },
+  "pausedBannerText": {
+    "message": "Szüneteltetve a ChatGPT-n — az oldalon lévő gombok és a gyorsbillentyű rejtve vannak."
+  },
+  "pausedBannerEnable": {
+    "message": "Engedélyezés"
+  },
+  "tabNotes": {
+    "message": "Jegyzetek"
+  },
+  "tabPrompts": {
+    "message": "Promptok"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Keresés..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Jegyzetek, tartalom vagy címkék keresése..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Promptok, tartalom vagy címkék keresése..."
+  },
+  "searchClearTitle": {
+    "message": "Keresés törlése"
+  },
+  "sortTitle": {
+    "message": "Elemek rendezése"
+  },
+  "sortPinnedNewest": {
+    "message": "Kitűzött + Új"
+  },
+  "sortNewest": {
+    "message": "Legújabb"
+  },
+  "sortOldest": {
+    "message": "Legrégebbi"
+  },
+  "sortTitleAZ": {
+    "message": "Cím A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Összes"
+  },
+  "loadingVault": {
+    "message": "Vault betöltése..."
+  },
+  "itemNoteUpdated": {
+    "message": "Jegyzet frissítve"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt frissítve"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown vágólapra másolva"
+  },
+  "itemUnknownDate": {
+    "message": "Ismeretlen dátum"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Nincs a keresésnek megfelelő jegyzet"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Nincs a keresésnek megfelelő prompt"
+  },
+  "emptyNoNotes": {
+    "message": "Még nincsenek mentett jegyzetek"
+  },
+  "emptyNoPrompts": {
+    "message": "Még nincsenek mentett promptok"
+  },
+  "emptyClearFilterHint": {
+    "message": "Próbálja meg törölni a keresést vagy a címkeszűrőt."
+  },
+  "emptyNotesHint": {
+    "message": "Kattintson a \"Jegyzet mentése\" gombra bármelyik asszisztens-válasznál a ChatGPT-ben."
+  },
+  "emptyPromptsHint": {
+    "message": "Kattintson a \"Prompt mentése\" gombra bármelyik üzenetnél a ChatGPT-ben, vagy kattintson jobb gombbal a kijelölt szövegre."
+  },
+  "editTitlePlaceholder": {
+    "message": "Cím"
+  },
+  "editContentPlaceholder": {
+    "message": "Tartalom..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Kitűzve"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Mentve Markdownként"
+  },
+  "badgeVarsTitle": {
+    "message": "Sablonváltozók: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Kérdés:"
+  },
+  "showLess": {
+    "message": "Kevesebb"
+  },
+  "showMore": {
+    "message": "Több"
+  },
+  "tagRemoveTitle": {
+    "message": "Kattintson a címke eltávolításához"
+  },
+  "tagAddPlaceholder": {
+    "message": "Címke hozzáadása..."
+  },
+  "tagAddButton": {
+    "message": "Címke hozzáadása"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Forrásbeszélgetés megnyitása"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Forrás"
+  },
+  "itemInsertTitle": {
+    "message": "Beillesztés közvetlenül a ChatGPT beviteli mezőjébe"
+  },
+  "itemInsertLabel": {
+    "message": "Beillesztés"
+  },
+  "itemUnpinTitle": {
+    "message": "Kitűzés feloldása"
+  },
+  "itemPinTitle": {
+    "message": "Kitűzés felülre"
+  },
+  "itemCancelEditTitle": {
+    "message": "Szerkesztés elvetése"
+  },
+  "itemEditTitle": {
+    "message": "Cím és tartalom szerkesztése"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Változók kitöltése és másolás"
+  },
+  "itemCopyTextTitle": {
+    "message": "Szöveg másolása"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Másolás Markdownként (metaadatokkal)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md fájl letöltve"
+  },
+  "itemExportMdTitle": {
+    "message": "Exportálás .md fájlként"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Jegyzet törlése"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Prompt törlése"
+  },
+  "varModalTitle": {
+    "message": "Sablonváltozók kitöltése"
+  },
+  "varModalPlaceholder": {
+    "message": "Adja meg a(z) $1 értékét..."
+  },
+  "varModalPreview": {
+    "message": "Előnézet"
+  },
+  "varModalInsertBtn": {
+    "message": "Beillesztés a ChatGPT-be"
+  },
+  "varModalCopyBtn": {
+    "message": "Kitöltött prompt másolása"
+  },
+  "dataModalTitle": {
+    "message": "Vault exportálása / importálása"
+  },
+  "dataModalExportLabel": {
+    "message": "Exportálás ($1 jegyzet, $2 prompt)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON biztonsági mentés exportálása"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Összes exportálása (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON biztonsági mentés importálása"
+  },
+  "dataModalImportMerge": {
+    "message": "Egyesítés (meglévők megtartása)"
+  },
+  "dataModalImportReplace": {
+    "message": "Összes cseréje"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "JSON fájl kiválasztása..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 jegyzet és $2 prompt exportálva JSON-ként."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "A JSON exportálása sikertelen."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 jegyzet és $2 prompt exportálva Markdownként."
+  },
+  "dataModalExportMdFailed": {
+    "message": "A Markdown exportálása sikertelen."
+  },
+  "dataModalMergedStatus": {
+    "message": "Egyesítve! A Vaultban most $1 jegyzet és $2 prompt található."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Lecserélve! $1 jegyzet és $2 prompt importálva."
+  },
+  "dataModalImportFailed": {
+    "message": "A biztonsági mentés importálása sikertelen."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Érvénytelen biztonsági mentés: JSON objektum szükséges."
+  },
+  "errorEmptyBackup": {
+    "message": "A biztonsági mentés nem tartalmaz érvényes jegyzeteket vagy promptokat."
   }
 }

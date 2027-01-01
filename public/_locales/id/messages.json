@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Kelola obrolan di ChatGPT seperti seorang profesional"
+  },
+  "untitled": {
+    "message": "Tanpa Judul"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "done": {
+    "message": "Selesai"
+  },
+  "dismiss": {
+    "message": "Tutup"
+  },
+  "back": {
+    "message": "Kembali"
+  },
+  "copyFailed": {
+    "message": "Gagal menyalin"
+  },
+  "copiedToClipboard": {
+    "message": "Disalin ke papan klip"
+  },
+  "errorExtensionUpdated": {
+    "message": "Ekstensi diperbarui! Harap muat ulang halaman."
+  },
+  "storageUnavailableError": {
+    "message": "Penyimpanan ekstensi tidak tersedia. Harap muat ulang halaman."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Nonaktif)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Buka chatgpt.com untuk mengaktifkan)"
+  },
+  "menuSaveNote": {
+    "message": "Simpan pilihan sebagai Catatan"
+  },
+  "menuSavePrompt": {
+    "message": "Simpan pilihan sebagai Prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Pilihan disimpan sebagai Catatan!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Pilihan disimpan sebagai Prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Simpan Prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Prompt Tersimpan"
+  },
+  "btnSaveNote": {
+    "message": "Simpan Catatan"
+  },
+  "btnSavedNote": {
+    "message": "Catatan Tersimpan"
+  },
+  "btnSavedTitle": {
+    "message": "Sudah ada di ChatGPT Vault — klik untuk mengedit judul atau tag"
+  },
+  "btnCopy": {
+    "message": "Salin"
+  },
+  "btnCopyTitle": {
+    "message": "Salin teks biasa"
+  },
+  "btnCopyMarkdown": {
+    "message": "Salin Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Salin Markdown terformat"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt disisipkan!"
+  },
+  "errorComposerNotFound": {
+    "message": "Kotak input ChatGPT tidak ditemukan."
+  },
+  "toastNoteUpdated": {
+    "message": "Catatan diperbarui!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt diperbarui!"
+  },
+  "errorUpdateNote": {
+    "message": "Gagal memperbarui catatan"
+  },
+  "errorUpdatePrompt": {
+    "message": "Gagal memperbarui prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "Tidak dapat menyimpan prompt kosong"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Sudah disimpan — edit judul/tag"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt disimpan!"
+  },
+  "errorSavePrompt": {
+    "message": "Gagal menyimpan prompt"
+  },
+  "errorEmptyNote": {
+    "message": "Tidak dapat menyimpan catatan kosong"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Catatan disimpan sebagai Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Gagal menyimpan catatan"
+  },
+  "errorNoMessagesFound": {
+    "message": "Tidak ada pesan yang ditemukan untuk disimpan"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Tidak ada pesan yang ditemukan di halaman ini."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Utas sudah disimpan — edit judul/tag"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 pesan)"
+  },
+  "threadSavedWithCount": {
+    "message": "Utas disimpan ($1 pesan)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Gagal menyimpan seluruh utas"
+  },
+  "toastCopiedPlain": {
+    "message": "Disalin ke Papan Klip!"
+  },
+  "errorCopyText": {
+    "message": "Gagal menyalin teks"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown disalin ke Papan Klip!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Gagal menyalin Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Judul"
+  },
+  "toastLabelTags": {
+    "message": "Tag (pisahkan dengan koma)"
+  },
+  "toastPlaceholderTags": {
+    "message": "mis. tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Kolom ketik tidak ditemukan — prompt disalin saja"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Isi variabel untuk \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Masukkan nilai untuk $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Sisipkan Prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Cari prompt tersimpan berdasarkan judul, isi, atau tag..."
+  },
+  "paletteSaveThread": {
+    "message": "Simpan Utas"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Simpan seluruh percakapan sebagai catatan Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigasi · Enter Sisipkan · Esc Tutup"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Belum ada prompt tersimpan. Klik \"Simpan Prompt\" pada pesan mana pun di ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Tidak ada prompt yang cocok."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Prompt"
+  },
+  "fabTitle": {
+    "message": "Buka Pemilih Prompt ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Catatan dihapus"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Gagal menghapus catatan"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt dihapus"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Gagal menghapus prompt"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Gagal memperbarui catatan"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Gagal memperbarui prompt"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Tidak ada tab ChatGPT aktif — prompt disalin saja"
+  },
+  "popupNoticeInserted": {
+    "message": "Disisipkan ke ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Disalin saja — muat ulang tab ChatGPT untuk menyisipkan langsung"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Prompt terisi disalin!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault diaktifkan di ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault dijeda di ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Gagal memperbarui status ekstensi"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Buka percakapan ChatGPT terlebih dahulu"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Utas disimpan!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Muat ulang tab ChatGPT dan coba lagi"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Simpan seluruh percakapan ChatGPT sebagai catatan Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Ekspor / Impor Vault (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Nonaktifkan ChatGPT Vault di ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Aktifkan ChatGPT Vault di ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Aktif — klik untuk menonaktifkan di ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Nonaktif — klik untuk mengaktifkan di ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Dijeda di ChatGPT — tombol halaman & pintasan disembunyikan."
+  },
+  "pausedBannerEnable": {
+    "message": "Aktifkan"
+  },
+  "tabNotes": {
+    "message": "Catatan"
+  },
+  "tabPrompts": {
+    "message": "Prompt"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Cari..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Cari catatan, isi, atau tag..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Cari prompt, isi, atau tag..."
+  },
+  "searchClearTitle": {
+    "message": "Hapus pencarian"
+  },
+  "sortTitle": {
+    "message": "Urutkan item"
+  },
+  "sortPinnedNewest": {
+    "message": "Disematkan + Baru"
+  },
+  "sortNewest": {
+    "message": "Terbaru"
+  },
+  "sortOldest": {
+    "message": "Terlama"
+  },
+  "sortTitleAZ": {
+    "message": "Judul A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Semua"
+  },
+  "loadingVault": {
+    "message": "Memuat Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Catatan diperbarui"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt diperbarui"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown disalin ke papan klip"
+  },
+  "itemUnknownDate": {
+    "message": "Tanggal Tidak Diketahui"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Tidak ada catatan yang cocok"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Tidak ada prompt yang cocok"
+  },
+  "emptyNoNotes": {
+    "message": "Belum ada catatan tersimpan"
+  },
+  "emptyNoPrompts": {
+    "message": "Belum ada prompt tersimpan"
+  },
+  "emptyClearFilterHint": {
+    "message": "Coba hapus pencarian atau filter tag Anda."
+  },
+  "emptyNotesHint": {
+    "message": "Klik \"Simpan Catatan\" pada jawaban asisten mana pun di ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Klik \"Simpan Prompt\" pada pesan mana pun di ChatGPT, atau klik kanan teks yang dipilih."
+  },
+  "editTitlePlaceholder": {
+    "message": "Judul"
+  },
+  "editContentPlaceholder": {
+    "message": "Isi..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Disematkan"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Disimpan sebagai Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Variabel templat: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Ditanyakan:"
+  },
+  "showLess": {
+    "message": "Tampilkan lebih sedikit"
+  },
+  "showMore": {
+    "message": "Tampilkan lebih banyak"
+  },
+  "tagRemoveTitle": {
+    "message": "Klik untuk menghapus tag"
+  },
+  "tagAddPlaceholder": {
+    "message": "Tambah tag..."
+  },
+  "tagAddButton": {
+    "message": "Tambah Tag"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Buka chat sumber"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Sumber"
+  },
+  "itemInsertTitle": {
+    "message": "Sisipkan langsung ke kolom ketik ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Sisipkan"
+  },
+  "itemUnpinTitle": {
+    "message": "Lepas sematan"
+  },
+  "itemPinTitle": {
+    "message": "Sematkan ke atas"
+  },
+  "itemCancelEditTitle": {
+    "message": "Batalkan pengeditan"
+  },
+  "itemEditTitle": {
+    "message": "Edit judul & isi"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Isi variabel & salin"
+  },
+  "itemCopyTextTitle": {
+    "message": "Salin teks"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Salin sebagai Markdown (dengan metadata)"
+  },
+  "itemDownloadedMd": {
+    "message": "File .md diunduh"
+  },
+  "itemExportMdTitle": {
+    "message": "Ekspor sebagai file .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Hapus catatan"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Hapus prompt"
+  },
+  "varModalTitle": {
+    "message": "Isi Variabel Templat"
+  },
+  "varModalPlaceholder": {
+    "message": "Masukkan $1..."
+  },
+  "varModalPreview": {
+    "message": "Pratinjau"
+  },
+  "varModalInsertBtn": {
+    "message": "Sisipkan ke ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Salin Prompt Terisi"
+  },
+  "dataModalTitle": {
+    "message": "Ekspor / Impor Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Ekspor ($1 catatan, $2 prompt)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Ekspor Cadangan JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Ekspor Semua (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Impor Cadangan JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Gabungkan (pertahankan yang ada)"
+  },
+  "dataModalImportReplace": {
+    "message": "Ganti semua"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Pilih File JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 catatan & $2 prompt diekspor sebagai JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Gagal mengekspor JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 catatan & $2 prompt diekspor sebagai Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Gagal mengekspor Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Digabungkan! Vault kini memiliki $1 catatan & $2 prompt."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Diganti! Mengimpor $1 catatan & $2 prompt."
+  },
+  "dataModalImportFailed": {
+    "message": "Gagal mengimpor file cadangan."
+  },
+  "errorInvalidBackupObject": {
+    "message": "File cadangan tidak valid: diharapkan objek JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "File cadangan tidak berisi catatan atau prompt yang valid."
   }
 }

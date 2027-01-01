@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "گفتگوهای خود را در ChatGPT مثل یک حرفه‌ای مدیریت کنید"
+  },
+  "untitled": {
+    "message": "بدون عنوان"
+  },
+  "cancel": {
+    "message": "لغو"
+  },
+  "save": {
+    "message": "ذخیره"
+  },
+  "close": {
+    "message": "بستن"
+  },
+  "done": {
+    "message": "انجام شد"
+  },
+  "dismiss": {
+    "message": "بستن"
+  },
+  "back": {
+    "message": "بازگشت"
+  },
+  "copyFailed": {
+    "message": "کپی انجام نشد"
+  },
+  "copiedToClipboard": {
+    "message": "در کلیپ‌بورد کپی شد"
+  },
+  "errorExtensionUpdated": {
+    "message": "افزونه به‌روزرسانی شد! لطفاً صفحه را بازآوری کنید."
+  },
+  "storageUnavailableError": {
+    "message": "حافظه افزونه در دسترس نیست. لطفاً صفحه را بازآوری کنید."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (غیرفعال)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (برای فعال‌سازی chatgpt.com را باز کنید)"
+  },
+  "menuSaveNote": {
+    "message": "ذخیره متن انتخاب‌شده به‌عنوان یادداشت"
+  },
+  "menuSavePrompt": {
+    "message": "ذخیره متن انتخاب‌شده به‌عنوان پرامپت"
+  },
+  "toastSelectionSavedNote": {
+    "message": "متن انتخاب‌شده به‌عنوان یادداشت ذخیره شد!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "متن انتخاب‌شده به‌عنوان پرامپت ذخیره شد!"
+  },
+  "btnSavePrompt": {
+    "message": "ذخیره پرامپت"
+  },
+  "btnSavedPrompt": {
+    "message": "پرامپت ذخیره شد"
+  },
+  "btnSaveNote": {
+    "message": "ذخیره یادداشت"
+  },
+  "btnSavedNote": {
+    "message": "یادداشت ذخیره شد"
+  },
+  "btnSavedTitle": {
+    "message": "از قبل در ChatGPT Vault موجود است — برای ویرایش عنوان یا برچسب‌ها کلیک کنید"
+  },
+  "btnCopy": {
+    "message": "کپی"
+  },
+  "btnCopyTitle": {
+    "message": "کپی متن ساده"
+  },
+  "btnCopyMarkdown": {
+    "message": "کپی Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "کپی Markdown قالب‌بندی‌شده"
+  },
+  "toastPromptInserted": {
+    "message": "پرامپت درج شد!"
+  },
+  "errorComposerNotFound": {
+    "message": "کادر ورودی ChatGPT پیدا نشد."
+  },
+  "toastNoteUpdated": {
+    "message": "یادداشت به‌روزرسانی شد!"
+  },
+  "toastPromptUpdated": {
+    "message": "پرامپت به‌روزرسانی شد!"
+  },
+  "errorUpdateNote": {
+    "message": "خطا در به‌روزرسانی یادداشت"
+  },
+  "errorUpdatePrompt": {
+    "message": "خطا در به‌روزرسانی پرامپت"
+  },
+  "errorEmptyPrompt": {
+    "message": "امکان ذخیره پرامپت خالی وجود ندارد"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "از قبل ذخیره شده — عنوان یا برچسب‌ها را ویرایش کنید"
+  },
+  "toastPromptSaved": {
+    "message": "پرامپت ذخیره شد!"
+  },
+  "errorSavePrompt": {
+    "message": "خطا در ذخیره پرامپت"
+  },
+  "errorEmptyNote": {
+    "message": "امکان ذخیره یادداشت خالی وجود ندارد"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "یادداشت به‌صورت Markdown ذخیره شد!"
+  },
+  "errorSaveNote": {
+    "message": "خطا در ذخیره یادداشت"
+  },
+  "errorNoMessagesFound": {
+    "message": "پیامی برای ذخیره پیدا نشد"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "پیامی در این صفحه پیدا نشد."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "رشته گفتگو از قبل ذخیره شده — عنوان یا برچسب‌ها را ویرایش کنید"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 پیام)"
+  },
+  "threadSavedWithCount": {
+    "message": "رشته گفتگو ذخیره شد ($1 پیام)!"
+  },
+  "errorSaveFullThread": {
+    "message": "خطا در ذخیره کل رشته گفتگو"
+  },
+  "toastCopiedPlain": {
+    "message": "در کلیپ‌بورد کپی شد!"
+  },
+  "errorCopyText": {
+    "message": "خطا در کپی کردن متن"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown در کلیپ‌بورد کپی شد!"
+  },
+  "errorCopyMarkdown": {
+    "message": "خطا در کپی کردن Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "عنوان"
+  },
+  "toastLabelTags": {
+    "message": "برچسب‌ها (جدا شده با کاما)"
+  },
+  "toastPlaceholderTags": {
+    "message": "مثلاً tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "ویرایشگر پیدا نشد — به‌جای آن پرامپت کپی شد"
+  },
+  "paletteFillVarsTitle": {
+    "message": "پر کردن متغیرها برای «$1»"
+  },
+  "paletteVarPlaceholder": {
+    "message": "مقدار $1 را وارد کنید..."
+  },
+  "paletteInsertPrompt": {
+    "message": "درج پرامپت"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "جستجوی پرامپت‌های ذخیره‌شده بر اساس عنوان، محتوا یا برچسب..."
+  },
+  "paletteSaveThread": {
+    "message": "ذخیره رشته"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "ذخیره کل گفتگو به‌عنوان یک یادداشت Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ پیمایش · Enter درج · Esc بستن"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "هنوز پرامپتی ذخیره نشده است. روی هر پیامی در ChatGPT گزینه «ذخیره پرامپت» را کلیک کنید."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "پرامپت منطبقی پیدا نشد."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 متغیر}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 متغیر}}"
+  },
+  "fabLabel": {
+    "message": "پرامپت‌ها"
+  },
+  "fabTitle": {
+    "message": "باز کردن انتخابگر پرامپت ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "یادداشت حذف شد"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "حذف یادداشت ناموفق بود"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "پرامپت حذف شد"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "حذف پرامپت ناموفق بود"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "به‌روزرسانی یادداشت ناموفق بود"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "به‌روزرسانی پرامپت ناموفق بود"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "تب فعال ChatGPT وجود ندارد — به‌جای آن پرامپت کپی شد"
+  },
+  "popupNoticeInserted": {
+    "message": "در ChatGPT درج شد!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "به‌جای آن کپی شد — برای درج مستقیم تب ChatGPT را بازآوری کنید"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "پرامپت تکمیل‌شده کپی شد!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault در ChatGPT فعال شد"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault در ChatGPT متوقف شد"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "تغییر وضعیت افزونه ناموفق بود"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "ابتدا یک گفتگوی ChatGPT را باز کنید"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "رشته گفتگو ذخیره شد!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "تب ChatGPT را بازآوری کرده و دوباره تلاش کنید"
+  },
+  "headerSaveThreadTitle": {
+    "message": "ذخیره کل گفتگوی ChatGPT به‌عنوان یک یادداشت Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "برون‌بری / درون‌ریزی Vault (JSON و Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "غیرفعال کردن ChatGPT Vault در ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "فعال کردن ChatGPT Vault در ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "فعال — برای غیرفعال کردن در ChatGPT کلیک کنید"
+  },
+  "headerEnableTitle": {
+    "message": "غیرفعال — برای فعال کردن در ChatGPT کلیک کنید"
+  },
+  "pausedBannerText": {
+    "message": "در ChatGPT متوقف شده — دکمه‌های صفحه و میان‌بر پنهان هستند."
+  },
+  "pausedBannerEnable": {
+    "message": "فعال‌سازی"
+  },
+  "tabNotes": {
+    "message": "یادداشت‌ها"
+  },
+  "tabPrompts": {
+    "message": "پرامپت‌ها"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "جستجو..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "جستجوی یادداشت‌ها، محتوا یا برچسب‌ها..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "جستجوی پرامپت‌ها، محتوا یا برچسب‌ها..."
+  },
+  "searchClearTitle": {
+    "message": "پاک کردن جستجو"
+  },
+  "sortTitle": {
+    "message": "مرتب‌سازی موارد"
+  },
+  "sortPinnedNewest": {
+    "message": "سنجاق‌شده + جدیدترین"
+  },
+  "sortNewest": {
+    "message": "جدیدترین"
+  },
+  "sortOldest": {
+    "message": "قدیمی‌ترین"
+  },
+  "sortTitleAZ": {
+    "message": "عنوان A–Z"
+  },
+  "tagFilterAll": {
+    "message": "همه"
+  },
+  "loadingVault": {
+    "message": "در حال بارگذاری Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "یادداشت به‌روزرسانی شد"
+  },
+  "itemPromptUpdated": {
+    "message": "پرامپت به‌روزرسانی شد"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown در کلیپ‌بورد کپی شد"
+  },
+  "itemUnknownDate": {
+    "message": "تاریخ نامشخص"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "یادداشت منطبقی پیدا نشد"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "پرامپت منطبقی پیدا نشد"
+  },
+  "emptyNoNotes": {
+    "message": "هنوز یادداشتی ذخیره نشده است"
+  },
+  "emptyNoPrompts": {
+    "message": "هنوز پرامپتی ذخیره نشده است"
+  },
+  "emptyClearFilterHint": {
+    "message": "پاک کردن جستجو یا فیلتر برچسب را امتحان کنید."
+  },
+  "emptyNotesHint": {
+    "message": "روی هر پاسخ دستیار در ChatGPT گزینه «ذخیره یادداشت» را کلیک کنید."
+  },
+  "emptyPromptsHint": {
+    "message": "روی هر پیام در ChatGPT گزینه «ذخیره پرامپت» را کلیک کنید یا روی متن انتخاب‌شده راست‌کلیک کنید."
+  },
+  "editTitlePlaceholder": {
+    "message": "عنوان"
+  },
+  "editContentPlaceholder": {
+    "message": "محتوا..."
+  },
+  "pinIndicatorTitle": {
+    "message": "سنجاق‌شده"
+  },
+  "badgeMarkdownTitle": {
+    "message": "ذخیره‌شده به‌صورت Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "متغیرهای الگو: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "پرسش:"
+  },
+  "showLess": {
+    "message": "نمایش کمتر"
+  },
+  "showMore": {
+    "message": "نمایش بیشتر"
+  },
+  "tagRemoveTitle": {
+    "message": "برای حذف برچسب کلیک کنید"
+  },
+  "tagAddPlaceholder": {
+    "message": "افزودن برچسب..."
+  },
+  "tagAddButton": {
+    "message": "افزودن برچسب"
+  },
+  "itemSourceLinkTitle": {
+    "message": "باز کردن گفتگوی منبع"
+  },
+  "itemSourceLinkLabel": {
+    "message": "منبع"
+  },
+  "itemInsertTitle": {
+    "message": "درج مستقیم در کادر ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "درج"
+  },
+  "itemUnpinTitle": {
+    "message": "برداشتن سنجاق"
+  },
+  "itemPinTitle": {
+    "message": "سنجاق به بالا"
+  },
+  "itemCancelEditTitle": {
+    "message": "لغو ویرایش"
+  },
+  "itemEditTitle": {
+    "message": "ویرایش عنوان و محتوا"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "پر کردن متغیرها و کپی"
+  },
+  "itemCopyTextTitle": {
+    "message": "کپی متن"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "کپی به‌عنوان Markdown (با فراداده)"
+  },
+  "itemDownloadedMd": {
+    "message": "فایل .md بارگیری شد"
+  },
+  "itemExportMdTitle": {
+    "message": "برون‌بری به‌عنوان فایل .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "حذف یادداشت"
+  },
+  "itemDeletePromptTitle": {
+    "message": "حذف پرامپت"
+  },
+  "varModalTitle": {
+    "message": "پر کردن متغیرهای الگو"
+  },
+  "varModalPlaceholder": {
+    "message": "$1 را وارد کنید..."
+  },
+  "varModalPreview": {
+    "message": "پیش‌نمایش"
+  },
+  "varModalInsertBtn": {
+    "message": "درج در ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "کپی پرامپت تکمیل‌شده"
+  },
+  "dataModalTitle": {
+    "message": "برون‌بری / درون‌ریزی Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "برون‌بری ($1 یادداشت، $2 پرامپت)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "برون‌بری پشتیبان JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "برون‌بری همه (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "درون‌ریزی پشتیبان JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "ادغام (حفظ موارد فعلی)"
+  },
+  "dataModalImportReplace": {
+    "message": "جایگزینی همه"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "انتخاب فایل JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 یادداشت و $2 پرامپت به‌صورت JSON برون‌بری شدند."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "برون‌بری JSON ناموفق بود."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 یادداشت و $2 پرامپت به‌صورت Markdown برون‌بری شدند."
+  },
+  "dataModalExportMdFailed": {
+    "message": "برون‌بری Markdown ناموفق بود."
+  },
+  "dataModalMergedStatus": {
+    "message": "ادغام شد! Vault اکنون دارای $1 یادداشت و $2 پرامپت است."
+  },
+  "dataModalReplacedStatus": {
+    "message": "جایگزین شد! $1 یادداشت و $2 پرامپت درون‌ریزی شدند."
+  },
+  "dataModalImportFailed": {
+    "message": "درون‌ریزی فایل پشتیبان ناموفق بود."
+  },
+  "errorInvalidBackupObject": {
+    "message": "فایل پشتیبان نامعتبر است: یک شیء JSON انتظار می‌رفت."
+  },
+  "errorEmptyBackup": {
+    "message": "فایل پشتیبان حاوی هیچ یادداشت یا پرامپت معتبری نیست."
   }
 }

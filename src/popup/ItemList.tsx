@@ -4,6 +4,7 @@ import type { SavedItem, VaultKind } from "../types";
 import { copyMarkdown, copyText } from "../services/clipboard";
 import { itemToMarkdown, slugifyFilename } from "../services/markdown";
 import { extractTemplateVariables } from "../services/templates";
+import { getUILocale, t } from "../utils/i18n";
 
 interface ItemListProps {
     kind: VaultKind;
@@ -77,11 +78,11 @@ export default function ItemList({
     };
 
     const saveEditing = (item: SavedItem) => {
-        const nextTitle = editTitle.trim() || item.title || "Untitled";
+        const nextTitle = editTitle.trim() || item.title || t("untitled");
         const nextContent = editContent.trim() ? editContent : item.content;
         onUpdateItem(item.id, { title: nextTitle, content: nextContent });
         cancelEditing();
-        onNotify?.(kind === "note" ? "Note updated" : "Prompt updated", "success");
+        onNotify?.(kind === "note" ? t("itemNoteUpdated") : t("itemPromptUpdated"), "success");
     };
 
     const handleCopy = async (item: SavedItem, e: MouseEvent<HTMLButtonElement>) => {
@@ -94,10 +95,10 @@ export default function ItemList({
             const btn = e.currentTarget;
             await copyText(item.content);
             flashButtonCheck(btn);
-            onNotify?.("Copied to clipboard", "success");
+            onNotify?.(t("copiedToClipboard"), "success");
         } catch (err) {
             console.error("Copy failed", err);
-            onNotify?.("Copy failed", "error");
+            onNotify?.(t("copyFailed"), "error");
         }
     };
 
@@ -107,10 +108,10 @@ export default function ItemList({
             const btn = e.currentTarget;
             await copyMarkdown(itemToMarkdown(item, kind));
             flashButtonCheck(btn);
-            onNotify?.("Copied Markdown to clipboard", "success");
+            onNotify?.(t("itemCopiedMarkdown"), "success");
         } catch (err) {
             console.error("Copy markdown failed", err);
-            onNotify?.("Copy failed", "error");
+            onNotify?.(t("copyFailed"), "error");
         }
     };
 
@@ -140,14 +141,14 @@ export default function ItemList({
     const formatDate = (dateStr: string) => {
         try {
             const date = new Date(dateStr);
-            return date.toLocaleDateString(undefined, {
+            return date.toLocaleDateString(getUILocale(), {
                 month: "short",
                 day: "numeric",
                 hour: "2-digit",
                 minute: "2-digit",
             });
         } catch {
-            return "Unknown Date";
+            return t("itemUnknownDate");
         }
     };
 
@@ -157,15 +158,19 @@ export default function ItemList({
                 <div className="empty-icon">{kind === "note" ? "📝" : "💾"}</div>
                 <p className="empty-text">
                     {hasActiveFilter
-                        ? `No matching ${kind}s found`
-                        : `No ${kind}s saved yet`}
+                        ? kind === "note"
+                            ? t("emptyNoMatchingNotes")
+                            : t("emptyNoMatchingPrompts")
+                        : kind === "note"
+                          ? t("emptyNoNotes")
+                          : t("emptyNoPrompts")}
                 </p>
                 <p className="empty-subtext">
                     {hasActiveFilter
-                        ? "Try clearing your search or tag filter."
+                        ? t("emptyClearFilterHint")
                         : kind === "note"
-                            ? 'Click "Save Note" on any assistant answer in ChatGPT.'
-                            : 'Click "Save Prompt" on any message in ChatGPT, or right-click selected text.'}
+                          ? t("emptyNotesHint")
+                          : t("emptyPromptsHint")}
                 </p>
             </div>
         );
@@ -189,7 +194,7 @@ export default function ItemList({
                                     className="edit-title-input"
                                     value={editTitle}
                                     onChange={(e) => setEditTitle(e.target.value)}
-                                    placeholder="Title"
+                                    placeholder={t("editTitlePlaceholder")}
                                     autoFocus
                                 />
                                 <textarea
@@ -197,14 +202,14 @@ export default function ItemList({
                                     value={editContent}
                                     onChange={(e) => setEditContent(e.target.value)}
                                     rows={5}
-                                    placeholder="Content..."
+                                    placeholder={t("editContentPlaceholder")}
                                 />
                                 <div className="edit-actions">
                                     <button type="button" className="btn-secondary btn-sm" onClick={cancelEditing}>
-                                        Cancel
+                                        {t("cancel")}
                                     </button>
                                     <button type="button" className="btn-primary btn-sm" onClick={() => saveEditing(item)}>
-                                        Save
+                                        {t("save")}
                                     </button>
                                 </div>
                             </div>
@@ -212,7 +217,7 @@ export default function ItemList({
                             <>
                                 <div className="item-header">
                                     <h4 className="item-title">
-                                        {item.pinned && <span className="pin-indicator" title="Pinned">📌 </span>}
+                                        {item.pinned && <span className="pin-indicator" title={t("pinIndicatorTitle")}>📌 </span>}
                                         {item.title}
                                     </h4>
                                     <span className="item-date">{formatDate(item.createdAt)}</span>
@@ -221,16 +226,18 @@ export default function ItemList({
                                 {(item.format === "markdown" || templateVars.length > 0) && (
                                     <div className="meta-badges">
                                         {item.format === "markdown" && (
-                                            <span className="meta-badge meta-badge--md" title="Saved as Markdown">
+                                            <span className="meta-badge meta-badge--md" title={t("badgeMarkdownTitle")}>
                                                 MD
                                             </span>
                                         )}
                                         {templateVars.length > 0 && (
                                             <span
                                                 className="meta-badge meta-badge--var"
-                                                title={`Template variables: ${templateVars.map((v) => `{{${v}}}`).join(", ")}`}
+                                                title={t("badgeVarsTitle", [templateVars.map((v) => `{{${v}}}`).join(", ")])}
                                             >
-                                                {`{{${templateVars.length} var${templateVars.length > 1 ? "s" : ""}}}`}
+                                                {templateVars.length > 1
+                                                    ? t("badgeVarPlural", [String(templateVars.length)])
+                                                    : t("badgeVarSingular", [String(templateVars.length)])}
                                             </span>
                                         )}
                                     </div>
@@ -243,7 +250,7 @@ export default function ItemList({
                                             className="source-prompt-toggle"
                                             onClick={() => togglePromptPreview(item.id)}
                                         >
-                                            {expandedPrompts[item.id] ? "▾" : "▸"} Asked:{" "}
+                                            {expandedPrompts[item.id] ? "▾" : "▸"} {t("sourcePromptAsked")}{" "}
                                             <span>{item.sourcePrompt.replace(/\s+/g, " ").slice(0, 60)}{item.sourcePrompt.length > 60 ? "..." : ""}</span>
                                         </button>
                                         {expandedPrompts[item.id] && (
@@ -258,7 +265,7 @@ export default function ItemList({
 
                                 {isLong && (
                                     <button type="button" className="expand-toggle" onClick={() => toggleExpand(item.id)}>
-                                        {isExpanded ? "Show less" : "Show more"}
+                                        {isExpanded ? t("showLess") : t("showMore")}
                                     </button>
                                 )}
                             </>
@@ -269,7 +276,7 @@ export default function ItemList({
                                 <span
                                     key={tag}
                                     className="tag-badge"
-                                    title="Click to remove tag"
+                                    title={t("tagRemoveTitle")}
                                     style={{ cursor: "pointer" }}
                                     onClick={() => handleRemoveTag(item, tag)}
                                 >
@@ -282,7 +289,7 @@ export default function ItemList({
                                     <input
                                         type="text"
                                         className="tag-input"
-                                        placeholder="Add tag(s)..."
+                                        placeholder={t("tagAddPlaceholder")}
                                         value={tagInputs[item.id] || ""}
                                         autoFocus
                                         onChange={(e) =>
@@ -300,7 +307,7 @@ export default function ItemList({
                                 </div>
                             ) : (
                                 <button type="button" className="add-tag-btn" onClick={() => handleAddTag(item.id)}>
-                                    <span>+</span> Add Tag
+                                    <span>+</span> {t("tagAddButton")}
                                 </button>
                             )}
                         </div>
@@ -312,14 +319,14 @@ export default function ItemList({
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="item-chat-link"
-                                    title="Open source chat"
+                                    title={t("itemSourceLinkTitle")}
                                 >
                                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                                         <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
                                         <polyline points="15 3 21 3 21 9"></polyline>
                                         <line x1="10" y1="14" x2="21" y2="3"></line>
                                     </svg>
-                                    <span>Source</span>
+                                    <span>{t("itemSourceLinkLabel")}</span>
                                 </a>
                             ) : (
                                 <div />
@@ -331,13 +338,13 @@ export default function ItemList({
                                         type="button"
                                         className="insert-pill-btn"
                                         onClick={() => onInsertPrompt(item)}
-                                        title="Insert directly into ChatGPT composer"
+                                        title={t("itemInsertTitle")}
                                     >
                                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                                             <line x1="22" y1="2" x2="11" y2="13"></line>
                                             <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
                                         </svg>
-                                        <span>Insert</span>
+                                        <span>{t("itemInsertLabel")}</span>
                                     </button>
                                 )}
 
@@ -345,7 +352,7 @@ export default function ItemList({
                                     type="button"
                                     className={`action-btn ${item.pinned ? "action-btn--active" : ""}`}
                                     onClick={() => onUpdateItem(item.id, { pinned: !item.pinned })}
-                                    title={item.pinned ? "Unpin" : "Pin to top"}
+                                    title={item.pinned ? t("itemUnpinTitle") : t("itemPinTitle")}
                                 >
                                     <svg width="13" height="13" viewBox="0 0 24 24" fill={item.pinned ? "currentColor" : "none"} stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                         <path d="M12 17v5"></path>
@@ -357,7 +364,7 @@ export default function ItemList({
                                     type="button"
                                     className={`action-btn ${isEditing ? "action-btn--active" : ""}`}
                                     onClick={() => (isEditing ? cancelEditing() : startEditing(item))}
-                                    title={isEditing ? "Cancel editing" : "Edit title & content"}
+                                    title={isEditing ? t("itemCancelEditTitle") : t("itemEditTitle")}
                                 >
                                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                         <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
@@ -369,7 +376,7 @@ export default function ItemList({
                                     type="button"
                                     className="action-btn"
                                     onClick={(e) => handleCopy(item, e)}
-                                    title={templateVars.length > 0 ? "Fill variables & copy" : "Copy text"}
+                                    title={templateVars.length > 0 ? t("itemFillVarsCopyTitle") : t("itemCopyTextTitle")}
                                 >
                                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                         <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
@@ -382,7 +389,7 @@ export default function ItemList({
                                         type="button"
                                         className="action-btn"
                                         onClick={(e) => handleCopyMd(item, e)}
-                                        title="Copy as Markdown (with metadata)"
+                                        title={t("itemCopyMdMetaTitle")}
                                     >
                                         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
@@ -398,9 +405,9 @@ export default function ItemList({
                                     className="action-btn"
                                     onClick={() => {
                                         downloadMarkdown(item, kind);
-                                        onNotify?.("Downloaded .md file", "success");
+                                        onNotify?.(t("itemDownloadedMd"), "success");
                                     }}
-                                    title="Export as .md file"
+                                    title={t("itemExportMdTitle")}
                                 >
                                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                         <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -413,7 +420,7 @@ export default function ItemList({
                                     type="button"
                                     className="action-btn delete"
                                     onClick={() => onDelete(item.id)}
-                                    title={`Delete ${kind}`}
+                                    title={kind === "note" ? t("itemDeleteNoteTitle") : t("itemDeletePromptTitle")}
                                 >
                                     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                                         <polyline points="3 6 5 6 21 6"></polyline>

@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Urus sembang dalam ChatGPT seperti seorang profesional"
+  },
+  "untitled": {
+    "message": "Tanpa Tajuk"
+  },
+  "cancel": {
+    "message": "Batal"
+  },
+  "save": {
+    "message": "Simpan"
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "done": {
+    "message": "Selesai"
+  },
+  "dismiss": {
+    "message": "Tutup"
+  },
+  "back": {
+    "message": "Kembali"
+  },
+  "copyFailed": {
+    "message": "Gagal menyalin"
+  },
+  "copiedToClipboard": {
+    "message": "Disalin ke papan keratan"
+  },
+  "errorExtensionUpdated": {
+    "message": "Sambungan dikemas kini! Sila muat semula halaman."
+  },
+  "storageUnavailableError": {
+    "message": "Storan sambungan tidak tersedia. Sila muat semula halaman."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Dilumpuhkan)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Buka chatgpt.com untuk mengaktifkan)"
+  },
+  "menuSaveNote": {
+    "message": "Simpan pilihan sebagai Nota"
+  },
+  "menuSavePrompt": {
+    "message": "Simpan pilihan sebagai Prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Pilihan disimpan sebagai Nota!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Pilihan disimpan sebagai Prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Simpan Prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Prompt Disimpan"
+  },
+  "btnSaveNote": {
+    "message": "Simpan Nota"
+  },
+  "btnSavedNote": {
+    "message": "Nota Disimpan"
+  },
+  "btnSavedTitle": {
+    "message": "Sudah ada dalam ChatGPT Vault — klik untuk mengedit tajuk atau tag"
+  },
+  "btnCopy": {
+    "message": "Salin"
+  },
+  "btnCopyTitle": {
+    "message": "Salin teks biasa"
+  },
+  "btnCopyMarkdown": {
+    "message": "Salin Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Salin Markdown berformat"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt dimasukkan!"
+  },
+  "errorComposerNotFound": {
+    "message": "Kotak input ChatGPT tidak ditemui."
+  },
+  "toastNoteUpdated": {
+    "message": "Nota dikemas kini!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt dikemas kini!"
+  },
+  "errorUpdateNote": {
+    "message": "Ralat mengemas kini nota"
+  },
+  "errorUpdatePrompt": {
+    "message": "Ralat mengemas kini prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "Tidak boleh menyimpan prompt kosong"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Sudah disimpan — edit tajuk/tag"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt disimpan!"
+  },
+  "errorSavePrompt": {
+    "message": "Ralat menyimpan prompt"
+  },
+  "errorEmptyNote": {
+    "message": "Tidak boleh menyimpan nota kosong"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Nota disimpan sebagai Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Ralat menyimpan nota"
+  },
+  "errorNoMessagesFound": {
+    "message": "Tiada mesej ditemui untuk disimpan"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Tiada mesej ditemui pada halaman ini."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Perbualan sudah disimpan — edit tajuk/tag"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 mesej)"
+  },
+  "threadSavedWithCount": {
+    "message": "Perbualan disimpan ($1 mesej)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Ralat menyimpan keseluruhan perbualan"
+  },
+  "toastCopiedPlain": {
+    "message": "Disalin ke Papan Keratan!"
+  },
+  "errorCopyText": {
+    "message": "Ralat menyalin teks"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown disalin ke Papan Keratan!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Ralat menyalin Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Tajuk"
+  },
+  "toastLabelTags": {
+    "message": "Tag (dipisahkan dengan koma)"
+  },
+  "toastPlaceholderTags": {
+    "message": "cth. tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Pengarang tidak ditemui — prompt disalin sebaliknya"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Isi pemboleh ubah untuk \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Masukkan nilai untuk $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Masukkan Prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Cari prompt disimpan mengikut tajuk, kandungan atau tag..."
+  },
+  "paletteSaveThread": {
+    "message": "Simpan Perbualan"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Simpan keseluruhan perbualan sebagai nota Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigasi · Enter Masukkan · Esc Tutup"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Belum ada prompt disimpan. Klik \"Simpan Prompt\" pada mana-mana mesej dalam ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Tiada prompt yang sepadan ditemui."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Prompt"
+  },
+  "fabTitle": {
+    "message": "Buka Pemilih Prompt ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Nota dipadamkan"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Gagal memadamkan nota"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt dipadamkan"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Gagal memadamkan prompt"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Gagal mengemas kini nota"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Gagal mengemas kini prompt"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Tiada tab ChatGPT aktif — prompt disalin sebaliknya"
+  },
+  "popupNoticeInserted": {
+    "message": "Dimasukkan ke dalam ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Disalin sebaliknya — muat semula tab ChatGPT untuk memasukkan secara terus"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Prompt yang diisi disalin!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault didayakan pada ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault dijeda pada ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Gagal mengemas kini status sambungan"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Buka perbualan ChatGPT dahulu"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Perbualan disimpan!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Muat semula tab ChatGPT dan cuba lagi"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Simpan keseluruhan perbualan ChatGPT sebagai nota Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Eksport / Import Vault (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Lumpuhkan ChatGPT Vault pada ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Dayakan ChatGPT Vault pada ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Didayakan — klik untuk melumpuhkan pada ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Dilumpuhkan — klik untuk mendayakan pada ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Dijeda pada ChatGPT — butang halaman & pintasan disembunyikan."
+  },
+  "pausedBannerEnable": {
+    "message": "Dayakan"
+  },
+  "tabNotes": {
+    "message": "Nota"
+  },
+  "tabPrompts": {
+    "message": "Prompt"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Cari..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Cari nota, kandungan atau tag..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Cari prompt, kandungan atau tag..."
+  },
+  "searchClearTitle": {
+    "message": "Kosongkan carian"
+  },
+  "sortTitle": {
+    "message": "Isih item"
+  },
+  "sortPinnedNewest": {
+    "message": "Disemat + Baharu"
+  },
+  "sortNewest": {
+    "message": "Terbaharu"
+  },
+  "sortOldest": {
+    "message": "Terlama"
+  },
+  "sortTitleAZ": {
+    "message": "Tajuk A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Semua"
+  },
+  "loadingVault": {
+    "message": "Memuatkan Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Nota dikemas kini"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt dikemas kini"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown disalin ke papan keratan"
+  },
+  "itemUnknownDate": {
+    "message": "Tarikh Tidak Diketahui"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Tiada nota sepadan ditemui"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Tiada prompt sepadan ditemui"
+  },
+  "emptyNoNotes": {
+    "message": "Belum ada nota disimpan"
+  },
+  "emptyNoPrompts": {
+    "message": "Belum ada prompt disimpan"
+  },
+  "emptyClearFilterHint": {
+    "message": "Cuba kosongkan carian atau penapis tag anda."
+  },
+  "emptyNotesHint": {
+    "message": "Klik \"Simpan Nota\" pada mana-mana jawapan pembantu dalam ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Klik \"Simpan Prompt\" pada mana-mana mesej dalam ChatGPT, atau klik kanan teks yang dipilih."
+  },
+  "editTitlePlaceholder": {
+    "message": "Tajuk"
+  },
+  "editContentPlaceholder": {
+    "message": "Kandungan..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Disemat"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Disimpan sebagai Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Pemboleh ubah templat: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Ditanya:"
+  },
+  "showLess": {
+    "message": "Tunjukkan kurang"
+  },
+  "showMore": {
+    "message": "Tunjukkan lagi"
+  },
+  "tagRemoveTitle": {
+    "message": "Klik untuk membuang tag"
+  },
+  "tagAddPlaceholder": {
+    "message": "Tambah tag..."
+  },
+  "tagAddButton": {
+    "message": "Tambah Tag"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Buka sembang sumber"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Sumber"
+  },
+  "itemInsertTitle": {
+    "message": "Masukkan terus ke dalam kotak input ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Masukkan"
+  },
+  "itemUnpinTitle": {
+    "message": "Nyahsemat"
+  },
+  "itemPinTitle": {
+    "message": "Semat ke atas"
+  },
+  "itemCancelEditTitle": {
+    "message": "Batal penyuntingan"
+  },
+  "itemEditTitle": {
+    "message": "Edit tajuk & kandungan"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Isi pemboleh ubah & salin"
+  },
+  "itemCopyTextTitle": {
+    "message": "Salin teks"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Salin sebagai Markdown (dengan metadata)"
+  },
+  "itemDownloadedMd": {
+    "message": "Fail .md dimuat turun"
+  },
+  "itemExportMdTitle": {
+    "message": "Eksport sebagai fail .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Padam nota"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Padam prompt"
+  },
+  "varModalTitle": {
+    "message": "Isi Pemboleh Ubah Templat"
+  },
+  "varModalPlaceholder": {
+    "message": "Masukkan $1..."
+  },
+  "varModalPreview": {
+    "message": "Pratonton"
+  },
+  "varModalInsertBtn": {
+    "message": "Masukkan ke ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Salin Prompt Diisi"
+  },
+  "dataModalTitle": {
+    "message": "Eksport / Import Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Eksport ($1 nota, $2 prompt)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Eksport Sandaran JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Eksport Semua (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Import Sandaran JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Gabung (kekalkan yang sedia ada)"
+  },
+  "dataModalImportReplace": {
+    "message": "Ganti semua"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Pilih Fail JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 nota & $2 prompt dieksport sebagai JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Gagal mengeksport JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 nota & $2 prompt dieksport sebagai Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Gagal mengeksport Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Digabungkan! Vault kini mempunyai $1 nota & $2 prompt."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Digantikan! $1 nota & $2 prompt diimport."
+  },
+  "dataModalImportFailed": {
+    "message": "Gagal mengimport fail sandaran."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Fail sandaran tidak sah: objek JSON dijangkakan."
+  },
+  "errorEmptyBackup": {
+    "message": "Fail sandaran tidak mengandungi nota atau prompt yang sah."
   }
 }

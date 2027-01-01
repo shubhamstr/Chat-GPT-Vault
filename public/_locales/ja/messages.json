@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "ChatGPTのチャットをプロのように管理"
+  },
+  "untitled": {
+    "message": "無題"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "done": {
+    "message": "完了"
+  },
+  "dismiss": {
+    "message": "閉じる"
+  },
+  "back": {
+    "message": "戻る"
+  },
+  "copyFailed": {
+    "message": "コピーに失敗しました"
+  },
+  "copiedToClipboard": {
+    "message": "クリップボードにコピーしました"
+  },
+  "errorExtensionUpdated": {
+    "message": "拡張機能が更新されました。ページを再読み込みしてください。"
+  },
+  "storageUnavailableError": {
+    "message": "拡張機能のストレージを利用できません。ページを再読み込みしてください。"
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault（無効）"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault（chatgpt.com を開いて有効化）"
+  },
+  "menuSaveNote": {
+    "message": "選択範囲をノートとして保存"
+  },
+  "menuSavePrompt": {
+    "message": "選択範囲をプロンプトとして保存"
+  },
+  "toastSelectionSavedNote": {
+    "message": "選択範囲をノートとして保存しました！"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "選択範囲をプロンプトとして保存しました！"
+  },
+  "btnSavePrompt": {
+    "message": "プロンプトを保存"
+  },
+  "btnSavedPrompt": {
+    "message": "保存済みプロンプト"
+  },
+  "btnSaveNote": {
+    "message": "ノートを保存"
+  },
+  "btnSavedNote": {
+    "message": "保存済みノート"
+  },
+  "btnSavedTitle": {
+    "message": "ChatGPT Vault に保存済み — クリックしてタイトルやタグを編集"
+  },
+  "btnCopy": {
+    "message": "コピー"
+  },
+  "btnCopyTitle": {
+    "message": "プレーンテキストをコピー"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown をコピー"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "書式付き Markdown をコピー"
+  },
+  "toastPromptInserted": {
+    "message": "プロンプトを挿入しました！"
+  },
+  "errorComposerNotFound": {
+    "message": "ChatGPT の入力欄が見つかりませんでした。"
+  },
+  "toastNoteUpdated": {
+    "message": "ノートを更新しました！"
+  },
+  "toastPromptUpdated": {
+    "message": "プロンプトを更新しました！"
+  },
+  "errorUpdateNote": {
+    "message": "ノートの更新エラー"
+  },
+  "errorUpdatePrompt": {
+    "message": "プロンプトの更新エラー"
+  },
+  "errorEmptyPrompt": {
+    "message": "空のプロンプトは保存できません"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "保存済み — タイトル・タグを編集"
+  },
+  "toastPromptSaved": {
+    "message": "プロンプトを保存しました！"
+  },
+  "errorSavePrompt": {
+    "message": "プロンプトの保存エラー"
+  },
+  "errorEmptyNote": {
+    "message": "空のノートは保存できません"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "ノートを Markdown として保存しました！"
+  },
+  "errorSaveNote": {
+    "message": "ノートの保存エラー"
+  },
+  "errorNoMessagesFound": {
+    "message": "保存するメッセージが見つかりません"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "このページにメッセージが見つかりません。"
+  },
+  "toastThreadAlreadySaved": {
+    "message": "スレッドは保存済み — タイトル・タグを編集"
+  },
+  "threadTitleWithCount": {
+    "message": "$1（$2 件）"
+  },
+  "threadSavedWithCount": {
+    "message": "スレッドを保存しました（$1 件のメッセージ）！"
+  },
+  "errorSaveFullThread": {
+    "message": "スレッド全体の保存エラー"
+  },
+  "toastCopiedPlain": {
+    "message": "クリップボードにコピーしました！"
+  },
+  "errorCopyText": {
+    "message": "テキストのコピーエラー"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown をクリップボードにコピーしました！"
+  },
+  "errorCopyMarkdown": {
+    "message": "Markdown のコピーエラー"
+  },
+  "toastLabelTitle": {
+    "message": "タイトル"
+  },
+  "toastLabelTags": {
+    "message": "タグ（カンマ区切り）"
+  },
+  "toastPlaceholderTags": {
+    "message": "例: tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "入力欄が見つからないため、プロンプトをコピーしました"
+  },
+  "paletteFillVarsTitle": {
+    "message": "\"$1\" の変数を入力"
+  },
+  "paletteVarPlaceholder": {
+    "message": "$1 の値を入力..."
+  },
+  "paletteInsertPrompt": {
+    "message": "プロンプトを挿入"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "タイトル、内容、タグで保存済みプロンプトを検索..."
+  },
+  "paletteSaveThread": {
+    "message": "スレッドを保存"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "会話全体を Markdown ノートとして保存"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ 移動 · Enter 挿入 · Esc 閉じる"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "保存されたプロンプトはまだありません。ChatGPT の任意のメッセージで「プロンプトを保存」をクリックしてください。"
+  },
+  "paletteEmptyNoMatch": {
+    "message": "一致するプロンプトが見つかりません。"
+  },
+  "badgeVarSingular": {
+    "message": "{{変数 $1 個}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{変数 $1 個}}"
+  },
+  "fabLabel": {
+    "message": "プロンプト"
+  },
+  "fabTitle": {
+    "message": "ChatGPT Vault プロンプトピッカーを開く ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "ノートを削除しました"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "ノートの削除に失敗しました"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "プロンプトを削除しました"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "プロンプトの削除に失敗しました"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "ノートの更新に失敗しました"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "プロンプトの更新に失敗しました"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "アクティブな ChatGPT タブがないため、プロンプトをコピーしました"
+  },
+  "popupNoticeInserted": {
+    "message": "ChatGPT に挿入しました！"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "代わりにコピーしました — 直接挿入するには ChatGPT タブを再読み込みしてください"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "入力済みプロンプトをコピーしました！"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT で ChatGPT Vault を有効にしました"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT で ChatGPT Vault を一時停止しました"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "拡張機能の状態の更新に失敗しました"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "先に ChatGPT の会話を開いてください"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "スレッドを保存しました！"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "ChatGPT タブを再読み込みしてもう一度お試しください"
+  },
+  "headerSaveThreadTitle": {
+    "message": "ChatGPT の会話全体を Markdown ノートとして保存"
+  },
+  "headerExportImportTitle": {
+    "message": "Vault のエクスポート / インポート（JSON と Markdown）"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT で ChatGPT Vault を無効にする"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT で ChatGPT Vault を有効にする"
+  },
+  "headerDisableTitle": {
+    "message": "有効 — クリックして ChatGPT で無効化"
+  },
+  "headerEnableTitle": {
+    "message": "無効 — クリックして ChatGPT で有効化"
+  },
+  "pausedBannerText": {
+    "message": "ChatGPT で一時停止中 — ページ上のボタンとショートカットは非表示です。"
+  },
+  "pausedBannerEnable": {
+    "message": "有効化"
+  },
+  "tabNotes": {
+    "message": "ノート"
+  },
+  "tabPrompts": {
+    "message": "プロンプト"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "検索..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "ノート、内容、タグを検索..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "プロンプト、内容、タグを検索..."
+  },
+  "searchClearTitle": {
+    "message": "検索をクリア"
+  },
+  "sortTitle": {
+    "message": "並び替え"
+  },
+  "sortPinnedNewest": {
+    "message": "ピン留め + 新着順"
+  },
+  "sortNewest": {
+    "message": "新しい順"
+  },
+  "sortOldest": {
+    "message": "古い順"
+  },
+  "sortTitleAZ": {
+    "message": "タイトル A–Z"
+  },
+  "tagFilterAll": {
+    "message": "すべて"
+  },
+  "loadingVault": {
+    "message": "Vault を読み込み中..."
+  },
+  "itemNoteUpdated": {
+    "message": "ノートを更新しました"
+  },
+  "itemPromptUpdated": {
+    "message": "プロンプトを更新しました"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown をクリップボードにコピーしました"
+  },
+  "itemUnknownDate": {
+    "message": "日付不明"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "一致するノートが見つかりません"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "一致するプロンプトが見つかりません"
+  },
+  "emptyNoNotes": {
+    "message": "保存されたノートはまだありません"
+  },
+  "emptyNoPrompts": {
+    "message": "保存されたプロンプトはまだありません"
+  },
+  "emptyClearFilterHint": {
+    "message": "検索キーワードやタグフィルターをクリアしてみてください。"
+  },
+  "emptyNotesHint": {
+    "message": "ChatGPT のアシスタント回答で「ノートを保存」をクリックしてください。"
+  },
+  "emptyPromptsHint": {
+    "message": "ChatGPT の任意のメッセージで「プロンプトを保存」をクリックするか、選択したテキストを右クリックしてください。"
+  },
+  "editTitlePlaceholder": {
+    "message": "タイトル"
+  },
+  "editContentPlaceholder": {
+    "message": "内容..."
+  },
+  "pinIndicatorTitle": {
+    "message": "ピン留め済み"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Markdown として保存済み"
+  },
+  "badgeVarsTitle": {
+    "message": "テンプレート変数: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "質問:"
+  },
+  "showLess": {
+    "message": "折りたたむ"
+  },
+  "showMore": {
+    "message": "もっと見る"
+  },
+  "tagRemoveTitle": {
+    "message": "クリックしてタグを削除"
+  },
+  "tagAddPlaceholder": {
+    "message": "タグを追加..."
+  },
+  "tagAddButton": {
+    "message": "タグを追加"
+  },
+  "itemSourceLinkTitle": {
+    "message": "元のチャットを開く"
+  },
+  "itemSourceLinkLabel": {
+    "message": "ソース"
+  },
+  "itemInsertTitle": {
+    "message": "ChatGPT の入力欄に直接挿入"
+  },
+  "itemInsertLabel": {
+    "message": "挿入"
+  },
+  "itemUnpinTitle": {
+    "message": "ピン留め解除"
+  },
+  "itemPinTitle": {
+    "message": "上部にピン留め"
+  },
+  "itemCancelEditTitle": {
+    "message": "編集をキャンセル"
+  },
+  "itemEditTitle": {
+    "message": "タイトルと内容を編集"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "変数を入力してコピー"
+  },
+  "itemCopyTextTitle": {
+    "message": "テキストをコピー"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Markdown としてコピー（メタデータ付き）"
+  },
+  "itemDownloadedMd": {
+    "message": ".md ファイルをダウンロードしました"
+  },
+  "itemExportMdTitle": {
+    "message": ".md ファイルとしてエクスポート"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "ノートを削除"
+  },
+  "itemDeletePromptTitle": {
+    "message": "プロンプトを削除"
+  },
+  "varModalTitle": {
+    "message": "テンプレート変数を入力"
+  },
+  "varModalPlaceholder": {
+    "message": "$1 を入力..."
+  },
+  "varModalPreview": {
+    "message": "プレビュー"
+  },
+  "varModalInsertBtn": {
+    "message": "ChatGPT に挿入"
+  },
+  "varModalCopyBtn": {
+    "message": "入力済みプロンプトをコピー"
+  },
+  "dataModalTitle": {
+    "message": "Vault のエクスポート / インポート"
+  },
+  "dataModalExportLabel": {
+    "message": "エクスポート（ノート $1 件、プロンプト $2 件）"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON バックアップをエクスポート"
+  },
+  "dataModalExportMdBtn": {
+    "message": "すべてエクスポート (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON バックアップをインポート"
+  },
+  "dataModalImportMerge": {
+    "message": "統合（既存を保持）"
+  },
+  "dataModalImportReplace": {
+    "message": "すべて置換"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "JSON ファイルを選択..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "ノート $1 件とプロンプト $2 件を JSON としてエクスポートしました。"
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON のエクスポートに失敗しました。"
+  },
+  "dataModalExportedMdStatus": {
+    "message": "ノート $1 件とプロンプト $2 件を Markdown としてエクスポートしました。"
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdown のエクスポートに失敗しました。"
+  },
+  "dataModalMergedStatus": {
+    "message": "統合しました！Vault にノート $1 件とプロンプト $2 件が保存されています。"
+  },
+  "dataModalReplacedStatus": {
+    "message": "置換しました！ノート $1 件とプロンプト $2 件をインポートしました。"
+  },
+  "dataModalImportFailed": {
+    "message": "バックアップファイルのインポートに失敗しました。"
+  },
+  "errorInvalidBackupObject": {
+    "message": "無効なバックアップファイルです: JSON オブジェクトである必要があります。"
+  },
+  "errorEmptyBackup": {
+    "message": "バックアップファイルに有効なノートまたはプロンプトが含まれていません。"
   }
 }

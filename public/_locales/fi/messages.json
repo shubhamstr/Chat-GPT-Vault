@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Hallinnoi ChatGPT-keskusteluja kuin ammattilainen"
+  },
+  "untitled": {
+    "message": "Nimetön"
+  },
+  "cancel": {
+    "message": "Peruuta"
+  },
+  "save": {
+    "message": "Tallenna"
+  },
+  "close": {
+    "message": "Sulje"
+  },
+  "done": {
+    "message": "Valmis"
+  },
+  "dismiss": {
+    "message": "Ohita"
+  },
+  "back": {
+    "message": "Takaisin"
+  },
+  "copyFailed": {
+    "message": "Kopiointi epäonnistui"
+  },
+  "copiedToClipboard": {
+    "message": "Kopioitu leikepöydälle"
+  },
+  "errorExtensionUpdated": {
+    "message": "Laajennus päivitetty! Päivitä sivu."
+  },
+  "storageUnavailableError": {
+    "message": "Laajennuksen tallennustila ei ole käytettävissä. Päivitä sivu."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Pois käytöstä)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Ota käyttöön avaamalla chatgpt.com)"
+  },
+  "menuSaveNote": {
+    "message": "Tallenna valinta muistiinpanona"
+  },
+  "menuSavePrompt": {
+    "message": "Tallenna valinta kehotteena"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Valinta tallennettu muistiinpanona!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Valinta tallennettu kehotteena!"
+  },
+  "btnSavePrompt": {
+    "message": "Tallenna kehote"
+  },
+  "btnSavedPrompt": {
+    "message": "Tallennettu kehote"
+  },
+  "btnSaveNote": {
+    "message": "Tallenna muistiinpano"
+  },
+  "btnSavedNote": {
+    "message": "Tallennettu muistiinpano"
+  },
+  "btnSavedTitle": {
+    "message": "Jo ChatGPT Vaultissa — muokkaa otsikkoa tai tunnisteita napsauttamalla"
+  },
+  "btnCopy": {
+    "message": "Kopioi"
+  },
+  "btnCopyTitle": {
+    "message": "Kopioi pelkkä teksti"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopioi Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopioi muotoiltu Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Kehote lisätty!"
+  },
+  "errorComposerNotFound": {
+    "message": "ChatGPT-syöttökenttää ei löytynyt."
+  },
+  "toastNoteUpdated": {
+    "message": "Muistiinpano päivitetty!"
+  },
+  "toastPromptUpdated": {
+    "message": "Kehote päivitetty!"
+  },
+  "errorUpdateNote": {
+    "message": "Virhe muistiinpanon päivittämisessä"
+  },
+  "errorUpdatePrompt": {
+    "message": "Virhe kehotteen päivittämisessä"
+  },
+  "errorEmptyPrompt": {
+    "message": "Tyhjää kehotetta ei voi tallentaa"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Jo tallennettu — muokkaa otsikkoa/tunnisteita"
+  },
+  "toastPromptSaved": {
+    "message": "Kehote tallennettu!"
+  },
+  "errorSavePrompt": {
+    "message": "Virhe kehotteen tallentamisessa"
+  },
+  "errorEmptyNote": {
+    "message": "Tyhjää muistiinpanoa ei voi tallentaa"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Muistiinpano tallennettu Markdownina!"
+  },
+  "errorSaveNote": {
+    "message": "Virhe muistiinpanon tallentamisessa"
+  },
+  "errorNoMessagesFound": {
+    "message": "Tallennettavia viestejä ei löytynyt"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Tältä sivulta ei löytynyt viestejä."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Keskustelu on jo tallennettu — muokkaa otsikkoa/tunnisteita"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 viestiä)"
+  },
+  "threadSavedWithCount": {
+    "message": "Keskustelu tallennettu ($1 viestiä)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Virhe koko keskustelun tallentamisessa"
+  },
+  "toastCopiedPlain": {
+    "message": "Kopioitu leikepöydälle!"
+  },
+  "errorCopyText": {
+    "message": "Virhe tekstin kopioinnissa"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown kopioitu leikepöydälle!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Virhe Markdownin kopioinnissa"
+  },
+  "toastLabelTitle": {
+    "message": "Otsikko"
+  },
+  "toastLabelTags": {
+    "message": "Tunnisteet (pilkulla erotettuna)"
+  },
+  "toastPlaceholderTags": {
+    "message": "esim. opas, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Syöttökenttää ei löytynyt — kehote kopioitiin sen sijaan"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Täytä muuttujat kehotteelle \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Syötä arvo muuttujalle $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Lisää kehote"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Hae tallennettuja kehotteita otsikon, sisällön tai tunnisteen mukaan..."
+  },
+  "paletteSaveThread": {
+    "message": "Tallenna keskustelu"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Tallenna koko keskustelu Markdown-muistiinpanona"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Selaa · Enter Lisää · Esc Sulje"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Kehotteita ei ole vielä tallennettu. Napsauta \"Tallenna kehote\" minkä tahansa ChatGPT-viestin kohdalla."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Vastaavia kehotteita ei löytynyt."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 muuttuja}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 muuttujaa}}"
+  },
+  "fabLabel": {
+    "message": "Kehotteet"
+  },
+  "fabTitle": {
+    "message": "Avaa ChatGPT Vault -kehotevalitsin ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Muistiinpano poistettu"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Muistiinpanon poistaminen epäonnistui"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Kehote poistettu"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Kehotteen poistaminen epäonnistui"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Muistiinpanon päivittäminen epäonnistui"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Kehotteen päivittäminen epäonnistui"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Ei aktiivista ChatGPT-välilehteä — kehote kopioitiin sen sijaan"
+  },
+  "popupNoticeInserted": {
+    "message": "Lisätty ChatGPT:hen!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Kopioitu sen sijaan — päivitä ChatGPT-välilehti lisätäksesi suoraan"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Täytetty kehote kopioitu!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault otettu käyttöön ChatGPT:ssä"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault keskeytetty ChatGPT:ssä"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Laajennuksen tilan päivittäminen epäonnistui"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Avaa ensin ChatGPT-keskustelu"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Keskustelu tallennettu!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Päivitä ChatGPT-välilehti ja yritä uudelleen"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Tallenna koko ChatGPT-keskustelu Markdown-muistiinpanona"
+  },
+  "headerExportImportTitle": {
+    "message": "Vie / Tuo Vault (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Poista ChatGPT Vault käytöstä ChatGPT:ssä"
+  },
+  "headerEnableAria": {
+    "message": "Ota ChatGPT Vault käyttöön ChatGPT:ssä"
+  },
+  "headerDisableTitle": {
+    "message": "Käytössä — poista käytöstä ChatGPT:ssä napsauttamalla"
+  },
+  "headerEnableTitle": {
+    "message": "Pois käytöstä — ota käyttöön ChatGPT:ssä napsauttamalla"
+  },
+  "pausedBannerText": {
+    "message": "Keskeytetty ChatGPT:ssä — sivun painikkeet ja pikanäppäin on piilotettu."
+  },
+  "pausedBannerEnable": {
+    "message": "Ota käyttöön"
+  },
+  "tabNotes": {
+    "message": "Muistiinpanot"
+  },
+  "tabPrompts": {
+    "message": "Kehotteet"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Hae..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Hae muistiinpanoja, sisältöä tai tunnisteita..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Hae kehotteita, sisältöä tai tunnisteita..."
+  },
+  "searchClearTitle": {
+    "message": "Tyhjennä haku"
+  },
+  "sortTitle": {
+    "message": "Lajittele kohteet"
+  },
+  "sortPinnedNewest": {
+    "message": "Kiinnitetyt + Uusimmat"
+  },
+  "sortNewest": {
+    "message": "Uusimmat"
+  },
+  "sortOldest": {
+    "message": "Vanhimmat"
+  },
+  "sortTitleAZ": {
+    "message": "Otsikko A–Ö"
+  },
+  "tagFilterAll": {
+    "message": "Kaikki"
+  },
+  "loadingVault": {
+    "message": "Ladataan Vaultia..."
+  },
+  "itemNoteUpdated": {
+    "message": "Muistiinpano päivitetty"
+  },
+  "itemPromptUpdated": {
+    "message": "Kehote päivitetty"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown kopioitu leikepöydälle"
+  },
+  "itemUnknownDate": {
+    "message": "Tuntematon päivämäärä"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Vastaavia muistiinpanoja ei löytynyt"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Vastaavia kehotteita ei löytynyt"
+  },
+  "emptyNoNotes": {
+    "message": "Muistiinpanoja ei ole vielä tallennettu"
+  },
+  "emptyNoPrompts": {
+    "message": "Kehotteita ei ole vielä tallennettu"
+  },
+  "emptyClearFilterHint": {
+    "message": "Kokeile tyhjentää haku tai tunnistesuodatin."
+  },
+  "emptyNotesHint": {
+    "message": "Napsauta \"Tallenna muistiinpano\" minkä tahansa ChatGPT-vastauksen kohdalla."
+  },
+  "emptyPromptsHint": {
+    "message": "Napsauta \"Tallenna kehote\" minkä tahansa ChatGPT-viestin kohdalla tai napsauta valittua tekstiä hiiren kakkospainikkeella."
+  },
+  "editTitlePlaceholder": {
+    "message": "Otsikko"
+  },
+  "editContentPlaceholder": {
+    "message": "Sisältö..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Kiinnitetty"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Tallennettu Markdownina"
+  },
+  "badgeVarsTitle": {
+    "message": "Mallimuuttujat: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Kysytty:"
+  },
+  "showLess": {
+    "message": "Näytä vähemmän"
+  },
+  "showMore": {
+    "message": "Näytä lisää"
+  },
+  "tagRemoveTitle": {
+    "message": "Poista tunniste napsauttamalla"
+  },
+  "tagAddPlaceholder": {
+    "message": "Lisää tunniste(ita)..."
+  },
+  "tagAddButton": {
+    "message": "Lisää tunniste"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Avaa lähdekeskustelu"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Lähde"
+  },
+  "itemInsertTitle": {
+    "message": "Lisää suoraan ChatGPT-syöttökenttään"
+  },
+  "itemInsertLabel": {
+    "message": "Lisää"
+  },
+  "itemUnpinTitle": {
+    "message": "Poista kiinnitys"
+  },
+  "itemPinTitle": {
+    "message": "Kiinnitä ylös"
+  },
+  "itemCancelEditTitle": {
+    "message": "Peruuta muokkaus"
+  },
+  "itemEditTitle": {
+    "message": "Muokkaa otsikkoa ja sisältöä"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Täytä muuttujat ja kopioi"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopioi teksti"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopioi Markdownina (metatietoineen)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md-tiedosto ladattu"
+  },
+  "itemExportMdTitle": {
+    "message": "Vie .md-tiedostona"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Poista muistiinpano"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Poista kehote"
+  },
+  "varModalTitle": {
+    "message": "Täytä mallimuuttujat"
+  },
+  "varModalPlaceholder": {
+    "message": "Syötä $1..."
+  },
+  "varModalPreview": {
+    "message": "Esikatselu"
+  },
+  "varModalInsertBtn": {
+    "message": "Lisää ChatGPT:hen"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopioi täytetty kehote"
+  },
+  "dataModalTitle": {
+    "message": "Vie / Tuo Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Vie ($1 muistiinpanoa, $2 kehotetta)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Vie JSON-varmuuskopio"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Vie kaikki (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Tuo JSON-varmuuskopio"
+  },
+  "dataModalImportMerge": {
+    "message": "Yhdistä (säilytä nykyiset)"
+  },
+  "dataModalImportReplace": {
+    "message": "Korvaa kaikki"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Valitse JSON-tiedosto..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Viety $1 muistiinpanoa ja $2 kehotetta JSON-muodossa."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON-tiedoston vienti epäonnistui."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Viety $1 muistiinpanoa ja $2 kehotetta Markdown-muodossa."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdown-tiedoston vienti epäonnistui."
+  },
+  "dataModalMergedStatus": {
+    "message": "Yhdistetty! Vaultissa on nyt $1 muistiinpanoa ja $2 kehotetta."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Korvattu! Tuotu $1 muistiinpanoa ja $2 kehotetta."
+  },
+  "dataModalImportFailed": {
+    "message": "Varmuuskopiotiedoston tuonti epäonnistui."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Virheellinen varmuuskopiotiedosto: odotettiin JSON-objektia."
+  },
+  "errorEmptyBackup": {
+    "message": "Varmuuskopiotiedosto ei sisällä kelvollisia muistiinpanoja tai kehotteita."
   }
 }

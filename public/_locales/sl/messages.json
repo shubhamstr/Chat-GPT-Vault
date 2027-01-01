@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Upravljajte klepete v ChatGPT kot profesionalec"
+  },
+  "untitled": {
+    "message": "Brez naslova"
+  },
+  "cancel": {
+    "message": "Prekliči"
+  },
+  "save": {
+    "message": "Shrani"
+  },
+  "close": {
+    "message": "Zapri"
+  },
+  "done": {
+    "message": "Končano"
+  },
+  "dismiss": {
+    "message": "Opusti"
+  },
+  "back": {
+    "message": "Nazaj"
+  },
+  "copyFailed": {
+    "message": "Kopiranje ni uspelo"
+  },
+  "copiedToClipboard": {
+    "message": "Kopirano v odložišče"
+  },
+  "errorExtensionUpdated": {
+    "message": "Razširitev je posodobljena! Osvežite stran."
+  },
+  "storageUnavailableError": {
+    "message": "Shramba razširitve ni na voljo. Osvežite stran."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Onemogočeno)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Odprite chatgpt.com za aktivacijo)"
+  },
+  "menuSaveNote": {
+    "message": "Shrani izbor kot zapisek"
+  },
+  "menuSavePrompt": {
+    "message": "Shrani izbor kot poziv"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Izbor shranjen kot zapisek!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Izbor shranjen kot poziv!"
+  },
+  "btnSavePrompt": {
+    "message": "Shrani poziv"
+  },
+  "btnSavedPrompt": {
+    "message": "Shranjen poziv"
+  },
+  "btnSaveNote": {
+    "message": "Shrani zapisek"
+  },
+  "btnSavedNote": {
+    "message": "Shranjen zapisek"
+  },
+  "btnSavedTitle": {
+    "message": "Že v ChatGPT Vault — kliknite za urejanje naslova ali oznak"
+  },
+  "btnCopy": {
+    "message": "Kopiraj"
+  },
+  "btnCopyTitle": {
+    "message": "Kopiraj navadno besedilo"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopiraj Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopiraj oblikovan Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Poziv vstavljen!"
+  },
+  "errorComposerNotFound": {
+    "message": "Vnosnega polja ChatGPT ni bilo mogoče najti."
+  },
+  "toastNoteUpdated": {
+    "message": "Zapisek posodobljen!"
+  },
+  "toastPromptUpdated": {
+    "message": "Poziv posodobljen!"
+  },
+  "errorUpdateNote": {
+    "message": "Napaka pri posodabljanju zapiska"
+  },
+  "errorUpdatePrompt": {
+    "message": "Napaka pri posodabljanju poziva"
+  },
+  "errorEmptyPrompt": {
+    "message": "Praznega poziva ni mogoče shraniti"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Že shranjeno — uredite naslov/oznake"
+  },
+  "toastPromptSaved": {
+    "message": "Poziv shranjen!"
+  },
+  "errorSavePrompt": {
+    "message": "Napaka pri shranjevanju poziva"
+  },
+  "errorEmptyNote": {
+    "message": "Praznega zapiska ni mogoče shraniti"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Zapisek shranjen kot Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Napaka pri shranjevanju zapiska"
+  },
+  "errorNoMessagesFound": {
+    "message": "Ni najdenih sporočil za shranjevanje"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Na tej strani ni bilo najdenih sporočil."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Pogovor je že shranjen — uredite naslov/oznake"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 spor.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Pogovor shranjen ($1 sporočil)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Napaka pri shranjevanju celotnega pogovora"
+  },
+  "toastCopiedPlain": {
+    "message": "Kopirano v odložišče!"
+  },
+  "errorCopyText": {
+    "message": "Napaka pri kopiranju besedila"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown kopiran v odložišče!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Napaka pri kopiranju Markdowna"
+  },
+  "toastLabelTitle": {
+    "message": "Naslov"
+  },
+  "toastLabelTags": {
+    "message": "Oznake (ločene z vejico)"
+  },
+  "toastPlaceholderTags": {
+    "message": "npr. vodič, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Vnosno polje ni najdeno — poziv je bil kopiran"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Izpolni spremenljivke za \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Vnesite vrednost za $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Vstavi poziv"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Iskanje shranjenih pozivov po naslovu, vsebini ali oznaki..."
+  },
+  "paletteSaveThread": {
+    "message": "Shrani pogovor"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Shrani celoten pogovor kot zapisek Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Krmarjenje · Enter Vstavi · Esc Zapri"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Ni še shranjenih pozivov. Kliknite \"Shrani poziv\" pri katerem koli sporočilu v ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Ni ujemajočih se pozivov."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 sprem.}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 sprem.}}"
+  },
+  "fabLabel": {
+    "message": "Pozivi"
+  },
+  "fabTitle": {
+    "message": "Odpri izbirnik pozivov ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Zapisek izbrisan"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Brisanje zapiska ni uspelo"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Poziv izbrisan"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Brisanje poziva ni uspelo"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Posodobitev zapiska ni uspela"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Posodobitev poziva ni uspela"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Ni aktivnega zavihka ChatGPT — poziv je bil kopiran"
+  },
+  "popupNoticeInserted": {
+    "message": "Vstavljeno v ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Kopirano — osvežite zavihek ChatGPT za neposredno vstavljanje"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Izpolnjeni poziv kopiran!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault omogočen v ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault začasno ustavljen v ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Posodobitev stanja razširitve ni uspela"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Najprej odprite pogovor ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Pogovor shranjen!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Osvežite zavihek ChatGPT in poskusite znova"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Shrani celoten pogovor ChatGPT kot zapisek Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Izvoz / Uvoz trezorja (JSON in Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Onemogoči ChatGPT Vault v ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Omogoči ChatGPT Vault v ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Omogočeno — kliknite za onemogočanje v ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Onemogočeno — kliknite za omogočanje v ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Začasno ustavljeno v ChatGPT — gumbi na strani in bližnjica so skriti."
+  },
+  "pausedBannerEnable": {
+    "message": "Omogoči"
+  },
+  "tabNotes": {
+    "message": "Zapiski"
+  },
+  "tabPrompts": {
+    "message": "Pozivi"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Iskanje..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Iskanje zapiskov, vsebine ali oznak..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Iskanje pozivov, vsebine ali oznak..."
+  },
+  "searchClearTitle": {
+    "message": "Počisti iskanje"
+  },
+  "sortTitle": {
+    "message": "Razvrsti elemente"
+  },
+  "sortPinnedNewest": {
+    "message": "Pripeto + Novo"
+  },
+  "sortNewest": {
+    "message": "Najnovejše"
+  },
+  "sortOldest": {
+    "message": "Najstarejše"
+  },
+  "sortTitleAZ": {
+    "message": "Naslov A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Vse"
+  },
+  "loadingVault": {
+    "message": "Nalaganje trezorja..."
+  },
+  "itemNoteUpdated": {
+    "message": "Zapisek posodobljen"
+  },
+  "itemPromptUpdated": {
+    "message": "Poziv posodobljen"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown kopiran v odložišče"
+  },
+  "itemUnknownDate": {
+    "message": "Neznan datum"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Ni ujemajočih se zapiskov"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Ni ujemajočih se pozivov"
+  },
+  "emptyNoNotes": {
+    "message": "Ni še shranjenih zapiskov"
+  },
+  "emptyNoPrompts": {
+    "message": "Ni še shranjenih pozivov"
+  },
+  "emptyClearFilterHint": {
+    "message": "Poskusite počistiti iskanje ali filter oznak."
+  },
+  "emptyNotesHint": {
+    "message": "Kliknite \"Shrani zapisek\" pri katerem koli odgovoru pomočnika v ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Kliknite \"Shrani poziv\" pri katerem koli sporočilu v ChatGPT ali z desno tipko kliknite izbrano besedilo."
+  },
+  "editTitlePlaceholder": {
+    "message": "Naslov"
+  },
+  "editContentPlaceholder": {
+    "message": "Vsebina..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Pripeto"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Shranjeno kot Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Spremenljivke predloge: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Vprašanje:"
+  },
+  "showLess": {
+    "message": "Prikaži manj"
+  },
+  "showMore": {
+    "message": "Prikaži več"
+  },
+  "tagRemoveTitle": {
+    "message": "Kliknite za odstranitev oznake"
+  },
+  "tagAddPlaceholder": {
+    "message": "Dodaj oznake..."
+  },
+  "tagAddButton": {
+    "message": "Dodaj oznako"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Odpri izvorni klepet"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Vir"
+  },
+  "itemInsertTitle": {
+    "message": "Vstavi neposredno v polje ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Vstavi"
+  },
+  "itemUnpinTitle": {
+    "message": "Odpni"
+  },
+  "itemPinTitle": {
+    "message": "Pripni na vrh"
+  },
+  "itemCancelEditTitle": {
+    "message": "Prekliči urejanje"
+  },
+  "itemEditTitle": {
+    "message": "Uredi naslov in vsebino"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Izpolni spremenljivke in kopiraj"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopiraj besedilo"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopiraj kot Markdown (z metapodatki)"
+  },
+  "itemDownloadedMd": {
+    "message": "Datoteka .md prenesena"
+  },
+  "itemExportMdTitle": {
+    "message": "Izvozi kot datoteko .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Izbriši zapisek"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Izbriši poziv"
+  },
+  "varModalTitle": {
+    "message": "Izpolni spremenljivke predloge"
+  },
+  "varModalPlaceholder": {
+    "message": "Vnesite $1..."
+  },
+  "varModalPreview": {
+    "message": "Predogled"
+  },
+  "varModalInsertBtn": {
+    "message": "Vstavi v ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopiraj izpolnjen poziv"
+  },
+  "dataModalTitle": {
+    "message": "Izvoz / Uvoz trezorja"
+  },
+  "dataModalExportLabel": {
+    "message": "Izvoz ($1 zapiskov, $2 pozivov)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Izvozi varnostno kopijo JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Izvozi vse (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Uvozi varnostno kopijo JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Združi (ohrani obstoječe)"
+  },
+  "dataModalImportReplace": {
+    "message": "Zamenjaj vse"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Izberi datoteko JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Izvoženo $1 zapiskov in $2 pozivov kot JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Izvoz JSON ni uspel."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Izvoženo $1 zapiskov in $2 pozivov kot Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Izvoz Markdowna ni uspel."
+  },
+  "dataModalMergedStatus": {
+    "message": "Združeno! Trezor ima zdaj $1 zapiskov in $2 pozivov."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Zamenjano! Uvoženo $1 zapiskov in $2 pozivov."
+  },
+  "dataModalImportFailed": {
+    "message": "Uvoz datoteke varnostne kopije ni uspel."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Neveljavna datoteka varnostne kopije: pričakovan je predmet JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "Datoteka varnostne kopije ne vsebuje veljavnih zapiskov ali pozivov."
   }
 }

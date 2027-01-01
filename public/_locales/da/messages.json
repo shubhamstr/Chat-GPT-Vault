@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Administrer chats i ChatGPT som en pro"
+  },
+  "untitled": {
+    "message": "Unavngivet"
+  },
+  "cancel": {
+    "message": "Annuller"
+  },
+  "save": {
+    "message": "Gem"
+  },
+  "close": {
+    "message": "Luk"
+  },
+  "done": {
+    "message": "Færdig"
+  },
+  "dismiss": {
+    "message": "Afvis"
+  },
+  "back": {
+    "message": "Tilbage"
+  },
+  "copyFailed": {
+    "message": "Kopiering mislykkedes"
+  },
+  "copiedToClipboard": {
+    "message": "Kopieret til udklipsholder"
+  },
+  "errorExtensionUpdated": {
+    "message": "Udvidelsen er opdateret! Opdater venligst siden."
+  },
+  "storageUnavailableError": {
+    "message": "Udvidelsens lager er utilgængeligt. Opdater venligst siden."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Deaktiveret)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Åbn chatgpt.com for at aktivere)"
+  },
+  "menuSaveNote": {
+    "message": "Gem markering som note"
+  },
+  "menuSavePrompt": {
+    "message": "Gem markering som prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Markering gemt som note!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Markering gemt som prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Gem prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Gemt prompt"
+  },
+  "btnSaveNote": {
+    "message": "Gem note"
+  },
+  "btnSavedNote": {
+    "message": "Gemt note"
+  },
+  "btnSavedTitle": {
+    "message": "Allerede i ChatGPT Vault — klik for at redigere titel eller tags"
+  },
+  "btnCopy": {
+    "message": "Kopiér"
+  },
+  "btnCopyTitle": {
+    "message": "Kopiér ren tekst"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopiér Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopiér formateret Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt indsat!"
+  },
+  "errorComposerNotFound": {
+    "message": "Kunne ikke finde ChatGPT-tekstfeltet."
+  },
+  "toastNoteUpdated": {
+    "message": "Note opdateret!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt opdateret!"
+  },
+  "errorUpdateNote": {
+    "message": "Fejl ved opdatering af note"
+  },
+  "errorUpdatePrompt": {
+    "message": "Fejl ved opdatering af prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "Kan ikke gemme en tom prompt"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Allerede gemt — rediger titel/tags"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt gemt!"
+  },
+  "errorSavePrompt": {
+    "message": "Fejl ved lagring af prompt"
+  },
+  "errorEmptyNote": {
+    "message": "Kan ikke gemme en tom note"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Note gemt som Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Fejl ved lagring af note"
+  },
+  "errorNoMessagesFound": {
+    "message": "Ingen beskeder fundet at gemme"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Ingen beskeder fundet på denne side."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Tråd allerede gemt — rediger titel/tags"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 beskeder)"
+  },
+  "threadSavedWithCount": {
+    "message": "Tråd gemt ($1 beskeder)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Fejl ved lagring af hele tråden"
+  },
+  "toastCopiedPlain": {
+    "message": "Kopieret til udklipsholder!"
+  },
+  "errorCopyText": {
+    "message": "Fejl ved kopiering af tekst"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown kopieret til udklipsholder!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Fejl ved kopiering af Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Titel"
+  },
+  "toastLabelTags": {
+    "message": "Tags (kommasepareret)"
+  },
+  "toastPlaceholderTags": {
+    "message": "f.eks. tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Tekstfelt ikke fundet — prompt kopieret i stedet"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Udfyld variabler for \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Indtast værdi for $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Indsæt prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Søg i gemte prompts efter titel, indhold eller tag..."
+  },
+  "paletteSaveThread": {
+    "message": "Gem tråd"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Gem hele samtalen som en Markdown-note"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Naviger · Enter Indsæt · Esc Luk"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Ingen prompts gemt endnu. Klik på \"Gem prompt\" på en besked i ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Ingen matchende prompts fundet."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 variabel}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 variabler}}"
+  },
+  "fabLabel": {
+    "message": "Prompts"
+  },
+  "fabTitle": {
+    "message": "Åbn ChatGPT Vault-promptvælger ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Note slettet"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Kunne ikke slette note"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt slettet"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Kunne ikke slette prompt"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Kunne ikke opdatere note"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Kunne ikke opdatere prompt"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Ingen aktiv ChatGPT-fane — prompt kopieret i stedet"
+  },
+  "popupNoticeInserted": {
+    "message": "Indsat i ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Kopieret i stedet — opdater ChatGPT-fanen for at indsætte direkte"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Udfyldt prompt kopieret!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault aktiveret på ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault sat på pause på ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Kunne ikke opdatere udvidelsens tilstand"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Åbn en ChatGPT-samtale først"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Tråd gemt!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Opdater ChatGPT-fanen og prøv igen"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Gem hele ChatGPT-samtalen som en Markdown-note"
+  },
+  "headerExportImportTitle": {
+    "message": "Eksportér / Importér Vault (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Deaktiver ChatGPT Vault på ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Aktiver ChatGPT Vault på ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Aktiveret — klik for at deaktivere på ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Deaktiveret — klik for at aktivere på ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Sat på pause på ChatGPT — sideknapper og genvej er skjult."
+  },
+  "pausedBannerEnable": {
+    "message": "Aktiver"
+  },
+  "tabNotes": {
+    "message": "Noter"
+  },
+  "tabPrompts": {
+    "message": "Prompts"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Søg..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Søg i noter, indhold eller tags..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Søg i prompts, indhold eller tags..."
+  },
+  "searchClearTitle": {
+    "message": "Ryd søgning"
+  },
+  "sortTitle": {
+    "message": "Sortér elementer"
+  },
+  "sortPinnedNewest": {
+    "message": "Fastgjort + Nyeste"
+  },
+  "sortNewest": {
+    "message": "Nyeste"
+  },
+  "sortOldest": {
+    "message": "Ældste"
+  },
+  "sortTitleAZ": {
+    "message": "Titel A–Å"
+  },
+  "tagFilterAll": {
+    "message": "Alle"
+  },
+  "loadingVault": {
+    "message": "Indlæser Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Note opdateret"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt opdateret"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown kopieret til udklipsholder"
+  },
+  "itemUnknownDate": {
+    "message": "Ukendt dato"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Ingen matchende noter fundet"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Ingen matchende prompts fundet"
+  },
+  "emptyNoNotes": {
+    "message": "Ingen noter gemt endnu"
+  },
+  "emptyNoPrompts": {
+    "message": "Ingen prompts gemt endnu"
+  },
+  "emptyClearFilterHint": {
+    "message": "Prøv at rydde din søgning eller dit tagfilter."
+  },
+  "emptyNotesHint": {
+    "message": "Klik på \"Gem note\" på et assistentsvar i ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Klik på \"Gem prompt\" på en besked i ChatGPT, eller højreklik på markeret tekst."
+  },
+  "editTitlePlaceholder": {
+    "message": "Titel"
+  },
+  "editContentPlaceholder": {
+    "message": "Indhold..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Fastgjort"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Gemt som Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Skabelonvariabler: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Spurgt:"
+  },
+  "showLess": {
+    "message": "Vis mindre"
+  },
+  "showMore": {
+    "message": "Vis mere"
+  },
+  "tagRemoveTitle": {
+    "message": "Klik for at fjerne tag"
+  },
+  "tagAddPlaceholder": {
+    "message": "Tilføj tag(s)..."
+  },
+  "tagAddButton": {
+    "message": "Tilføj tag"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Åbn kildechat"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Kilde"
+  },
+  "itemInsertTitle": {
+    "message": "Indsæt direkte i ChatGPT-tekstfeltet"
+  },
+  "itemInsertLabel": {
+    "message": "Indsæt"
+  },
+  "itemUnpinTitle": {
+    "message": "Frigør"
+  },
+  "itemPinTitle": {
+    "message": "Fastgør øverst"
+  },
+  "itemCancelEditTitle": {
+    "message": "Annuller redigering"
+  },
+  "itemEditTitle": {
+    "message": "Rediger titel og indhold"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Udfyld variabler og kopiér"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopiér tekst"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopiér som Markdown (med metadata)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md-fil downloadet"
+  },
+  "itemExportMdTitle": {
+    "message": "Eksportér som .md-fil"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Slet note"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Slet prompt"
+  },
+  "varModalTitle": {
+    "message": "Udfyld skabelonvariabler"
+  },
+  "varModalPlaceholder": {
+    "message": "Indtast $1..."
+  },
+  "varModalPreview": {
+    "message": "Forhåndsvisning"
+  },
+  "varModalInsertBtn": {
+    "message": "Indsæt i ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopiér udfyldt prompt"
+  },
+  "dataModalTitle": {
+    "message": "Eksportér / Importér Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Eksportér ($1 noter, $2 prompts)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Eksportér JSON-sikkerhedskopi"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Eksportér alle (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importér JSON-sikkerhedskopi"
+  },
+  "dataModalImportMerge": {
+    "message": "Flet (behold eksisterende)"
+  },
+  "dataModalImportReplace": {
+    "message": "Erstat alle"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Vælg JSON-fil..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Eksporterede $1 noter og $2 prompts som JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Kunne ikke eksportere JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Eksporterede $1 noter og $2 prompts som Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Kunne ikke eksportere Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Flettet! Vault har nu $1 noter og $2 prompts."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Erstattet! Importerede $1 noter og $2 prompts."
+  },
+  "dataModalImportFailed": {
+    "message": "Kunne ikke importere sikkerhedskopi."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Ugyldig sikkerhedskopi: forventede et JSON-objekt."
+  },
+  "errorEmptyBackup": {
+    "message": "Sikkerhedskopien indeholder ingen gyldige noter eller prompts."
   }
 }

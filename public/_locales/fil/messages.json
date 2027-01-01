@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Pamahalaan ang mga chat sa ChatGPT na parang pro"
+  },
+  "untitled": {
+    "message": "Walang pamagat"
+  },
+  "cancel": {
+    "message": "Kanselahin"
+  },
+  "save": {
+    "message": "I-save"
+  },
+  "close": {
+    "message": "Isara"
+  },
+  "done": {
+    "message": "Tapos na"
+  },
+  "dismiss": {
+    "message": "I-dismiss"
+  },
+  "back": {
+    "message": "Bumalik"
+  },
+  "copyFailed": {
+    "message": "Nabigong kopyahin"
+  },
+  "copiedToClipboard": {
+    "message": "Nakopya sa clipboard"
+  },
+  "errorExtensionUpdated": {
+    "message": "Na-update ang extension! Paki-refresh ang page."
+  },
+  "storageUnavailableError": {
+    "message": "Hindi available ang storage ng extension. Paki-refresh ang page."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Naka-disable)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Buksan ang chatgpt.com para i-activate)"
+  },
+  "menuSaveNote": {
+    "message": "I-save ang napili bilang Tala"
+  },
+  "menuSavePrompt": {
+    "message": "I-save ang napili bilang Prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Na-save ang napili bilang Tala!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Na-save ang napili bilang Prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "I-save ang Prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Na-save ang Prompt"
+  },
+  "btnSaveNote": {
+    "message": "I-save ang Tala"
+  },
+  "btnSavedNote": {
+    "message": "Na-save ang Tala"
+  },
+  "btnSavedTitle": {
+    "message": "Nasa ChatGPT Vault na — i-click para i-edit ang pamagat o mga tag"
+  },
+  "btnCopy": {
+    "message": "Kopyahin"
+  },
+  "btnCopyTitle": {
+    "message": "Kopyahin ang plain text"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopyahin ang Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopyahin ang naka-format na Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Naipasok na ang prompt!"
+  },
+  "errorComposerNotFound": {
+    "message": "Hindi mahanap ang input box ng ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Na-update ang tala!"
+  },
+  "toastPromptUpdated": {
+    "message": "Na-update ang prompt!"
+  },
+  "errorUpdateNote": {
+    "message": "Error sa pag-update ng tala"
+  },
+  "errorUpdatePrompt": {
+    "message": "Error sa pag-update ng prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "Hindi puwedeng mag-save ng walang lamang prompt"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Na-save na — i-edit ang pamagat/mga tag"
+  },
+  "toastPromptSaved": {
+    "message": "Na-save ang prompt!"
+  },
+  "errorSavePrompt": {
+    "message": "Error sa pag-save ng prompt"
+  },
+  "errorEmptyNote": {
+    "message": "Hindi puwedeng mag-save ng walang lamang tala"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Na-save ang tala bilang Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Error sa pag-save ng tala"
+  },
+  "errorNoMessagesFound": {
+    "message": "Walang nahanap na mensaheng isa-save"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Walang nahanap na mensahe sa page na ito."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Na-save na ang thread — i-edit ang pamagat/mga tag"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 mensahe)"
+  },
+  "threadSavedWithCount": {
+    "message": "Na-save ang thread ($1 mensahe)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Error sa pag-save ng buong thread"
+  },
+  "toastCopiedPlain": {
+    "message": "Nakopya sa Clipboard!"
+  },
+  "errorCopyText": {
+    "message": "Error sa pagkopya ng text"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Nakopya ang Markdown sa Clipboard!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Error sa pagkopya ng Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Pamagat"
+  },
+  "toastLabelTags": {
+    "message": "Mga tag (pinaghihiwalay ng kuwit)"
+  },
+  "toastPlaceholderTags": {
+    "message": "hal. tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Hindi nahanap ang composer — kinopya na lang ang prompt"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Punan ang mga variable para sa \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Ilagay ang halaga para sa $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Ipasok ang Prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Maghanap ng naka-save na prompt ayon sa pamagat, nilalaman, o tag..."
+  },
+  "paletteSaveThread": {
+    "message": "I-save ang Thread"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "I-save ang buong usapan bilang tala sa Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Mag-navigate · Enter Ipasok · Esc Isara"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Wala pang naka-save na prompt. I-click ang \"I-save ang Prompt\" sa anumang mensahe sa ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Walang nahanap na tugmang prompt."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Mga Prompt"
+  },
+  "fabTitle": {
+    "message": "Buksan ang ChatGPT Vault Prompt Picker ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Natanggal ang tala"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Nabigong tanggalin ang tala"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Natanggal ang prompt"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Nabigong tanggalin ang prompt"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Nabigong i-update ang tala"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Nabigong i-update ang prompt"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Walang aktibong tab ng ChatGPT — kinopya na lang ang prompt"
+  },
+  "popupNoticeInserted": {
+    "message": "Naipasok sa ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Kinopya na lang — i-refresh ang tab ng ChatGPT para direktang maipasok"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Nakopya ang napunang prompt!"
+  },
+  "popupNoticeEnabled": {
+    "message": "Naka-enable ang ChatGPT Vault sa ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "Naka-pause ang ChatGPT Vault sa ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Nabigong i-update ang status ng extension"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Magbukas muna ng usapan sa ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Na-save ang thread!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "I-refresh ang tab ng ChatGPT at subukan muli"
+  },
+  "headerSaveThreadTitle": {
+    "message": "I-save ang buong usapan sa ChatGPT bilang tala sa Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "I-export / I-import ang Vault (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "I-disable ang ChatGPT Vault sa ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "I-enable ang ChatGPT Vault sa ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Naka-enable — i-click para i-disable sa ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Naka-disable — i-click para i-enable sa ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Naka-pause sa ChatGPT — nakatago ang mga button sa page at shortcut."
+  },
+  "pausedBannerEnable": {
+    "message": "I-enable"
+  },
+  "tabNotes": {
+    "message": "Mga Tala"
+  },
+  "tabPrompts": {
+    "message": "Mga Prompt"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Maghanap..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Maghanap ng mga tala, nilalaman, o tag..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Maghanap ng mga prompt, nilalaman, o tag..."
+  },
+  "searchClearTitle": {
+    "message": "I-clear ang paghahanap"
+  },
+  "sortTitle": {
+    "message": "Pagbukud-bukurin"
+  },
+  "sortPinnedNewest": {
+    "message": "Naka-pin + Bago"
+  },
+  "sortNewest": {
+    "message": "Pinakabago"
+  },
+  "sortOldest": {
+    "message": "Pinakaluma"
+  },
+  "sortTitleAZ": {
+    "message": "Pamagat A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Lahat"
+  },
+  "loadingVault": {
+    "message": "Nilo-load ang Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Na-update ang tala"
+  },
+  "itemPromptUpdated": {
+    "message": "Na-update ang prompt"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Nakopya ang Markdown sa clipboard"
+  },
+  "itemUnknownDate": {
+    "message": "Hindi Alam ang Petsa"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Walang nahanap na tugmang tala"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Walang nahanap na tugmang prompt"
+  },
+  "emptyNoNotes": {
+    "message": "Wala pang naka-save na tala"
+  },
+  "emptyNoPrompts": {
+    "message": "Wala pang naka-save na prompt"
+  },
+  "emptyClearFilterHint": {
+    "message": "Subukang i-clear ang iyong paghahanap o filter ng tag."
+  },
+  "emptyNotesHint": {
+    "message": "I-click ang \"I-save ang Tala\" sa anumang sagot ng assistant sa ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "I-click ang \"I-save ang Prompt\" sa anumang mensahe sa ChatGPT, o mag-right-click sa napiling text."
+  },
+  "editTitlePlaceholder": {
+    "message": "Pamagat"
+  },
+  "editContentPlaceholder": {
+    "message": "Nilalaman..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Naka-pin"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Naka-save bilang Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Mga variable ng template: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Itinanong:"
+  },
+  "showLess": {
+    "message": "Magpakita ng mas kaunti"
+  },
+  "showMore": {
+    "message": "Magpakita ng higit pa"
+  },
+  "tagRemoveTitle": {
+    "message": "I-click para alisin ang tag"
+  },
+  "tagAddPlaceholder": {
+    "message": "Magdagdag ng tag..."
+  },
+  "tagAddButton": {
+    "message": "Magdagdag ng Tag"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Buksan ang pinagmulang chat"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Pinagmulan"
+  },
+  "itemInsertTitle": {
+    "message": "Direktang ipasok sa composer ng ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Ipasok"
+  },
+  "itemUnpinTitle": {
+    "message": "I-unpin"
+  },
+  "itemPinTitle": {
+    "message": "I-pin sa itaas"
+  },
+  "itemCancelEditTitle": {
+    "message": "Kanselahin ang pag-edit"
+  },
+  "itemEditTitle": {
+    "message": "I-edit ang pamagat at nilalaman"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Punan ang mga variable at kopyahin"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopyahin ang text"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopyahin bilang Markdown (may metadata)"
+  },
+  "itemDownloadedMd": {
+    "message": "Na-download ang .md file"
+  },
+  "itemExportMdTitle": {
+    "message": "I-export bilang .md file"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Tanggalin ang tala"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Tanggalin ang prompt"
+  },
+  "varModalTitle": {
+    "message": "Punan ang mga Variable ng Template"
+  },
+  "varModalPlaceholder": {
+    "message": "Ilagay ang $1..."
+  },
+  "varModalPreview": {
+    "message": "Preview"
+  },
+  "varModalInsertBtn": {
+    "message": "Ipasok sa ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopyahin ang Napunang Prompt"
+  },
+  "dataModalTitle": {
+    "message": "I-export / I-import ang Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "I-export ($1 tala, $2 prompt)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "I-export ang JSON Backup"
+  },
+  "dataModalExportMdBtn": {
+    "message": "I-export Lahat (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "I-import ang JSON Backup"
+  },
+  "dataModalImportMerge": {
+    "message": "Isama (panatilihin ang kasalukuyan)"
+  },
+  "dataModalImportReplace": {
+    "message": "Palitan lahat"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Pumili ng JSON File..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Na-export ang $1 tala at $2 prompt bilang JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Nabigong i-export ang JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Na-export ang $1 tala at $2 prompt bilang Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Nabigong i-export ang Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Naisama na! Mayroon na ngayong $1 tala at $2 prompt ang Vault."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Napalitan na! Na-import ang $1 tala at $2 prompt."
+  },
+  "dataModalImportFailed": {
+    "message": "Nabigong i-import ang backup file."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Hindi wastong backup file: inaasahan ang isang JSON object."
+  },
+  "errorEmptyBackup": {
+    "message": "Walang lamang wastong tala o prompt ang backup file."
   }
 }

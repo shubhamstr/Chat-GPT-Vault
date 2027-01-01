@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "像专业人士一样管理 ChatGPT 对话"
+  },
+  "untitled": {
+    "message": "无标题"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "done": {
+    "message": "完成"
+  },
+  "dismiss": {
+    "message": "关闭"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "copyFailed": {
+    "message": "复制失败"
+  },
+  "copiedToClipboard": {
+    "message": "已复制到剪贴板"
+  },
+  "errorExtensionUpdated": {
+    "message": "扩展程序已更新！请刷新页面。"
+  },
+  "storageUnavailableError": {
+    "message": "扩展程序存储不可用，请刷新页面。"
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault（已禁用）"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault（打开 chatgpt.com 以启用）"
+  },
+  "menuSaveNote": {
+    "message": "将所选内容保存为笔记"
+  },
+  "menuSavePrompt": {
+    "message": "将所选内容保存为提示词"
+  },
+  "toastSelectionSavedNote": {
+    "message": "已将所选内容保存为笔记！"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "已将所选内容保存为提示词！"
+  },
+  "btnSavePrompt": {
+    "message": "保存提示词"
+  },
+  "btnSavedPrompt": {
+    "message": "已保存提示词"
+  },
+  "btnSaveNote": {
+    "message": "保存笔记"
+  },
+  "btnSavedNote": {
+    "message": "已保存笔记"
+  },
+  "btnSavedTitle": {
+    "message": "已保存在 ChatGPT Vault 中 — 点击编辑标题或标签"
+  },
+  "btnCopy": {
+    "message": "复制"
+  },
+  "btnCopyTitle": {
+    "message": "复制纯文本"
+  },
+  "btnCopyMarkdown": {
+    "message": "复制 Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "复制带格式的 Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "提示词已插入！"
+  },
+  "errorComposerNotFound": {
+    "message": "未找到 ChatGPT 输入框。"
+  },
+  "toastNoteUpdated": {
+    "message": "笔记已更新！"
+  },
+  "toastPromptUpdated": {
+    "message": "提示词已更新！"
+  },
+  "errorUpdateNote": {
+    "message": "更新笔记时出错"
+  },
+  "errorUpdatePrompt": {
+    "message": "更新提示词时出错"
+  },
+  "errorEmptyPrompt": {
+    "message": "无法保存空提示词"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "已保存 — 编辑标题/标签"
+  },
+  "toastPromptSaved": {
+    "message": "提示词已保存！"
+  },
+  "errorSavePrompt": {
+    "message": "保存提示词时出错"
+  },
+  "errorEmptyNote": {
+    "message": "无法保存空笔记"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "已将笔记保存为 Markdown！"
+  },
+  "errorSaveNote": {
+    "message": "保存笔记时出错"
+  },
+  "errorNoMessagesFound": {
+    "message": "未找到可保存的消息"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "当前页面未找到消息。"
+  },
+  "toastThreadAlreadySaved": {
+    "message": "对话已保存 — 编辑标题/标签"
+  },
+  "threadTitleWithCount": {
+    "message": "$1（$2 条消息）"
+  },
+  "threadSavedWithCount": {
+    "message": "已保存对话（$1 条消息）！"
+  },
+  "errorSaveFullThread": {
+    "message": "保存完整对话时出错"
+  },
+  "toastCopiedPlain": {
+    "message": "已复制到剪贴板！"
+  },
+  "errorCopyText": {
+    "message": "复制文本时出错"
+  },
+  "toastCopiedMarkdown": {
+    "message": "已将 Markdown 复制到剪贴板！"
+  },
+  "errorCopyMarkdown": {
+    "message": "复制 Markdown 时出错"
+  },
+  "toastLabelTitle": {
+    "message": "标题"
+  },
+  "toastLabelTags": {
+    "message": "标签（逗号分隔）"
+  },
+  "toastPlaceholderTags": {
+    "message": "例如: tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "未找到输入框 — 已改为复制提示词"
+  },
+  "paletteFillVarsTitle": {
+    "message": "填写 \"$1\" 的变量"
+  },
+  "paletteVarPlaceholder": {
+    "message": "输入 $1 的值..."
+  },
+  "paletteInsertPrompt": {
+    "message": "插入提示词"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "按标题、内容或标签搜索已保存的提示词..."
+  },
+  "paletteSaveThread": {
+    "message": "保存对话"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "将整个对话保存为 Markdown 笔记"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ 导航 · Enter 插入 · Esc 关闭"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "暂无已保存的提示词。请在 ChatGPT 的任意消息上点击“保存提示词”。"
+  },
+  "paletteEmptyNoMatch": {
+    "message": "未找到匹配的提示词。"
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 个变量}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 个变量}}"
+  },
+  "fabLabel": {
+    "message": "提示词"
+  },
+  "fabTitle": {
+    "message": "打开 ChatGPT Vault 提示词选择器 ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "笔记已删除"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "删除笔记失败"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "提示词已删除"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "删除提示词失败"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "更新笔记失败"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "更新提示词失败"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "没有活动的 ChatGPT 标签页 — 已改为复制提示词"
+  },
+  "popupNoticeInserted": {
+    "message": "已插入到 ChatGPT！"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "已改为复制 — 刷新 ChatGPT 标签页以直接插入"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "已复制填充后的提示词！"
+  },
+  "popupNoticeEnabled": {
+    "message": "已在 ChatGPT 上启用 ChatGPT Vault"
+  },
+  "popupNoticePaused": {
+    "message": "已在 ChatGPT 上暂停 ChatGPT Vault"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "更新扩展程序状态失败"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "请先打开一个 ChatGPT 对话"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "对话已保存！"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "请刷新 ChatGPT 标签页后重试"
+  },
+  "headerSaveThreadTitle": {
+    "message": "将整个 ChatGPT 对话保存为 Markdown 笔记"
+  },
+  "headerExportImportTitle": {
+    "message": "导出 / 导入 Vault（JSON 和 Markdown）"
+  },
+  "headerDisableAria": {
+    "message": "在 ChatGPT 上禁用 ChatGPT Vault"
+  },
+  "headerEnableAria": {
+    "message": "在 ChatGPT 上启用 ChatGPT Vault"
+  },
+  "headerDisableTitle": {
+    "message": "已启用 — 点击在 ChatGPT 上禁用"
+  },
+  "headerEnableTitle": {
+    "message": "已禁用 — 点击在 ChatGPT 上启用"
+  },
+  "pausedBannerText": {
+    "message": "已在 ChatGPT 上暂停 — 页面按钮与快捷键已隐藏。"
+  },
+  "pausedBannerEnable": {
+    "message": "启用"
+  },
+  "tabNotes": {
+    "message": "笔记"
+  },
+  "tabPrompts": {
+    "message": "提示词"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "搜索..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "搜索笔记、内容或标签..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "搜索提示词、内容或标签..."
+  },
+  "searchClearTitle": {
+    "message": "清除搜索"
+  },
+  "sortTitle": {
+    "message": "排序方式"
+  },
+  "sortPinnedNewest": {
+    "message": "置顶 + 最新"
+  },
+  "sortNewest": {
+    "message": "最新"
+  },
+  "sortOldest": {
+    "message": "最早"
+  },
+  "sortTitleAZ": {
+    "message": "标题 A–Z"
+  },
+  "tagFilterAll": {
+    "message": "全部"
+  },
+  "loadingVault": {
+    "message": "正在加载 Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "笔记已更新"
+  },
+  "itemPromptUpdated": {
+    "message": "提示词已更新"
+  },
+  "itemCopiedMarkdown": {
+    "message": "已将 Markdown 复制到剪贴板"
+  },
+  "itemUnknownDate": {
+    "message": "未知日期"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "未找到匹配的笔记"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "未找到匹配的提示词"
+  },
+  "emptyNoNotes": {
+    "message": "暂无已保存的笔记"
+  },
+  "emptyNoPrompts": {
+    "message": "暂无已保存的提示词"
+  },
+  "emptyClearFilterHint": {
+    "message": "请尝试清除搜索词或标签筛选。"
+  },
+  "emptyNotesHint": {
+    "message": "在 ChatGPT 的任意助手回复上点击“保存笔记”。"
+  },
+  "emptyPromptsHint": {
+    "message": "在 ChatGPT 的任意消息上点击“保存提示词”，或右键点击所选文本。"
+  },
+  "editTitlePlaceholder": {
+    "message": "标题"
+  },
+  "editContentPlaceholder": {
+    "message": "内容..."
+  },
+  "pinIndicatorTitle": {
+    "message": "已置顶"
+  },
+  "badgeMarkdownTitle": {
+    "message": "已保存为 Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "模板变量: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "提问:"
+  },
+  "showLess": {
+    "message": "收起"
+  },
+  "showMore": {
+    "message": "展开更多"
+  },
+  "tagRemoveTitle": {
+    "message": "点击移除标签"
+  },
+  "tagAddPlaceholder": {
+    "message": "添加标签..."
+  },
+  "tagAddButton": {
+    "message": "添加标签"
+  },
+  "itemSourceLinkTitle": {
+    "message": "打开来源对话"
+  },
+  "itemSourceLinkLabel": {
+    "message": "来源"
+  },
+  "itemInsertTitle": {
+    "message": "直接插入到 ChatGPT 输入框"
+  },
+  "itemInsertLabel": {
+    "message": "插入"
+  },
+  "itemUnpinTitle": {
+    "message": "取消置顶"
+  },
+  "itemPinTitle": {
+    "message": "置顶"
+  },
+  "itemCancelEditTitle": {
+    "message": "取消编辑"
+  },
+  "itemEditTitle": {
+    "message": "编辑标题和内容"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "填写变量并复制"
+  },
+  "itemCopyTextTitle": {
+    "message": "复制文本"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "复制为 Markdown（含元数据）"
+  },
+  "itemDownloadedMd": {
+    "message": "已下载 .md 文件"
+  },
+  "itemExportMdTitle": {
+    "message": "导出为 .md 文件"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "删除笔记"
+  },
+  "itemDeletePromptTitle": {
+    "message": "删除提示词"
+  },
+  "varModalTitle": {
+    "message": "填写模板变量"
+  },
+  "varModalPlaceholder": {
+    "message": "输入 $1..."
+  },
+  "varModalPreview": {
+    "message": "预览"
+  },
+  "varModalInsertBtn": {
+    "message": "插入到 ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "复制填充后的提示词"
+  },
+  "dataModalTitle": {
+    "message": "导出 / 导入 Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "导出（$1 条笔记，$2 条提示词）"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "导出 JSON 备份"
+  },
+  "dataModalExportMdBtn": {
+    "message": "全部导出 (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "导入 JSON 备份"
+  },
+  "dataModalImportMerge": {
+    "message": "合并（保留现有数据）"
+  },
+  "dataModalImportReplace": {
+    "message": "全部替换"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "选择 JSON 文件..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "已将 $1 条笔记和 $2 条提示词导出为 JSON。"
+  },
+  "dataModalExportJsonFailed": {
+    "message": "导出 JSON 失败。"
+  },
+  "dataModalExportedMdStatus": {
+    "message": "已将 $1 条笔记和 $2 条提示词导出为 Markdown。"
+  },
+  "dataModalExportMdFailed": {
+    "message": "导出 Markdown 失败。"
+  },
+  "dataModalMergedStatus": {
+    "message": "合并完成！Vault 现有 $1 条笔记和 $2 条提示词。"
+  },
+  "dataModalReplacedStatus": {
+    "message": "替换完成！已导入 $1 条笔记和 $2 条提示词。"
+  },
+  "dataModalImportFailed": {
+    "message": "导入备份文件失败。"
+  },
+  "errorInvalidBackupObject": {
+    "message": "无效的备份文件：需要 JSON 对象。"
+  },
+  "errorEmptyBackup": {
+    "message": "备份文件中不包含有效的笔记或提示词。"
   }
 }

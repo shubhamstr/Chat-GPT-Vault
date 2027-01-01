@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Spravujte chaty v ChatGPT jako profesionál"
+  },
+  "untitled": {
+    "message": "Bez názvu"
+  },
+  "cancel": {
+    "message": "Zrušit"
+  },
+  "save": {
+    "message": "Uložit"
+  },
+  "close": {
+    "message": "Zavřít"
+  },
+  "done": {
+    "message": "Hotovo"
+  },
+  "dismiss": {
+    "message": "Skrýt"
+  },
+  "back": {
+    "message": "Zpět"
+  },
+  "copyFailed": {
+    "message": "Kopírování selhalo"
+  },
+  "copiedToClipboard": {
+    "message": "Zkopírováno do schránky"
+  },
+  "errorExtensionUpdated": {
+    "message": "Rozšíření bylo aktualizováno! Obnovte prosím stránku."
+  },
+  "storageUnavailableError": {
+    "message": "Úložiště rozšíření není dostupné. Obnovte prosím stránku."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Vypnuto)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Otevřete chatgpt.com pro aktivaci)"
+  },
+  "menuSaveNote": {
+    "message": "Uložit výběr jako poznámku"
+  },
+  "menuSavePrompt": {
+    "message": "Uložit výběr jako prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Výběr uložen jako poznámka!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Výběr uložen jako prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Uložit prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Uložený prompt"
+  },
+  "btnSaveNote": {
+    "message": "Uložit poznámku"
+  },
+  "btnSavedNote": {
+    "message": "Uložená poznámka"
+  },
+  "btnSavedTitle": {
+    "message": "Již v ChatGPT Vault — kliknutím upravíte název nebo štítky"
+  },
+  "btnCopy": {
+    "message": "Kopírovat"
+  },
+  "btnCopyTitle": {
+    "message": "Kopírovat prostý text"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopírovat Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopírovat formátovaný Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt vložen!"
+  },
+  "errorComposerNotFound": {
+    "message": "Nepodařilo se najít vstupní pole ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Poznámka aktualizována!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt aktualizován!"
+  },
+  "errorUpdateNote": {
+    "message": "Chyba při aktualizaci poznámky"
+  },
+  "errorUpdatePrompt": {
+    "message": "Chyba při aktualizaci promptu"
+  },
+  "errorEmptyPrompt": {
+    "message": "Nelze uložit prázdný prompt"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Již uloženo — upravte název nebo štítky"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt uložen!"
+  },
+  "errorSavePrompt": {
+    "message": "Chyba při ukládání promptu"
+  },
+  "errorEmptyNote": {
+    "message": "Nelze uložit prázdnou poznámku"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Poznámka uložena jako Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Chyba při ukládání poznámky"
+  },
+  "errorNoMessagesFound": {
+    "message": "Nebyly nalezeny žádné zprávy k uložení"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Na této stránce nebyly nalezeny žádné zprávy."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Vlákno je již uloženo — upravte název nebo štítky"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 zpráv)"
+  },
+  "threadSavedWithCount": {
+    "message": "Vlákno uloženo ($1 zpráv)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Chyba při ukládání celého vlákna"
+  },
+  "toastCopiedPlain": {
+    "message": "Zkopírováno do schránky!"
+  },
+  "errorCopyText": {
+    "message": "Chyba při kopírování textu"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown zkopírován do schránky!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Chyba při kopírování Markdownu"
+  },
+  "toastLabelTitle": {
+    "message": "Název"
+  },
+  "toastLabelTags": {
+    "message": "Štítky (oddělené čárkou)"
+  },
+  "toastPlaceholderTags": {
+    "message": "např. návod, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Vstupní pole nenalezeno — prompt byl místo toho zkopírován"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Vyplnit proměnné pro \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Zadejte hodnotu pro $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Vložit prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Hledat uložené prompty podle názvu, obsahu nebo štítku..."
+  },
+  "paletteSaveThread": {
+    "message": "Uložit vlákno"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Uložit celou konverzaci jako poznámku Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigace · Enter Vložit · Esc Zavřít"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Zatím nejsou uloženy žádné prompty. Klikněte na \"Uložit prompt\" u libovolné zprávy v ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Nebyly nalezeny žádné odpovídající prompty."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Prompty"
+  },
+  "fabTitle": {
+    "message": "Otevřít výběr promptů ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Poznámka smazána"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Smazání poznámky selhalo"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt smazán"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Smazání promptu selhalo"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Aktualizace poznámky selhala"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Aktualizace promptu selhala"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Žádná aktivní karta ChatGPT — prompt byl místo toho zkopírován"
+  },
+  "popupNoticeInserted": {
+    "message": "Vloženo do ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Místo toho zkopírováno — pro přímé vložení obnovte kartu ChatGPT"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Vyplněný prompt zkopírován!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault povoleno v ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault pozastaveno v ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Aktualizace stavu rozšíření selhala"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Nejprve otevřete konverzaci v ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Vlákno uloženo!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Obnovte kartu ChatGPT a zkuste to znovu"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Uložit celou konverzaci ChatGPT jako poznámku Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Export / Import Vaultu (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Zakázat ChatGPT Vault v ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Povolit ChatGPT Vault v ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Povoleno — kliknutím zakážete v ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Zakázáno — kliknutím povolíte v ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Pozastaveno v ChatGPT — tlačítka na stránce a zkratka jsou skryté."
+  },
+  "pausedBannerEnable": {
+    "message": "Povolit"
+  },
+  "tabNotes": {
+    "message": "Poznámky"
+  },
+  "tabPrompts": {
+    "message": "Prompty"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Hledat..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Hledat poznámky, obsah nebo štítky..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Hledat prompty, obsah nebo štítky..."
+  },
+  "searchClearTitle": {
+    "message": "Vymazat hledání"
+  },
+  "sortTitle": {
+    "message": "Seřadit položky"
+  },
+  "sortPinnedNewest": {
+    "message": "Připnuté + Nové"
+  },
+  "sortNewest": {
+    "message": "Nejnovější"
+  },
+  "sortOldest": {
+    "message": "Nejstarší"
+  },
+  "sortTitleAZ": {
+    "message": "Název A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Vše"
+  },
+  "loadingVault": {
+    "message": "Načítání Vaultu..."
+  },
+  "itemNoteUpdated": {
+    "message": "Poznámka aktualizována"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt aktualizován"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown zkopírován do schránky"
+  },
+  "itemUnknownDate": {
+    "message": "Neznámé datum"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Nebyly nalezeny žádné odpovídající poznámky"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Nebyly nalezeny žádné odpovídající prompty"
+  },
+  "emptyNoNotes": {
+    "message": "Zatím nejsou uloženy žádné poznámky"
+  },
+  "emptyNoPrompts": {
+    "message": "Zatím nejsou uloženy žádné prompty"
+  },
+  "emptyClearFilterHint": {
+    "message": "Zkuste vymazat hledání nebo filtr štítků."
+  },
+  "emptyNotesHint": {
+    "message": "Klikněte na \"Uložit poznámku\" u libovolné odpovědi asistenta v ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Klikněte na \"Uložit prompt\" u libovolné zprávy v ChatGPT nebo klikněte pravým tlačítkem na vybraný text."
+  },
+  "editTitlePlaceholder": {
+    "message": "Název"
+  },
+  "editContentPlaceholder": {
+    "message": "Obsah..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Připnuto"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Uloženo jako Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Proměnné šablony: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Dotaz:"
+  },
+  "showLess": {
+    "message": "Zobrazit méně"
+  },
+  "showMore": {
+    "message": "Zobrazit více"
+  },
+  "tagRemoveTitle": {
+    "message": "Kliknutím odeberete štítek"
+  },
+  "tagAddPlaceholder": {
+    "message": "Přidat štítky..."
+  },
+  "tagAddButton": {
+    "message": "Přidat štítek"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Otevřít zdrojový chat"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Zdroj"
+  },
+  "itemInsertTitle": {
+    "message": "Vložit přímo do pole ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Vložit"
+  },
+  "itemUnpinTitle": {
+    "message": "Odepnout"
+  },
+  "itemPinTitle": {
+    "message": "Připnout nahoru"
+  },
+  "itemCancelEditTitle": {
+    "message": "Zrušit úpravy"
+  },
+  "itemEditTitle": {
+    "message": "Upravit název a obsah"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Vyplnit proměnné a kopírovat"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopírovat text"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopírovat jako Markdown (s metadaty)"
+  },
+  "itemDownloadedMd": {
+    "message": "Soubor .md stažen"
+  },
+  "itemExportMdTitle": {
+    "message": "Exportovat jako soubor .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Smazat poznámku"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Smazat prompt"
+  },
+  "varModalTitle": {
+    "message": "Vyplnit proměnné šablony"
+  },
+  "varModalPlaceholder": {
+    "message": "Zadejte $1..."
+  },
+  "varModalPreview": {
+    "message": "Náhled"
+  },
+  "varModalInsertBtn": {
+    "message": "Vložit do ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopírovat vyplněný prompt"
+  },
+  "dataModalTitle": {
+    "message": "Export / Import Vaultu"
+  },
+  "dataModalExportLabel": {
+    "message": "Export ($1 poznámek, $2 promptů)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Exportovat zálohu JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Exportovat vše (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importovat zálohu JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Sloučit (ponechat stávající)"
+  },
+  "dataModalImportReplace": {
+    "message": "Nahradit vše"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Vybrat soubor JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Exportováno $1 poznámek a $2 promptů jako JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Export do JSON selhal."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Exportováno $1 poznámek a $2 promptů jako Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Export do Markdownu selhal."
+  },
+  "dataModalMergedStatus": {
+    "message": "Sloučeno! Vault nyní obsahuje $1 poznámek a $2 promptů."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Nahrazeno! Importováno $1 poznámek a $2 promptů."
+  },
+  "dataModalImportFailed": {
+    "message": "Import záložního souboru selhal."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Neplatný záložní soubor: očekáván objekt JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "Záložní soubor neobsahuje žádné platné poznámky ani prompty."
   }
 }

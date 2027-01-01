@@ -5,6 +5,7 @@ import {
     savePrompt,
 } from "../services/storage";
 import { computeContentHash } from "../services/templates";
+import { t } from "../utils/i18n";
 import type { SavedItem } from "../types";
 
 const MENU_PARENT_ID = "chatgpt-vault-menu";
@@ -32,10 +33,10 @@ function isChatGptUrl(url?: string): boolean {
 async function applyTabIcon(tabId: number, url: string | undefined, enabled: boolean) {
     const isActive = enabled && isChatGptUrl(url);
     const title = !enabled
-        ? "ChatGPT Vault (Disabled)"
+        ? t("actionTitleDisabled")
         : isActive
-          ? "ChatGPT Vault"
-          : "ChatGPT Vault (Open chatgpt.com to activate)";
+          ? t("extensionName")
+          : t("actionTitleInactive");
 
     try {
         await Promise.all([
@@ -68,8 +69,8 @@ async function refreshAllTabIcons() {
     try {
         const enabled = await getExtensionEnabled();
         const defaultTitle = enabled
-            ? "ChatGPT Vault (Open chatgpt.com to activate)"
-            : "ChatGPT Vault (Disabled)";
+            ? t("actionTitleInactive")
+            : t("actionTitleDisabled");
 
         await Promise.all([
             chrome.action.setIcon({ path: DISABLED_ICON_PATHS }),
@@ -91,19 +92,19 @@ function setupContextMenus() {
     chrome.contextMenus.removeAll(() => {
         chrome.contextMenus.create({
             id: MENU_PARENT_ID,
-            title: "ChatGPT Vault",
+            title: t("extensionName"),
             contexts: ["selection"],
         });
         chrome.contextMenus.create({
             id: MENU_SAVE_NOTE_ID,
             parentId: MENU_PARENT_ID,
-            title: "Save selection as Note",
+            title: t("menuSaveNote"),
             contexts: ["selection"],
         });
         chrome.contextMenus.create({
             id: MENU_SAVE_PROMPT_ID,
             parentId: MENU_PARENT_ID,
-            title: "Save selection as Prompt",
+            title: t("menuSavePrompt"),
             contexts: ["selection"],
         });
     });
@@ -111,7 +112,7 @@ function setupContextMenus() {
 
 function getDefaultTitle(text: string): string {
     const clean = text.trim().replace(/\s+/g, " ");
-    if (clean.length <= 42) return clean || "Untitled";
+    if (clean.length <= 42) return clean || t("untitled");
     return clean.slice(0, 39) + "...";
 }
 
@@ -133,6 +134,7 @@ chrome.runtime.onInstalled.addListener(() => {
 });
 
 chrome.runtime.onStartup.addListener(() => {
+    setupContextMenus();
     void refreshAllTabIcons();
 });
 
@@ -191,7 +193,7 @@ chrome.contextMenus.onClicked.addListener((info, tab) => {
                 chrome.tabs
                     .sendMessage(tab.id, {
                         type: "SHOW_TOAST",
-                        message: isNote ? "Selection saved as Note!" : "Selection saved as Prompt!",
+                        message: isNote ? t("toastSelectionSavedNote") : t("toastSelectionSavedPrompt"),
                         toastType: "success",
                     })
                     .catch(() => {});

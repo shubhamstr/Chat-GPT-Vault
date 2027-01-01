@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Hantera chattar i ChatGPT som ett proffs"
+  },
+  "untitled": {
+    "message": "Namnlös"
+  },
+  "cancel": {
+    "message": "Avbryt"
+  },
+  "save": {
+    "message": "Spara"
+  },
+  "close": {
+    "message": "Stäng"
+  },
+  "done": {
+    "message": "Klar"
+  },
+  "dismiss": {
+    "message": "Avfärda"
+  },
+  "back": {
+    "message": "Tillbaka"
+  },
+  "copyFailed": {
+    "message": "Kopiering misslyckades"
+  },
+  "copiedToClipboard": {
+    "message": "Kopierad till urklipp"
+  },
+  "errorExtensionUpdated": {
+    "message": "Tillägget har uppdaterats! Ladda om sidan."
+  },
+  "storageUnavailableError": {
+    "message": "Tilläggets lagring är inte tillgänglig. Ladda om sidan."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Inaktiverat)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Öppna chatgpt.com för att aktivera)"
+  },
+  "menuSaveNote": {
+    "message": "Spara markering som anteckning"
+  },
+  "menuSavePrompt": {
+    "message": "Spara markering som prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Markering sparad som anteckning!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Markering sparad som prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Spara prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Sparad prompt"
+  },
+  "btnSaveNote": {
+    "message": "Spara anteckning"
+  },
+  "btnSavedNote": {
+    "message": "Sparad anteckning"
+  },
+  "btnSavedTitle": {
+    "message": "Redan i ChatGPT Vault — klicka för att redigera titel eller taggar"
+  },
+  "btnCopy": {
+    "message": "Kopiera"
+  },
+  "btnCopyTitle": {
+    "message": "Kopiera oformaterad text"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopiera Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopiera formaterad Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt infogad!"
+  },
+  "errorComposerNotFound": {
+    "message": "Kunde inte hitta ChatGPT:s inmatningsfält."
+  },
+  "toastNoteUpdated": {
+    "message": "Anteckning uppdaterad!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt uppdaterad!"
+  },
+  "errorUpdateNote": {
+    "message": "Fel vid uppdatering av anteckning"
+  },
+  "errorUpdatePrompt": {
+    "message": "Fel vid uppdatering av prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "Kan inte spara en tom prompt"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Redan sparad — redigera titel/taggar"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt sparad!"
+  },
+  "errorSavePrompt": {
+    "message": "Fel vid sparande av prompt"
+  },
+  "errorEmptyNote": {
+    "message": "Kan inte spara en tom anteckning"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Anteckning sparad som Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Fel vid sparande av anteckning"
+  },
+  "errorNoMessagesFound": {
+    "message": "Inga meddelanden hittades att spara"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Inga meddelanden hittades på den här sidan."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Tråden är redan sparad — redigera titel/taggar"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 medd.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Tråd sparad ($1 meddelanden)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Fel vid sparande av hela tråden"
+  },
+  "toastCopiedPlain": {
+    "message": "Kopierad till urklipp!"
+  },
+  "errorCopyText": {
+    "message": "Fel vid kopiering av text"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown kopierad till urklipp!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Fel vid kopiering av Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Titel"
+  },
+  "toastLabelTags": {
+    "message": "Taggar (kommaavgränsade)"
+  },
+  "toastPlaceholderTags": {
+    "message": "t.ex. guide, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Inmatningsfält hittades inte — prompt kopierades i stället"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Fyll i variabler för \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Ange värde för $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Infoga prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Sök sparade prompts efter titel, innehåll eller tagg..."
+  },
+  "paletteSaveThread": {
+    "message": "Spara tråd"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Spara hela konversationen som en Markdown-anteckning"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigera · Enter Infoga · Esc Stäng"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Inga prompts sparade än. Klicka på \"Spara prompt\" på valfritt meddelande i ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Inga matchande prompts hittades."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 variabel}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 variabler}}"
+  },
+  "fabLabel": {
+    "message": "Prompts"
+  },
+  "fabTitle": {
+    "message": "Öppna promptväljaren för ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Anteckning raderad"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Det gick inte att radera anteckningen"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt raderad"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Det gick inte att radera prompten"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Det gick inte att uppdatera anteckningen"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Det gick inte att uppdatera prompten"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Ingen aktiv ChatGPT-flik — prompt kopierades i stället"
+  },
+  "popupNoticeInserted": {
+    "message": "Infogad i ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Kopierad i stället — ladda om ChatGPT-fliken för att infoga direkt"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Ifylld prompt kopierad!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault aktiverat på ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault pausat på ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Det gick inte att uppdatera tilläggets status"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Öppna en ChatGPT-konversation först"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Tråd sparad!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Ladda om ChatGPT-fliken och försök igen"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Spara hela ChatGPT-konversationen som en Markdown-anteckning"
+  },
+  "headerExportImportTitle": {
+    "message": "Exportera / Importera Vault (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Inaktivera ChatGPT Vault på ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Aktivera ChatGPT Vault på ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Aktiverat — klicka för att inaktivera på ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Inaktiverat — klicka för att aktivera på ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Pausat på ChatGPT — sidknappar och kortkommando är dolda."
+  },
+  "pausedBannerEnable": {
+    "message": "Aktivera"
+  },
+  "tabNotes": {
+    "message": "Anteckningar"
+  },
+  "tabPrompts": {
+    "message": "Prompts"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Sök..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Sök anteckningar, innehåll eller taggar..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Sök prompts, innehåll eller taggar..."
+  },
+  "searchClearTitle": {
+    "message": "Rensa sökning"
+  },
+  "sortTitle": {
+    "message": "Sortera objekt"
+  },
+  "sortPinnedNewest": {
+    "message": "Fästa + Nyast"
+  },
+  "sortNewest": {
+    "message": "Nyast"
+  },
+  "sortOldest": {
+    "message": "Äldst"
+  },
+  "sortTitleAZ": {
+    "message": "Titel A–Ö"
+  },
+  "tagFilterAll": {
+    "message": "Alla"
+  },
+  "loadingVault": {
+    "message": "Läser in Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Anteckning uppdaterad"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt uppdaterad"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown kopierad till urklipp"
+  },
+  "itemUnknownDate": {
+    "message": "Okänt datum"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Inga matchande anteckningar hittades"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Inga matchande prompts hittades"
+  },
+  "emptyNoNotes": {
+    "message": "Inga anteckningar sparade än"
+  },
+  "emptyNoPrompts": {
+    "message": "Inga prompts sparade än"
+  },
+  "emptyClearFilterHint": {
+    "message": "Prova att rensa sökningen eller taggfiltret."
+  },
+  "emptyNotesHint": {
+    "message": "Klicka på \"Spara anteckning\" på valfritt assistentsvar i ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Klicka på \"Spara prompt\" på valfritt meddelande i ChatGPT, eller högerklicka på markerad text."
+  },
+  "editTitlePlaceholder": {
+    "message": "Titel"
+  },
+  "editContentPlaceholder": {
+    "message": "Innehåll..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Fäst"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Sparad som Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Mallvariabler: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Frågat:"
+  },
+  "showLess": {
+    "message": "Visa mindre"
+  },
+  "showMore": {
+    "message": "Visa mer"
+  },
+  "tagRemoveTitle": {
+    "message": "Klicka för att ta bort tagg"
+  },
+  "tagAddPlaceholder": {
+    "message": "Lägg till tagg(ar)..."
+  },
+  "tagAddButton": {
+    "message": "Lägg till tagg"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Öppna källchatt"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Källa"
+  },
+  "itemInsertTitle": {
+    "message": "Infoga direkt i ChatGPT:s inmatningsfält"
+  },
+  "itemInsertLabel": {
+    "message": "Infoga"
+  },
+  "itemUnpinTitle": {
+    "message": "Lossa"
+  },
+  "itemPinTitle": {
+    "message": "Fäst högst upp"
+  },
+  "itemCancelEditTitle": {
+    "message": "Avbryt redigering"
+  },
+  "itemEditTitle": {
+    "message": "Redigera titel och innehåll"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Fyll i variabler och kopiera"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopiera text"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopiera som Markdown (med metadata)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md-fil hämtad"
+  },
+  "itemExportMdTitle": {
+    "message": "Exportera som .md-fil"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Radera anteckning"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Radera prompt"
+  },
+  "varModalTitle": {
+    "message": "Fyll i mallvariabler"
+  },
+  "varModalPlaceholder": {
+    "message": "Ange $1..."
+  },
+  "varModalPreview": {
+    "message": "Förhandsvisning"
+  },
+  "varModalInsertBtn": {
+    "message": "Infoga i ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopiera ifylld prompt"
+  },
+  "dataModalTitle": {
+    "message": "Exportera / Importera Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Exportera ($1 anteckningar, $2 prompts)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Exportera JSON-säkerhetskopia"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Exportera alla (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importera JSON-säkerhetskopia"
+  },
+  "dataModalImportMerge": {
+    "message": "Slå samman (behåll befintliga)"
+  },
+  "dataModalImportReplace": {
+    "message": "Ersätt alla"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Välj JSON-fil..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Exporterade $1 anteckningar och $2 prompts som JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Det gick inte att exportera JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Exporterade $1 anteckningar och $2 prompts som Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Det gick inte att exportera Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Sammanslaget! Vault har nu $1 anteckningar och $2 prompts."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Ersatt! Importerade $1 anteckningar och $2 prompts."
+  },
+  "dataModalImportFailed": {
+    "message": "Det gick inte att importera säkerhetskopian."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Ogiltig säkerhetskopia: ett JSON-objekt förväntades."
+  },
+  "errorEmptyBackup": {
+    "message": "Säkerhetskopian innehåller inga giltiga anteckningar eller prompts."
   }
 }

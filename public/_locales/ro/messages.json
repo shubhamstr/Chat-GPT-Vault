@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Gestionează conversațiile din ChatGPT ca un profesionist"
+  },
+  "untitled": {
+    "message": "Fără titlu"
+  },
+  "cancel": {
+    "message": "Anulează"
+  },
+  "save": {
+    "message": "Salvează"
+  },
+  "close": {
+    "message": "Închide"
+  },
+  "done": {
+    "message": "Gata"
+  },
+  "dismiss": {
+    "message": "Ascunde"
+  },
+  "back": {
+    "message": "Înapoi"
+  },
+  "copyFailed": {
+    "message": "Copierea a eșuat"
+  },
+  "copiedToClipboard": {
+    "message": "Copiat în clipboard"
+  },
+  "errorExtensionUpdated": {
+    "message": "Extensia a fost actualizată! Reîmprospătați pagina."
+  },
+  "storageUnavailableError": {
+    "message": "Spațiul de stocare al extensiei nu este disponibil. Reîmprospătați pagina."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Dezactivat)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Deschideți chatgpt.com pentru a activa)"
+  },
+  "menuSaveNote": {
+    "message": "Salvează selecția ca notă"
+  },
+  "menuSavePrompt": {
+    "message": "Salvează selecția ca prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Selecția a fost salvată ca notă!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Selecția a fost salvată ca prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Salvează prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Prompt salvat"
+  },
+  "btnSaveNote": {
+    "message": "Salvează notă"
+  },
+  "btnSavedNote": {
+    "message": "Notă salvată"
+  },
+  "btnSavedTitle": {
+    "message": "Deja în ChatGPT Vault — faceți clic pentru a edita titlul sau etichetele"
+  },
+  "btnCopy": {
+    "message": "Copiază"
+  },
+  "btnCopyTitle": {
+    "message": "Copiază text simplu"
+  },
+  "btnCopyMarkdown": {
+    "message": "Copiază Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Copiază Markdown formatat"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt inserat!"
+  },
+  "errorComposerNotFound": {
+    "message": "Nu s-a găsit caseta de introducere ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Notă actualizată!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt actualizat!"
+  },
+  "errorUpdateNote": {
+    "message": "Eroare la actualizarea notei"
+  },
+  "errorUpdatePrompt": {
+    "message": "Eroare la actualizarea promptului"
+  },
+  "errorEmptyPrompt": {
+    "message": "Nu se poate salva un prompt gol"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Deja salvat — editați titlul/etichetele"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt salvat!"
+  },
+  "errorSavePrompt": {
+    "message": "Eroare la salvarea promptului"
+  },
+  "errorEmptyNote": {
+    "message": "Nu se poate salva o notă goală"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Notă salvată ca Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Eroare la salvarea notei"
+  },
+  "errorNoMessagesFound": {
+    "message": "Nu s-au găsit mesaje de salvat"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Nu s-au găsit mesaje pe această pagină."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Conversația este deja salvată — editați titlul/etichetele"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 mes.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Conversație salvată ($1 mesaje)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Eroare la salvarea întregii conversații"
+  },
+  "toastCopiedPlain": {
+    "message": "Copiat în clipboard!"
+  },
+  "errorCopyText": {
+    "message": "Eroare la copierea textului"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown copiat în clipboard!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Eroare la copierea Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Titlu"
+  },
+  "toastLabelTags": {
+    "message": "Etichete (separate prin virgulă)"
+  },
+  "toastPlaceholderTags": {
+    "message": "ex. tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Caseta de introducere nu a fost găsită — promptul a fost copiat"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Completați variabilele pentru \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Introduceți valoarea pentru $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Inserează prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Căutați prompturi salvate după titlu, conținut sau etichetă..."
+  },
+  "paletteSaveThread": {
+    "message": "Salvează conversația"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Salvează întreaga conversație ca notă Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigare · Enter Inserează · Esc Închide"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Niciun prompt salvat încă. Faceți clic pe \"Salvează prompt\" pe orice mesaj din ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Nu s-au găsit prompturi potrivite."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Prompturi"
+  },
+  "fabTitle": {
+    "message": "Deschide selectorul de prompturi ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Notă ștearsă"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Ștergerea notei a eșuat"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt șters"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Ștergerea promptului a eșuat"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Actualizarea notei a eșuat"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Actualizarea promptului a eșuat"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Nicio filă ChatGPT activă — promptul a fost copiat"
+  },
+  "popupNoticeInserted": {
+    "message": "Inserat în ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Copiat în schimb — reîmprospătați fila ChatGPT pentru inserare directă"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Promptul completat a fost copiat!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault activat pe ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault pus pe pauză pe ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Actualizarea stării extensiei a eșuat"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Deschideți mai întâi o conversație ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Conversație salvată!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Reîmprospătați fila ChatGPT și încercați din nou"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Salvează întreaga conversație ChatGPT ca notă Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Export / Import seif (JSON și Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Dezactivează ChatGPT Vault pe ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Activează ChatGPT Vault pe ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Activat — faceți clic pentru a dezactiva pe ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Dezactivat — faceți clic pentru a activa pe ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "În pauză pe ChatGPT — butoanele din pagină și scurtătura sunt ascunse."
+  },
+  "pausedBannerEnable": {
+    "message": "Activează"
+  },
+  "tabNotes": {
+    "message": "Note"
+  },
+  "tabPrompts": {
+    "message": "Prompturi"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Caută..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Caută note, conținut sau etichete..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Caută prompturi, conținut sau etichete..."
+  },
+  "searchClearTitle": {
+    "message": "Șterge căutarea"
+  },
+  "sortTitle": {
+    "message": "Sortează elementele"
+  },
+  "sortPinnedNewest": {
+    "message": "Fixate + Noi"
+  },
+  "sortNewest": {
+    "message": "Cele mai noi"
+  },
+  "sortOldest": {
+    "message": "Cele mai vechi"
+  },
+  "sortTitleAZ": {
+    "message": "Titlu A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Toate"
+  },
+  "loadingVault": {
+    "message": "Se încarcă seiful..."
+  },
+  "itemNoteUpdated": {
+    "message": "Notă actualizată"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt actualizat"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown copiat în clipboard"
+  },
+  "itemUnknownDate": {
+    "message": "Dată necunoscută"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Nu s-au găsit note potrivite"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Nu s-au găsit prompturi potrivite"
+  },
+  "emptyNoNotes": {
+    "message": "Nicio notă salvată încă"
+  },
+  "emptyNoPrompts": {
+    "message": "Niciun prompt salvat încă"
+  },
+  "emptyClearFilterHint": {
+    "message": "Încercați să ștergeți căutarea sau filtrul de etichete."
+  },
+  "emptyNotesHint": {
+    "message": "Faceți clic pe \"Salvează notă\" la orice răspuns al asistentului din ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Faceți clic pe \"Salvează prompt\" la orice mesaj din ChatGPT sau clic dreapta pe textul selectat."
+  },
+  "editTitlePlaceholder": {
+    "message": "Titlu"
+  },
+  "editContentPlaceholder": {
+    "message": "Conținut..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Fixat"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Salvat ca Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Variabile șablon: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Întrebat:"
+  },
+  "showLess": {
+    "message": "Arată mai puțin"
+  },
+  "showMore": {
+    "message": "Arată mai mult"
+  },
+  "tagRemoveTitle": {
+    "message": "Faceți clic pentru a elimina eticheta"
+  },
+  "tagAddPlaceholder": {
+    "message": "Adaugă etichetă..."
+  },
+  "tagAddButton": {
+    "message": "Adaugă etichetă"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Deschide conversația sursă"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Sursă"
+  },
+  "itemInsertTitle": {
+    "message": "Inserează direct în caseta ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Inserează"
+  },
+  "itemUnpinTitle": {
+    "message": "Anulează fixarea"
+  },
+  "itemPinTitle": {
+    "message": "Fixează sus"
+  },
+  "itemCancelEditTitle": {
+    "message": "Anulează editarea"
+  },
+  "itemEditTitle": {
+    "message": "Editează titlul și conținutul"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Completează variabilele și copiază"
+  },
+  "itemCopyTextTitle": {
+    "message": "Copiază text"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Copiază ca Markdown (cu metadate)"
+  },
+  "itemDownloadedMd": {
+    "message": "Fișier .md descărcat"
+  },
+  "itemExportMdTitle": {
+    "message": "Exportă ca fișier .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Șterge nota"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Șterge promptul"
+  },
+  "varModalTitle": {
+    "message": "Completează variabilele șablonului"
+  },
+  "varModalPlaceholder": {
+    "message": "Introduceți $1..."
+  },
+  "varModalPreview": {
+    "message": "Previzualizare"
+  },
+  "varModalInsertBtn": {
+    "message": "Inserează în ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Copiază promptul completat"
+  },
+  "dataModalTitle": {
+    "message": "Export / Import seif"
+  },
+  "dataModalExportLabel": {
+    "message": "Export ($1 note, $2 prompturi)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Exportă copie de rezervă JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Exportă tot (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importă copie de rezervă JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Îmbină (păstrează existentele)"
+  },
+  "dataModalImportReplace": {
+    "message": "Înlocuiește tot"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Alege fișier JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "S-au exportat $1 note și $2 prompturi ca JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Exportul JSON a eșuat."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "S-au exportat $1 note și $2 prompturi ca Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Exportul Markdown a eșuat."
+  },
+  "dataModalMergedStatus": {
+    "message": "Îmbinat! Seiful are acum $1 note și $2 prompturi."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Înlocuit! S-au importat $1 note și $2 prompturi."
+  },
+  "dataModalImportFailed": {
+    "message": "Importul fișierului de rezervă a eșuat."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Fișier de rezervă invalid: se aștepta un obiect JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "Fișierul de rezervă nu conține note sau prompturi valide."
   }
 }

@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Dhibiti mazungumzo katika ChatGPT kama mtaalamu"
+  },
+  "untitled": {
+    "message": "Bila Kichwa"
+  },
+  "cancel": {
+    "message": "Ghairi"
+  },
+  "save": {
+    "message": "Hifadhi"
+  },
+  "close": {
+    "message": "Funga"
+  },
+  "done": {
+    "message": "Imekamilika"
+  },
+  "dismiss": {
+    "message": "Ondoa"
+  },
+  "back": {
+    "message": "Rudi"
+  },
+  "copyFailed": {
+    "message": "Kunakili kumeshindikana"
+  },
+  "copiedToClipboard": {
+    "message": "Imenakiliwa kwenye ubao wa kunakili"
+  },
+  "errorExtensionUpdated": {
+    "message": "Kiendelezi kimesasishwa! Tafadhali pakia upya ukurasa."
+  },
+  "storageUnavailableError": {
+    "message": "Hifadhi ya kiendelezi haipatikani. Tafadhali pakia upya ukurasa."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Imezimwa)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Fungua chatgpt.com ili kuwasha)"
+  },
+  "menuSaveNote": {
+    "message": "Hifadhi uteuzi kama Dokezo"
+  },
+  "menuSavePrompt": {
+    "message": "Hifadhi uteuzi kama Prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Uteuzi umehifadhiwa kama Dokezo!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Uteuzi umehifadhiwa kama Prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Hifadhi Prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Prompt Imehifadhiwa"
+  },
+  "btnSaveNote": {
+    "message": "Hifadhi Dokezo"
+  },
+  "btnSavedNote": {
+    "message": "Dokezo Limehifadhiwa"
+  },
+  "btnSavedTitle": {
+    "message": "Tayari imo kwenye ChatGPT Vault — bofya ili kuhariri kichwa au lebo"
+  },
+  "btnCopy": {
+    "message": "Nakili"
+  },
+  "btnCopyTitle": {
+    "message": "Nakili maandishi wazi"
+  },
+  "btnCopyMarkdown": {
+    "message": "Nakili Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Nakili Markdown iliyoumbizwa"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt imeingizwa!"
+  },
+  "errorComposerNotFound": {
+    "message": "Kisanduku cha kuingizia cha ChatGPT hakikupatikana."
+  },
+  "toastNoteUpdated": {
+    "message": "Dokezo limesasishwa!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt imesasishwa!"
+  },
+  "errorUpdateNote": {
+    "message": "Hitilafu wakati wa kusasisha dokezo"
+  },
+  "errorUpdatePrompt": {
+    "message": "Hitilafu wakati wa kusasisha prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "Haiwezi kuhifadhi prompt tupu"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Tayari imehifadhiwa — hariri kichwa/lebo"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt imehifadhiwa!"
+  },
+  "errorSavePrompt": {
+    "message": "Hitilafu wakati wa kuhifadhi prompt"
+  },
+  "errorEmptyNote": {
+    "message": "Haiwezi kuhifadhi dokezo tupu"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Dokezo limehifadhiwa kama Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Hitilafu wakati wa kuhifadhi dokezo"
+  },
+  "errorNoMessagesFound": {
+    "message": "Hakuna ujumbe uliopatikana wa kuhifadhi"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Hakuna ujumbe uliopatikana kwenye ukurasa huu."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Mfululizo tayari umehifadhiwa — hariri kichwa/lebo"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 (ujumbe $2)"
+  },
+  "threadSavedWithCount": {
+    "message": "Mfululizo umehifadhiwa (ujumbe $1)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Hitilafu wakati wa kuhifadhi mfululizo mzima"
+  },
+  "toastCopiedPlain": {
+    "message": "Imenakiliwa kwenye Ubao wa Kunakili!"
+  },
+  "errorCopyText": {
+    "message": "Hitilafu wakati wa kunakili maandishi"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown imenakiliwa kwenye Ubao wa Kunakili!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Hitilafu wakati wa kunakili Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Kichwa"
+  },
+  "toastLabelTags": {
+    "message": "Lebo (zimetenganishwa kwa mkato)"
+  },
+  "toastPlaceholderTags": {
+    "message": "mf. tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Kiandikio hakikupatikana — prompt imenakiliwa badala yake"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Jaza vigeu vya \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Ingiza thamani ya $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Ingiza Prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Tafuta prompt zilizohifadhiwa kwa kichwa, maudhui, au lebo..."
+  },
+  "paletteSaveThread": {
+    "message": "Hifadhi Mfululizo"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Hifadhi mazungumzo yote kama dokezo la Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Nenda · Enter Ingiza · Esc Funga"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Bado hakuna prompt zilizohifadhiwa. Bofya \"Hifadhi Prompt\" kwenye ujumbe wowote katika ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Hakuna prompt zinazolingana zilizopatikana."
+  },
+  "badgeVarSingular": {
+    "message": "{{kigeu $1}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{vigeu $1}}"
+  },
+  "fabLabel": {
+    "message": "Prompt"
+  },
+  "fabTitle": {
+    "message": "Fungua Kiteuzi cha Prompt cha ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Dokezo limefutwa"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Imeshindikana kufuta dokezo"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt imefutwa"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Imeshindikana kufuta prompt"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Imeshindikana kusasisha dokezo"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Imeshindikana kusasisha prompt"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Hakuna kichupo amilifu cha ChatGPT — prompt imenakiliwa badala yake"
+  },
+  "popupNoticeInserted": {
+    "message": "Imeingizwa kwenye ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Imenakiliwa badala yake — pakia upya kichupo cha ChatGPT ili kuingiza moja kwa moja"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Prompt iliyojazwa imenakiliwa!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault imewashwa kwenye ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault imesitishwa kwenye ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Imeshindikana kusasisha hali ya kiendelezi"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Fungua mazungumzo ya ChatGPT kwanza"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Mfululizo umehifadhiwa!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Pakia upya kichupo cha ChatGPT kisha ujaribu tena"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Hifadhi mazungumzo yote ya ChatGPT kama dokezo la Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Hamisha / Leta Vault (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Zima ChatGPT Vault kwenye ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Washa ChatGPT Vault kwenye ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Imewashwa — bofya ili kuzima kwenye ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Imezimwa — bofya ili kuwasha kwenye ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Imesitishwa kwenye ChatGPT — vitufe vya ukurasa na njia ya mkato vimefichwa."
+  },
+  "pausedBannerEnable": {
+    "message": "Washa"
+  },
+  "tabNotes": {
+    "message": "Madokezo"
+  },
+  "tabPrompts": {
+    "message": "Prompt"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Tafuta..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Tafuta madokezo, maudhui, au lebo..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Tafuta prompt, maudhui, au lebo..."
+  },
+  "searchClearTitle": {
+    "message": "Futa utafutaji"
+  },
+  "sortTitle": {
+    "message": "Panga vipengee"
+  },
+  "sortPinnedNewest": {
+    "message": "Zilizobandikwa + Mpya"
+  },
+  "sortNewest": {
+    "message": "Mpya zaidi"
+  },
+  "sortOldest": {
+    "message": "Za zamani zaidi"
+  },
+  "sortTitleAZ": {
+    "message": "Kichwa A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Zote"
+  },
+  "loadingVault": {
+    "message": "Inapakia Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Dokezo limesasishwa"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt imesasishwa"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown imenakiliwa kwenye ubao wa kunakili"
+  },
+  "itemUnknownDate": {
+    "message": "Tarehe Haijulikani"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Hakuna madokezo yanayolingana yaliyopatikana"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Hakuna prompt zinazolingana zilizopatikana"
+  },
+  "emptyNoNotes": {
+    "message": "Bado hakuna madokezo yaliyohifadhiwa"
+  },
+  "emptyNoPrompts": {
+    "message": "Bado hakuna prompt zilizohifadhiwa"
+  },
+  "emptyClearFilterHint": {
+    "message": "Jaribu kufuta utafutaji wako au kichujio cha lebo."
+  },
+  "emptyNotesHint": {
+    "message": "Bofya \"Hifadhi Dokezo\" kwenye jibu lolote la msaidizi katika ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Bofya \"Hifadhi Prompt\" kwenye ujumbe wowote katika ChatGPT, au bofya kulia maandishi yaliyochaguliwa."
+  },
+  "editTitlePlaceholder": {
+    "message": "Kichwa"
+  },
+  "editContentPlaceholder": {
+    "message": "Maudhui..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Imebandikwa"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Imehifadhiwa kama Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Vigeu vya kiolezo: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Imeulizwa:"
+  },
+  "showLess": {
+    "message": "Onyesha kidogo"
+  },
+  "showMore": {
+    "message": "Onyesha zaidi"
+  },
+  "tagRemoveTitle": {
+    "message": "Bofya ili kuondoa lebo"
+  },
+  "tagAddPlaceholder": {
+    "message": "Ongeza lebo..."
+  },
+  "tagAddButton": {
+    "message": "Ongeza Lebo"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Fungua soga chanzo"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Chanzo"
+  },
+  "itemInsertTitle": {
+    "message": "Ingiza moja kwa moja kwenye kisanduku cha kuandikia cha ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Ingiza"
+  },
+  "itemUnpinTitle": {
+    "message": "Bandua"
+  },
+  "itemPinTitle": {
+    "message": "Bandika juu"
+  },
+  "itemCancelEditTitle": {
+    "message": "Ghairi kuhariri"
+  },
+  "itemEditTitle": {
+    "message": "Hariri kichwa na maudhui"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Jaza vigeu na unakili"
+  },
+  "itemCopyTextTitle": {
+    "message": "Nakili maandishi"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Nakili kama Markdown (na metadata)"
+  },
+  "itemDownloadedMd": {
+    "message": "Faili ya .md imepakuliwa"
+  },
+  "itemExportMdTitle": {
+    "message": "Hamisha kama faili ya .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Futa dokezo"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Futa prompt"
+  },
+  "varModalTitle": {
+    "message": "Jaza Vigeu vya Kiolezo"
+  },
+  "varModalPlaceholder": {
+    "message": "Ingiza $1..."
+  },
+  "varModalPreview": {
+    "message": "Onyesho la awali"
+  },
+  "varModalInsertBtn": {
+    "message": "Ingiza kwenye ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Nakili Prompt Iliyojazwa"
+  },
+  "dataModalTitle": {
+    "message": "Hamisha / Leta Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Hamisha (madokezo $1, prompt $2)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Hamisha Nakala ya JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Hamisha Zote (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Leta Nakala ya JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Unganisha (weka zilizopo)"
+  },
+  "dataModalImportReplace": {
+    "message": "Badilisha zote"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Chagua Faili ya JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Madokezo $1 na prompt $2 zimehamishwa kama JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Imeshindikana kuhamisha JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Madokezo $1 na prompt $2 zimehamishwa kama Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Imeshindikana kuhamisha Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Imeunganishwa! Vault sasa ina madokezo $1 na prompt $2."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Imebadilishwa! Madokezo $1 na prompt $2 zimeletwa."
+  },
+  "dataModalImportFailed": {
+    "message": "Imeshindikana kuleta faili ya nakala."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Faili ya nakala si sahihi: kitu cha JSON kilitegemewa."
+  },
+  "errorEmptyBackup": {
+    "message": "Faili ya nakala haina madokezo au prompt halali."
   }
 }

@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "நிபுணரைப் போல ChatGPT அரட்டைகளை நிர்வகிக்கவும்"
+  },
+  "untitled": {
+    "message": "தலைப்பில்லாதது"
+  },
+  "cancel": {
+    "message": "ரத்து செய்"
+  },
+  "save": {
+    "message": "சேமி"
+  },
+  "close": {
+    "message": "மூடு"
+  },
+  "done": {
+    "message": "முடிந்தது"
+  },
+  "dismiss": {
+    "message": "நிராகரி"
+  },
+  "back": {
+    "message": "பின்செல்"
+  },
+  "copyFailed": {
+    "message": "நகலெடுக்க முடியவில்லை"
+  },
+  "copiedToClipboard": {
+    "message": "கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது"
+  },
+  "errorExtensionUpdated": {
+    "message": "நீட்டிப்பு புதுப்பிக்கப்பட்டது! பக்கத்தை புதுப்பிக்கவும்."
+  },
+  "storageUnavailableError": {
+    "message": "நீட்டிப்பு சேமிப்பகம் கிடைக்கவில்லை. பக்கத்தை புதுப்பிக்கவும்."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (முடக்கப்பட்டது)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (செயல்படுத்த chatgpt.com ஐத் திறக்கவும்)"
+  },
+  "menuSaveNote": {
+    "message": "தேர்ந்தெடுத்ததை குறிப்பாக சேமி"
+  },
+  "menuSavePrompt": {
+    "message": "தேர்ந்தெடுத்ததை ப்ராம்ட்டாக சேமி"
+  },
+  "toastSelectionSavedNote": {
+    "message": "தேர்வு குறிப்பாக சேமிக்கப்பட்டது!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "தேர்வு ப்ராம்ட்டாக சேமிக்கப்பட்டது!"
+  },
+  "btnSavePrompt": {
+    "message": "ப்ராம்ட்டை சேமி"
+  },
+  "btnSavedPrompt": {
+    "message": "சேமித்த ப்ராம்ட்"
+  },
+  "btnSaveNote": {
+    "message": "குறிப்பை சேமி"
+  },
+  "btnSavedNote": {
+    "message": "சேமித்த குறிப்பு"
+  },
+  "btnSavedTitle": {
+    "message": "ஏற்கனவே ChatGPT Vault இல் உள்ளது — தலைப்பு அல்லது குறிச்சொற்களைத் திருத்த கிளிக் செய்யவும்"
+  },
+  "btnCopy": {
+    "message": "நகலெடு"
+  },
+  "btnCopyTitle": {
+    "message": "சாதாரண உரையை நகலெடு"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown நகலெடு"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "வடிவமைக்கப்பட்ட Markdown ஐ நகலெடு"
+  },
+  "toastPromptInserted": {
+    "message": "ப்ராம்ட் சேர்க்கப்பட்டது!"
+  },
+  "errorComposerNotFound": {
+    "message": "ChatGPT உள்ளீட்டுப் பெட்டியைக் கண்டறிய முடியவில்லை."
+  },
+  "toastNoteUpdated": {
+    "message": "குறிப்பு புதுப்பிக்கப்பட்டது!"
+  },
+  "toastPromptUpdated": {
+    "message": "ப்ராம்ட் புதுப்பிக்கப்பட்டது!"
+  },
+  "errorUpdateNote": {
+    "message": "குறிப்பைப் புதுப்பிப்பதில் பிழை"
+  },
+  "errorUpdatePrompt": {
+    "message": "ப்ராம்ட்டைப் புதுப்பிப்பதில் பிழை"
+  },
+  "errorEmptyPrompt": {
+    "message": "வெற்று ப்ராம்ட்டைச் சேமிக்க முடியாது"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "ஏற்கனவே சேமிக்கப்பட்டது — தலைப்பு/குறிச்சொற்களைத் திருத்தவும்"
+  },
+  "toastPromptSaved": {
+    "message": "ப்ராம்ட் சேமிக்கப்பட்டது!"
+  },
+  "errorSavePrompt": {
+    "message": "ப்ராம்ட்டைச் சேமிப்பதில் பிழை"
+  },
+  "errorEmptyNote": {
+    "message": "வெற்று குறிப்பைச் சேமிக்க முடியாது"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "குறிப்பு Markdown ஆக சேமிக்கப்பட்டது!"
+  },
+  "errorSaveNote": {
+    "message": "குறிப்பைச் சேமிப்பதில் பிழை"
+  },
+  "errorNoMessagesFound": {
+    "message": "சேமிக்க செய்திகள் எதுவும் இல்லை"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "இந்தப் பக்கத்தில் செய்திகள் எதுவும் இல்லை."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "உரையாடல் ஏற்கனவே சேமிக்கப்பட்டது — தலைப்பு/குறிச்சொற்களைத் திருத்தவும்"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 செய்திகள்)"
+  },
+  "threadSavedWithCount": {
+    "message": "உரையாடல் சேமிக்கப்பட்டது ($1 செய்திகள்)!"
+  },
+  "errorSaveFullThread": {
+    "message": "முழு உரையாடலைச் சேமிப்பதில் பிழை"
+  },
+  "toastCopiedPlain": {
+    "message": "கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது!"
+  },
+  "errorCopyText": {
+    "message": "உரையை நகலெடுப்பதில் பிழை"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Markdown நகலெடுப்பதில் பிழை"
+  },
+  "toastLabelTitle": {
+    "message": "தலைப்பு"
+  },
+  "toastLabelTags": {
+    "message": "குறிச்சொற்கள் (காற்புள்ளியால் பிரிக்கப்பட்டவை)"
+  },
+  "toastPlaceholderTags": {
+    "message": "எ.கா. பயிற்சி, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "கம்போசர் கிடைக்கவில்லை — அதற்கு பதிலாக ப்ராம்ட் நகலெடுக்கப்பட்டது"
+  },
+  "paletteFillVarsTitle": {
+    "message": "\"$1\" க்கான மாறிகளை நிரப்பவும்"
+  },
+  "paletteVarPlaceholder": {
+    "message": "$1 க்கான மதிப்பை உள்ளிடவும்..."
+  },
+  "paletteInsertPrompt": {
+    "message": "ப்ராம்ட்டைச் சேர்"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "தலைப்பு, உள்ளடக்கம் அல்லது குறிச்சொல் மூலம் சேமித்த ப்ராம்ட்களைத் தேடு..."
+  },
+  "paletteSaveThread": {
+    "message": "உரையாடலை சேமி"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "முழு உரையாடலையும் Markdown குறிப்பாக சேமி"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ நகர்த்து · Enter சேர் · Esc மூடு"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "இதுவரை ப்ராம்ட்கள் எதுவும் சேமிக்கப்படவில்லை. ChatGPT இல் எந்தச் செய்தியிலும் \"ப்ராம்ட்டை சேமி\" என்பதைக் கிளிக் செய்யவும்."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "பொருந்தும் ப்ராம்ட்கள் எதுவும் இல்லை."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 மாறி}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 மாறிகள்}}"
+  },
+  "fabLabel": {
+    "message": "ப்ராம்ட்கள்"
+  },
+  "fabTitle": {
+    "message": "ChatGPT Vault ப்ராம்ட் தேர்வியைத் திற ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "குறிப்பு நீக்கப்பட்டது"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "குறிப்பை நீக்க முடியவில்லை"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "ப்ராம்ட் நீக்கப்பட்டது"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "ப்ராம்ட்டை நீக்க முடியவில்லை"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "குறிப்பைப் புதுப்பிக்க முடியவில்லை"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "ப்ராம்ட்டைப் புதுப்பிக்க முடியவில்லை"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "செயலில் ChatGPT தாவல் இல்லை — அதற்கு பதிலாக ப்ராம்ட் நகலெடுக்கப்பட்டது"
+  },
+  "popupNoticeInserted": {
+    "message": "ChatGPT இல் சேர்க்கப்பட்டது!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "அதற்கு பதிலாக நகலெடுக்கப்பட்டது — நேரடியாகச் சேர்க்க ChatGPT தாவலைப் புதுப்பிக்கவும்"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "நிரப்பப்பட்ட ப்ராம்ட் நகலெடுக்கப்பட்டது!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT இல் ChatGPT Vault இயக்கப்பட்டது"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT இல் ChatGPT Vault இடைநிறுத்தப்பட்டது"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "நீட்டிப்பு நிலையைப் புதுப்பிக்க முடியவில்லை"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "முதலில் ஒரு ChatGPT உரையாடலைத் திறக்கவும்"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "உரையாடல் சேமிக்கப்பட்டது!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "ChatGPT தாவலைப் புதுப்பித்து மீண்டும் முயற்சிக்கவும்"
+  },
+  "headerSaveThreadTitle": {
+    "message": "முழு ChatGPT உரையாடலையும் Markdown குறிப்பாக சேமி"
+  },
+  "headerExportImportTitle": {
+    "message": "வால்ட் ஏற்றுமதி / இறக்குமதி (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT இல் ChatGPT Vault ஐ முடக்கு"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT இல் ChatGPT Vault ஐ இயக்கு"
+  },
+  "headerDisableTitle": {
+    "message": "இயக்கப்பட்டது — ChatGPT இல் முடக்க கிளிக் செய்யவும்"
+  },
+  "headerEnableTitle": {
+    "message": "முடக்கப்பட்டது — ChatGPT இல் இயக்க கிளிக் செய்யவும்"
+  },
+  "pausedBannerText": {
+    "message": "ChatGPT இல் இடைநிறுத்தப்பட்டது — பக்க பொத்தான்களும் குறுக்குவழியும் மறைக்கப்பட்டுள்ளன."
+  },
+  "pausedBannerEnable": {
+    "message": "இயக்கு"
+  },
+  "tabNotes": {
+    "message": "குறிப்புகள்"
+  },
+  "tabPrompts": {
+    "message": "ப்ராம்ட்கள்"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "தேடு..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "குறிப்புகள், உள்ளடக்கம் அல்லது குறிச்சொற்களைத் தேடு..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "ப்ராம்ட்கள், உள்ளடக்கம் அல்லது குறிச்சொற்களைத் தேடு..."
+  },
+  "searchClearTitle": {
+    "message": "தேடலை அழி"
+  },
+  "sortTitle": {
+    "message": "உருப்படிகளை வரிசைப்படுத்து"
+  },
+  "sortPinnedNewest": {
+    "message": "பின் செய்தவை + புதியவை"
+  },
+  "sortNewest": {
+    "message": "புதியவை"
+  },
+  "sortOldest": {
+    "message": "பழையவை"
+  },
+  "sortTitleAZ": {
+    "message": "தலைப்பு A–Z"
+  },
+  "tagFilterAll": {
+    "message": "அனைத்தும்"
+  },
+  "loadingVault": {
+    "message": "வால்ட் ஏற்றப்படுகிறது..."
+  },
+  "itemNoteUpdated": {
+    "message": "குறிப்பு புதுப்பிக்கப்பட்டது"
+  },
+  "itemPromptUpdated": {
+    "message": "ப்ராம்ட் புதுப்பிக்கப்பட்டது"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown கிளிப்போர்டுக்கு நகலெடுக்கப்பட்டது"
+  },
+  "itemUnknownDate": {
+    "message": "தெரியாத தேதி"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "பொருந்தும் குறிப்புகள் எதுவும் இல்லை"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "பொருந்தும் ப்ராம்ட்கள் எதுவும் இல்லை"
+  },
+  "emptyNoNotes": {
+    "message": "இதுவரை குறிப்புகள் எதுவும் சேமிக்கப்படவில்லை"
+  },
+  "emptyNoPrompts": {
+    "message": "இதுவரை ப்ராம்ட்கள் எதுவும் சேமிக்கப்படவில்லை"
+  },
+  "emptyClearFilterHint": {
+    "message": "உங்கள் தேடல் அல்லது குறிச்சொல் வடிகட்டியை அழித்து முயற்சிக்கவும்."
+  },
+  "emptyNotesHint": {
+    "message": "ChatGPT இல் எந்த உதவியாளர் பதிலிலும் \"குறிப்பை சேமி\" என்பதைக் கிளிக் செய்யவும்."
+  },
+  "emptyPromptsHint": {
+    "message": "ChatGPT இல் எந்தச் செய்தியிலும் \"ப்ராம்ட்டை சேமி\" என்பதைக் கிளிக் செய்யவும், அல்லது தேர்ந்தெடுத்த உரையில் வலது கிளிக் செய்யவும்."
+  },
+  "editTitlePlaceholder": {
+    "message": "தலைப்பு"
+  },
+  "editContentPlaceholder": {
+    "message": "உள்ளடக்கம்..."
+  },
+  "pinIndicatorTitle": {
+    "message": "பின் செய்யப்பட்டது"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Markdown ஆக சேமிக்கப்பட்டது"
+  },
+  "badgeVarsTitle": {
+    "message": "டெம்ப்ளேட் மாறிகள்: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "கேட்டது:"
+  },
+  "showLess": {
+    "message": "குறைவாகக் காட்டு"
+  },
+  "showMore": {
+    "message": "மேலும் காட்டு"
+  },
+  "tagRemoveTitle": {
+    "message": "குறிச்சொல்லை அகற்ற கிளிக் செய்யவும்"
+  },
+  "tagAddPlaceholder": {
+    "message": "குறிச்சொல்(கள்) சேர்..."
+  },
+  "tagAddButton": {
+    "message": "குறிச்சொல் சேர்"
+  },
+  "itemSourceLinkTitle": {
+    "message": "மூல உரையாடலைத் திற"
+  },
+  "itemSourceLinkLabel": {
+    "message": "மூலம்"
+  },
+  "itemInsertTitle": {
+    "message": "நேரடியாக ChatGPT கம்போசரில் சேர்"
+  },
+  "itemInsertLabel": {
+    "message": "சேர்"
+  },
+  "itemUnpinTitle": {
+    "message": "பின்னை நீக்கு"
+  },
+  "itemPinTitle": {
+    "message": "மேலே பின் செய்"
+  },
+  "itemCancelEditTitle": {
+    "message": "திருத்துவதை ரத்து செய்"
+  },
+  "itemEditTitle": {
+    "message": "தலைப்பு மற்றும் உள்ளடக்கத்தைத் திருத்து"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "மாறிகளை நிரப்பி நகலெடு"
+  },
+  "itemCopyTextTitle": {
+    "message": "உரையை நகலெடு"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Markdown ஆக நகலெடு (மெட்டாடேட்டாவுடன்)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md கோப்பு பதிவிறக்கப்பட்டது"
+  },
+  "itemExportMdTitle": {
+    "message": ".md கோப்பாக ஏற்றுமதி செய்"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "குறிப்பை நீக்கு"
+  },
+  "itemDeletePromptTitle": {
+    "message": "ப்ராம்ட்டை நீக்கு"
+  },
+  "varModalTitle": {
+    "message": "டெம்ப்ளேட் மாறிகளை நிரப்பு"
+  },
+  "varModalPlaceholder": {
+    "message": "$1 ஐ உள்ளிடவும்..."
+  },
+  "varModalPreview": {
+    "message": "முன்னோட்டம்"
+  },
+  "varModalInsertBtn": {
+    "message": "ChatGPT இல் சேர்"
+  },
+  "varModalCopyBtn": {
+    "message": "நிரப்பப்பட்ட ப்ராம்ட்டை நகலெடு"
+  },
+  "dataModalTitle": {
+    "message": "வால்ட் ஏற்றுமதி / இறக்குமதி"
+  },
+  "dataModalExportLabel": {
+    "message": "ஏற்றுமதி ($1 குறிப்புகள், $2 ப்ராம்ட்கள்)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON காப்புப்பிரதியை ஏற்றுமதி செய்"
+  },
+  "dataModalExportMdBtn": {
+    "message": "அனைத்தையும் ஏற்றுமதி செய் (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON காப்புப்பிரதியை இறக்குமதி செய்"
+  },
+  "dataModalImportMerge": {
+    "message": "இணை (இருப்பதை வைத்திரு)"
+  },
+  "dataModalImportReplace": {
+    "message": "அனைத்தையும் மாற்று"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "JSON கோப்பைத் தேர்ந்தெடு..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 குறிப்புகள் & $2 ப்ராம்ட்கள் JSON ஆக ஏற்றுமதி செய்யப்பட்டன."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON ஏற்றுமதி தோல்வியடைந்தது."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 குறிப்புகள் & $2 ப்ராம்ட்கள் Markdown ஆக ஏற்றுமதி செய்யப்பட்டன."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdown ஏற்றுமதி தோல்வியடைந்தது."
+  },
+  "dataModalMergedStatus": {
+    "message": "இணைக்கப்பட்டது! வால்ட்டில் இப்போது $1 குறிப்புகள் & $2 ப்ராம்ட்கள் உள்ளன."
+  },
+  "dataModalReplacedStatus": {
+    "message": "மாற்றப்பட்டது! $1 குறிப்புகள் & $2 ப்ராம்ட்கள் இறக்குமதி செய்யப்பட்டன."
+  },
+  "dataModalImportFailed": {
+    "message": "காப்புப்பிரதி கோப்பை இறக்குமதி செய்ய முடியவில்லை."
+  },
+  "errorInvalidBackupObject": {
+    "message": "தவறான காப்புப்பிரதி கோப்பு: ஒரு JSON பொருள் எதிர்பார்க்கப்பட்டது."
+  },
+  "errorEmptyBackup": {
+    "message": "காப்புப்பிரதி கோப்பில் செல்லுபடியாகும் குறிப்புகள் அல்லது ப்ராம்ட்கள் இல்லை."
   }
 }

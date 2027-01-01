@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import type { PromptItem } from "../types";
 import { applyTemplateVariables, extractTemplateVariables } from "../services/templates";
+import { t } from "../utils/i18n";
 
 interface VariableModalProps {
     prompt: PromptItem;
@@ -27,8 +28,8 @@ export default function VariableModal({ prompt, mode, onConfirm, onClose }: Vari
         <div className="modal-overlay" onClick={onClose}>
             <div className="modal-card" onClick={(e) => e.stopPropagation()}>
                 <div className="modal-header">
-                    <h3 className="modal-title">Fill Template Variables</h3>
-                    <button type="button" className="modal-close" onClick={onClose} title="Close">
+                    <h3 className="modal-title">{t("varModalTitle")}</h3>
+                    <button type="button" className="modal-close" onClick={onClose} title={t("close")}>
                         &times;
                     </button>
                 </div>
@@ -44,7 +45,7 @@ export default function VariableModal({ prompt, mode, onConfirm, onClose }: Vari
                                     type="text"
                                     className="var-input"
                                     autoFocus={index === 0}
-                                    placeholder={`Enter ${variable}...`}
+                                    placeholder={t("varModalPlaceholder", [variable])}
                                     value={values[variable] || ""}
                                     onChange={(e) =>
                                         setValues((prev) => ({
@@ -58,16 +59,16 @@ export default function VariableModal({ prompt, mode, onConfirm, onClose }: Vari
                     </div>
 
                     <div className="var-preview-wrap">
-                        <span className="var-label">Preview</span>
+                        <span className="var-label">{t("varModalPreview")}</span>
                         <pre className="var-preview">{preview}</pre>
                     </div>
 
                     <div className="modal-actions">
                         <button type="button" className="btn-secondary" onClick={onClose}>
-                            Cancel
+                            {t("cancel")}
                         </button>
                         <button type="submit" className="btn-primary">
-                            {mode === "insert" ? "Insert into ChatGPT" : "Copy Filled Prompt"}
+                            {mode === "insert" ? t("varModalInsertBtn") : t("varModalCopyBtn")}
                         </button>
                     </div>
                 </form>

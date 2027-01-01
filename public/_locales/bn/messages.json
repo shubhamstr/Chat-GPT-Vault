@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "পেশাদারের মতো ChatGPT-এর চ্যাট পরিচালনা করুন"
+  },
+  "untitled": {
+    "message": "শিরোনামহীন"
+  },
+  "cancel": {
+    "message": "বাতিল"
+  },
+  "save": {
+    "message": "সংরক্ষণ"
+  },
+  "close": {
+    "message": "বন্ধ করুন"
+  },
+  "done": {
+    "message": "সম্পন্ন"
+  },
+  "dismiss": {
+    "message": "বাতিল করুন"
+  },
+  "back": {
+    "message": "ফিরে যান"
+  },
+  "copyFailed": {
+    "message": "কপি ব্যর্থ হয়েছে"
+  },
+  "copiedToClipboard": {
+    "message": "ক্লিপবোর্ডে কপি করা হয়েছে"
+  },
+  "errorExtensionUpdated": {
+    "message": "এক্সটেনশন আপডেট হয়েছে! অনুগ্রহ করে পৃষ্ঠাটি রিফ্রেশ করুন।"
+  },
+  "storageUnavailableError": {
+    "message": "এক্সটেনশন স্টোরেজ উপলব্ধ নয়। অনুগ্রহ করে পৃষ্ঠাটি রিফ্রেশ করুন।"
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (নিষ্ক্রিয়)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (সক্রিয় করতে chatgpt.com খুলুন)"
+  },
+  "menuSaveNote": {
+    "message": "নির্বাচিত অংশ নোট হিসেবে সংরক্ষণ করুন"
+  },
+  "menuSavePrompt": {
+    "message": "নির্বাচিত অংশ প্রম্পট হিসেবে সংরক্ষণ করুন"
+  },
+  "toastSelectionSavedNote": {
+    "message": "নির্বাচিত অংশ নোট হিসেবে সংরক্ষিত হয়েছে!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "নির্বাচিত অংশ প্রম্পট হিসেবে সংরক্ষিত হয়েছে!"
+  },
+  "btnSavePrompt": {
+    "message": "প্রম্পট সংরক্ষণ"
+  },
+  "btnSavedPrompt": {
+    "message": "সংরক্ষিত প্রম্পট"
+  },
+  "btnSaveNote": {
+    "message": "নোট সংরক্ষণ"
+  },
+  "btnSavedNote": {
+    "message": "সংরক্ষিত নোট"
+  },
+  "btnSavedTitle": {
+    "message": "ইতিমধ্যেই ChatGPT Vault-এ রয়েছে — শিরোনাম বা ট্যাগ সম্পাদনা করতে ক্লিক করুন"
+  },
+  "btnCopy": {
+    "message": "কপি"
+  },
+  "btnCopyTitle": {
+    "message": "সাধারণ টেক্সট কপি করুন"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown কপি"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "ফরম্যাট করা Markdown কপি করুন"
+  },
+  "toastPromptInserted": {
+    "message": "প্রম্পট যোগ করা হয়েছে!"
+  },
+  "errorComposerNotFound": {
+    "message": "ChatGPT ইনপুট বক্স পাওয়া যায়নি।"
+  },
+  "toastNoteUpdated": {
+    "message": "নোট আপডেট হয়েছে!"
+  },
+  "toastPromptUpdated": {
+    "message": "প্রম্পট আপডেট হয়েছে!"
+  },
+  "errorUpdateNote": {
+    "message": "নোট আপডেট করতে ত্রুটি"
+  },
+  "errorUpdatePrompt": {
+    "message": "প্রম্পট আপডেট করতে ত্রুটি"
+  },
+  "errorEmptyPrompt": {
+    "message": "খালি প্রম্পট সংরক্ষণ করা যাবে না"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "ইতিমধ্যেই সংরক্ষিত — শিরোনাম/ট্যাগ সম্পাদনা করুন"
+  },
+  "toastPromptSaved": {
+    "message": "প্রম্পট সংরক্ষিত হয়েছে!"
+  },
+  "errorSavePrompt": {
+    "message": "প্রম্পট সংরক্ষণ করতে ত্রুটি"
+  },
+  "errorEmptyNote": {
+    "message": "খালি নোট সংরক্ষণ করা যাবে না"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "নোট Markdown হিসেবে সংরক্ষিত হয়েছে!"
+  },
+  "errorSaveNote": {
+    "message": "নোট সংরক্ষণ করতে ত্রুটি"
+  },
+  "errorNoMessagesFound": {
+    "message": "সংরক্ষণ করার মতো কোনো বার্তা পাওয়া যায়নি"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "এই পৃষ্ঠায় কোনো বার্তা পাওয়া যায়নি।"
+  },
+  "toastThreadAlreadySaved": {
+    "message": "থ্রেড ইতিমধ্যেই সংরক্ষিত — শিরোনাম/ট্যাগ সম্পাদনা করুন"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2টি বার্তা)"
+  },
+  "threadSavedWithCount": {
+    "message": "থ্রেড সংরক্ষিত হয়েছে ($1টি বার্তা)!"
+  },
+  "errorSaveFullThread": {
+    "message": "সম্পূর্ণ থ্রেড সংরক্ষণ করতে ত্রুটি"
+  },
+  "toastCopiedPlain": {
+    "message": "ক্লিপবোর্ডে কপি করা হয়েছে!"
+  },
+  "errorCopyText": {
+    "message": "টেক্সট কপি করতে ত্রুটি"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown ক্লিপবোর্ডে কপি করা হয়েছে!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Markdown কপি করতে ত্রুটি"
+  },
+  "toastLabelTitle": {
+    "message": "শিরোনাম"
+  },
+  "toastLabelTags": {
+    "message": "ট্যাগ (কমা দিয়ে আলাদা করুন)"
+  },
+  "toastPlaceholderTags": {
+    "message": "যেমন: টিউটোরিয়াল, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "কম্পোজার পাওয়া যায়নি — পরিবর্তে প্রম্পট কপি করা হয়েছে"
+  },
+  "paletteFillVarsTitle": {
+    "message": "\"$1\"-এর ভ্যারিয়েবল পূরণ করুন"
+  },
+  "paletteVarPlaceholder": {
+    "message": "$1-এর মান লিখুন..."
+  },
+  "paletteInsertPrompt": {
+    "message": "প্রম্পট যোগ করুন"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "শিরোনাম, বিষয়বস্তু বা ট্যাগ দিয়ে সংরক্ষিত প্রম্পট খুঁজুন..."
+  },
+  "paletteSaveThread": {
+    "message": "থ্রেড সংরক্ষণ"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "সম্পূর্ণ কথোপকথন Markdown নোট হিসেবে সংরক্ষণ করুন"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ নেভিগেট · Enter যোগ করুন · Esc বন্ধ করুন"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "এখনো কোনো প্রম্পট সংরক্ষিত হয়নি। ChatGPT-তে যেকোনো বার্তায় \"প্রম্পট সংরক্ষণ\" ক্লিক করুন।"
+  },
+  "paletteEmptyNoMatch": {
+    "message": "মিলে যাওয়া কোনো প্রম্পট পাওয়া যায়নি।"
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 ভ্যারিয়েবল}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 ভ্যারিয়েবল}}"
+  },
+  "fabLabel": {
+    "message": "প্রম্পট"
+  },
+  "fabTitle": {
+    "message": "ChatGPT Vault প্রম্পট পিকার খুলুন ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "নোট মুছে ফেলা হয়েছে"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "নোট মুছে ফেলতে ব্যর্থ"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "প্রম্পট মুছে ফেলা হয়েছে"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "প্রম্পট মুছে ফেলতে ব্যর্থ"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "নোট আপডেট করতে ব্যর্থ"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "প্রম্পট আপডেট করতে ব্যর্থ"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "সক্রিয় ChatGPT ট্যাব নেই — পরিবর্তে প্রম্পট কপি করা হয়েছে"
+  },
+  "popupNoticeInserted": {
+    "message": "ChatGPT-তে যোগ করা হয়েছে!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "পরিবর্তে কপি করা হয়েছে — সরাসরি যোগ করতে ChatGPT ট্যাব রিফ্রেশ করুন"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "পূরণ করা প্রম্পট কপি করা হয়েছে!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT-তে ChatGPT Vault সক্রিয় করা হয়েছে"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT-তে ChatGPT Vault বিরতি দেওয়া হয়েছে"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "এক্সটেনশনের অবস্থা আপডেট করতে ব্যর্থ"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "প্রথমে একটি ChatGPT কথোপকথন খুলুন"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "থ্রেড সংরক্ষিত হয়েছে!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "ChatGPT ট্যাব রিফ্রেশ করে আবার চেষ্টা করুন"
+  },
+  "headerSaveThreadTitle": {
+    "message": "সম্পূর্ণ ChatGPT কথোপকথন Markdown নোট হিসেবে সংরক্ষণ করুন"
+  },
+  "headerExportImportTitle": {
+    "message": "ভল্ট এক্সপোর্ট / ইম্পোর্ট (JSON ও Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT-তে ChatGPT Vault নিষ্ক্রিয় করুন"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT-তে ChatGPT Vault সক্রিয় করুন"
+  },
+  "headerDisableTitle": {
+    "message": "সক্রিয় — ChatGPT-তে নিষ্ক্রিয় করতে ক্লিক করুন"
+  },
+  "headerEnableTitle": {
+    "message": "নিষ্ক্রিয় — ChatGPT-তে সক্রিয় করতে ক্লিক করুন"
+  },
+  "pausedBannerText": {
+    "message": "ChatGPT-তে বিরতি দেওয়া আছে — পৃষ্ঠার বোতাম ও শর্টকাট লুকানো রয়েছে।"
+  },
+  "pausedBannerEnable": {
+    "message": "সক্রিয় করুন"
+  },
+  "tabNotes": {
+    "message": "নোট"
+  },
+  "tabPrompts": {
+    "message": "প্রম্পট"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "খুঁজুন..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "নোট, বিষয়বস্তু বা ট্যাগ খুঁজুন..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "প্রম্পট, বিষয়বস্তু বা ট্যাগ খুঁজুন..."
+  },
+  "searchClearTitle": {
+    "message": "অনুসন্ধান মুছুন"
+  },
+  "sortTitle": {
+    "message": "আইটেম সাজান"
+  },
+  "sortPinnedNewest": {
+    "message": "পিন করা + নতুন"
+  },
+  "sortNewest": {
+    "message": "নতুনতম"
+  },
+  "sortOldest": {
+    "message": "পুরাতনতম"
+  },
+  "sortTitleAZ": {
+    "message": "শিরোনাম A–Z"
+  },
+  "tagFilterAll": {
+    "message": "সব"
+  },
+  "loadingVault": {
+    "message": "ভল্ট লোড হচ্ছে..."
+  },
+  "itemNoteUpdated": {
+    "message": "নোট আপডেট হয়েছে"
+  },
+  "itemPromptUpdated": {
+    "message": "প্রম্পট আপডেট হয়েছে"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown ক্লিপবোর্ডে কপি করা হয়েছে"
+  },
+  "itemUnknownDate": {
+    "message": "অজানা তারিখ"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "মিলে যাওয়া কোনো নোট পাওয়া যায়নি"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "মিলে যাওয়া কোনো প্রম্পট পাওয়া যায়নি"
+  },
+  "emptyNoNotes": {
+    "message": "এখনো কোনো নোট সংরক্ষিত হয়নি"
+  },
+  "emptyNoPrompts": {
+    "message": "এখনো কোনো প্রম্পট সংরক্ষিত হয়নি"
+  },
+  "emptyClearFilterHint": {
+    "message": "আপনার অনুসন্ধান বা ট্যাগ ফিল্টার মুছে দিয়ে দেখুন।"
+  },
+  "emptyNotesHint": {
+    "message": "ChatGPT-তে অ্যাসিস্ট্যান্টের যেকোনো উত্তরে \"নোট সংরক্ষণ\" ক্লিক করুন।"
+  },
+  "emptyPromptsHint": {
+    "message": "ChatGPT-তে যেকোনো বার্তায় \"প্রম্পট সংরক্ষণ\" ক্লিক করুন, অথবা নির্বাচিত টেক্সটে রাইট-ক্লিক করুন।"
+  },
+  "editTitlePlaceholder": {
+    "message": "শিরোনাম"
+  },
+  "editContentPlaceholder": {
+    "message": "বিষয়বস্তু..."
+  },
+  "pinIndicatorTitle": {
+    "message": "পিন করা"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Markdown হিসেবে সংরক্ষিত"
+  },
+  "badgeVarsTitle": {
+    "message": "টেমপ্লেট ভ্যারিয়েবল: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "জিজ্ঞাসিত:"
+  },
+  "showLess": {
+    "message": "কম দেখুন"
+  },
+  "showMore": {
+    "message": "আরও দেখুন"
+  },
+  "tagRemoveTitle": {
+    "message": "ট্যাগ সরাতে ক্লিক করুন"
+  },
+  "tagAddPlaceholder": {
+    "message": "ট্যাগ যোগ করুন..."
+  },
+  "tagAddButton": {
+    "message": "ট্যাগ যোগ"
+  },
+  "itemSourceLinkTitle": {
+    "message": "উৎস চ্যাট খুলুন"
+  },
+  "itemSourceLinkLabel": {
+    "message": "উৎস"
+  },
+  "itemInsertTitle": {
+    "message": "সরাসরি ChatGPT কম্পোজারে যোগ করুন"
+  },
+  "itemInsertLabel": {
+    "message": "যোগ করুন"
+  },
+  "itemUnpinTitle": {
+    "message": "আনপিন করুন"
+  },
+  "itemPinTitle": {
+    "message": "শীর্ষে পিন করুন"
+  },
+  "itemCancelEditTitle": {
+    "message": "সম্পাদনা বাতিল করুন"
+  },
+  "itemEditTitle": {
+    "message": "শিরোনাম ও বিষয়বস্তু সম্পাদনা করুন"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "ভ্যারিয়েবল পূরণ ও কপি করুন"
+  },
+  "itemCopyTextTitle": {
+    "message": "টেক্সট কপি করুন"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Markdown হিসেবে কপি করুন (মেটাডেটা সহ)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md ফাইল ডাউনলোড হয়েছে"
+  },
+  "itemExportMdTitle": {
+    "message": ".md ফাইল হিসেবে এক্সপোর্ট করুন"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "নোট মুছুন"
+  },
+  "itemDeletePromptTitle": {
+    "message": "প্রম্পট মুছুন"
+  },
+  "varModalTitle": {
+    "message": "টেমপ্লেট ভ্যারিয়েবল পূরণ করুন"
+  },
+  "varModalPlaceholder": {
+    "message": "$1 লিখুন..."
+  },
+  "varModalPreview": {
+    "message": "প্রিভিউ"
+  },
+  "varModalInsertBtn": {
+    "message": "ChatGPT-তে যোগ করুন"
+  },
+  "varModalCopyBtn": {
+    "message": "পূরণ করা প্রম্পট কপি করুন"
+  },
+  "dataModalTitle": {
+    "message": "ভল্ট এক্সপোর্ট / ইম্পোর্ট"
+  },
+  "dataModalExportLabel": {
+    "message": "এক্সপোর্ট ($1টি নোট, $2টি প্রম্পট)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON ব্যাকআপ এক্সপোর্ট"
+  },
+  "dataModalExportMdBtn": {
+    "message": "সব এক্সপোর্ট (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON ব্যাকআপ ইম্পোর্ট"
+  },
+  "dataModalImportMerge": {
+    "message": "মার্জ (বিদ্যমান রাখুন)"
+  },
+  "dataModalImportReplace": {
+    "message": "সব প্রতিস্থাপন করুন"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "JSON ফাইল নির্বাচন করুন..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1টি নোট ও $2টি প্রম্পট JSON হিসেবে এক্সপোর্ট হয়েছে।"
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON এক্সপোর্ট ব্যর্থ হয়েছে।"
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1টি নোট ও $2টি প্রম্পট Markdown হিসেবে এক্সপোর্ট হয়েছে।"
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdown এক্সপোর্ট ব্যর্থ হয়েছে।"
+  },
+  "dataModalMergedStatus": {
+    "message": "মার্জ হয়েছে! ভল্টে এখন $1টি নোট ও $2টি প্রম্পট রয়েছে।"
+  },
+  "dataModalReplacedStatus": {
+    "message": "প্রতিস্থাপিত হয়েছে! $1টি নোট ও $2টি প্রম্পট ইম্পোর্ট হয়েছে।"
+  },
+  "dataModalImportFailed": {
+    "message": "ব্যাকআপ ফাইল ইম্পোর্ট ব্যর্থ হয়েছে।"
+  },
+  "errorInvalidBackupObject": {
+    "message": "অবৈধ ব্যাকআপ ফাইল: একটি JSON অবজেক্ট প্রত্যাশিত ছিল।"
+  },
+  "errorEmptyBackup": {
+    "message": "ব্যাকআপ ফাইলে কোনো বৈধ নোট বা প্রম্পট নেই।"
   }
 }

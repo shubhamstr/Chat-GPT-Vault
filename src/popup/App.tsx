@@ -19,6 +19,7 @@ import {
 } from "../services/storage";
 import { copyText } from "../services/clipboard";
 import { computeContentHash, extractTemplateVariables } from "../services/templates";
+import { t } from "../utils/i18n";
 import type {
     ExtensionMessage,
     ExtensionResponse,
@@ -170,10 +171,10 @@ export default function App() {
         try {
             await deleteNote(id);
             setNotes((prev) => prev.filter((item) => item.id !== id));
-            notify("Note deleted", "info");
+            notify(t("popupNoticeNoteDeleted"), "info");
         } catch (err) {
             console.error("Failed to delete note:", err);
-            notify("Failed to delete note", "error");
+            notify(t("popupNoticeDeleteNoteFailed"), "error");
         }
     };
 
@@ -181,10 +182,10 @@ export default function App() {
         try {
             await deletePrompt(id);
             setPrompts((prev) => prev.filter((item) => item.id !== id));
-            notify("Prompt deleted", "info");
+            notify(t("popupNoticePromptDeleted"), "info");
         } catch (err) {
             console.error("Failed to delete prompt:", err);
-            notify("Failed to delete prompt", "error");
+            notify(t("popupNoticeDeletePromptFailed"), "error");
         }
     };
 
@@ -207,7 +208,7 @@ export default function App() {
             setNotes((prev) => prev.map((item) => (item.id === id ? updatedNote : item)));
         } catch (err) {
             console.error("Failed to update note:", err);
-            notify("Failed to update note", "error");
+            notify(t("popupNoticeUpdateNoteFailed"), "error");
         }
     };
 
@@ -230,7 +231,7 @@ export default function App() {
             setPrompts((prev) => prev.map((item) => (item.id === id ? updatedPrompt : item)));
         } catch (err) {
             console.error("Failed to update prompt:", err);
-            notify("Failed to update prompt", "error");
+            notify(t("popupNoticeUpdatePromptFailed"), "error");
         }
     };
 
@@ -238,15 +239,15 @@ export default function App() {
         const activeTab = await getActiveChatGptTab();
         if (!activeTab?.id) {
             await copyText(text);
-            notify("No active ChatGPT tab — copied prompt instead", "info");
+            notify(t("popupNoticeNoActiveTabCopied"), "info");
             return;
         }
         const res = await sendToTab(activeTab.id, { type: "INSERT_PROMPT", text });
         if (res.ok) {
-            notify("Inserted into ChatGPT!", "success");
+            notify(t("popupNoticeInserted"), "success");
         } else {
             await copyText(text);
-            notify("Copied instead — refresh ChatGPT tab to insert directly", "info");
+            notify(t("popupNoticeCopiedRefreshTab"), "info");
         }
     };
 
@@ -271,9 +272,9 @@ export default function App() {
                 setTimeout(() => {
                     btn.innerHTML = originalHTML;
                 }, 1500);
-                notify("Copied to clipboard", "success");
+                notify(t("copiedToClipboard"), "success");
             })
-            .catch(() => notify("Copy failed", "error"));
+            .catch(() => notify(t("copyFailed"), "error"));
     };
 
     const handleVariableConfirm = async (filledText: string, mode: "insert" | "copy") => {
@@ -283,9 +284,9 @@ export default function App() {
         } else {
             try {
                 await copyText(filledText);
-                notify("Copied filled prompt!", "success");
+                notify(t("popupNoticeCopiedFilledPrompt"), "success");
             } catch {
-                notify("Copy failed", "error");
+                notify(t("copyFailed"), "error");
             }
         }
     };
@@ -296,30 +297,32 @@ export default function App() {
             await setExtensionEnabled(next);
             setEnabled(next);
             notify(
-                next ? "ChatGPT Vault enabled on ChatGPT" : "ChatGPT Vault paused on ChatGPT",
+                next ? t("popupNoticeEnabled") : t("popupNoticePaused"),
                 next ? "success" : "info"
             );
         } catch (err) {
             console.error("Failed to toggle extension state:", err);
-            notify("Failed to update extension state", "error");
+            notify(t("popupNoticeToggleFailed"), "error");
         }
     };
 
     const handleSaveFullThread = async () => {
         const activeTab = await getActiveChatGptTab();
         if (!activeTab?.id) {
-            notify("Open a ChatGPT conversation first", "info");
+            notify(t("popupNoticeOpenChatFirst"), "info");
             return;
         }
         const res = await sendToTab(activeTab.id, { type: "SAVE_FULL_THREAD" });
         if (res.ok) {
             notify(
-                res.count ? `Saved thread (${res.count} messages)!` : "Thread saved!",
+                res.count
+                    ? t("threadSavedWithCount", [String(res.count)])
+                    : t("popupNoticeThreadSaved"),
                 "success"
             );
             setTab("notes");
         } else {
-            notify(res.error || "Refresh ChatGPT tab and try again", "error");
+            notify(res.error || t("popupNoticeRefreshAndRetry"), "error");
         }
     };
 
@@ -368,7 +371,7 @@ export default function App() {
             <header className="dashboard-header">
                 <div className="brand">
                     <span className={`brand-icon ${enabled ? "" : "brand-icon--disabled"}`}>⚡</span>
-                    <h1 className="brand-title">ChatGPT Vault</h1>
+                    <h1 className="brand-title">{t("extensionName")}</h1>
                     <span className="version">v{version}</span>
                 </div>
 
@@ -378,16 +381,16 @@ export default function App() {
                             type="button"
                             className="header-btn"
                             onClick={handleSaveFullThread}
-                            title="Save entire ChatGPT conversation as a Markdown note"
+                            title={t("headerSaveThreadTitle")}
                         >
-                            Save Thread
+                            {t("paletteSaveThread")}
                         </button>
                     )}
                     <button
                         type="button"
                         className="header-btn header-btn--icon"
                         onClick={() => setShowDataModal(true)}
-                        title="Export / Import Vault (JSON & Markdown)"
+                        title={t("headerExportImportTitle")}
                     >
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -400,8 +403,8 @@ export default function App() {
                         className={`header-btn header-btn--icon ${enabled ? "header-btn--toggle-on" : "header-btn--toggle-off"}`}
                         onClick={() => void handleToggleEnabled()}
                         aria-pressed={enabled}
-                        aria-label={enabled ? "Disable ChatGPT Vault on ChatGPT" : "Enable ChatGPT Vault on ChatGPT"}
-                        title={enabled ? "Enabled — click to disable on ChatGPT" : "Disabled — click to enable on ChatGPT"}
+                        aria-label={enabled ? t("headerDisableAria") : t("headerEnableAria")}
+                        title={enabled ? t("headerDisableTitle") : t("headerEnableTitle")}
                     >
                         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
                             <path d="M18.36 6.64a9 9 0 1 1-12.73 0"></path>
@@ -413,13 +416,13 @@ export default function App() {
 
             {!enabled && (
                 <div className="paused-banner" role="status">
-                    <span>Paused on ChatGPT — page buttons &amp; shortcut are hidden.</span>
+                    <span>{t("pausedBannerText")}</span>
                     <button
                         type="button"
                         className="paused-banner-btn"
                         onClick={() => void handleToggleEnabled()}
                     >
-                        Enable
+                        {t("pausedBannerEnable")}
                     </button>
                 </div>
             )}
@@ -434,7 +437,7 @@ export default function App() {
                         setSelectedTag(null);
                     }}
                 >
-                    <span>📝 Notes</span>
+                    <span>📝 {t("tabNotes")}</span>
                     <span className="tab-count">{notes.length}</span>
                 </button>
                 <button
@@ -446,7 +449,7 @@ export default function App() {
                         setSelectedTag(null);
                     }}
                 >
-                    <span>💾 Prompts</span>
+                    <span>💾 {t("tabPrompts")}</span>
                     <span className="tab-count">{prompts.length}</span>
                 </button>
             </nav>
@@ -458,20 +461,20 @@ export default function App() {
                         onChange={setSearchQuery}
                         placeholder={
                             tab === "notes"
-                                ? "Search notes, content, or tags..."
-                                : "Search prompts, content, or tags..."
+                                ? t("searchNotesPlaceholder")
+                                : t("searchPromptsPlaceholder")
                         }
                     />
                     <select
                         className="sort-select"
                         value={sortBy}
                         onChange={(e) => setSortBy(e.target.value as SortOption)}
-                        title="Sort items"
+                        title={t("sortTitle")}
                     >
-                        <option value="pinned-newest">Pinned + New</option>
-                        <option value="newest">Newest</option>
-                        <option value="oldest">Oldest</option>
-                        <option value="title">Title A–Z</option>
+                        <option value="pinned-newest">{t("sortPinnedNewest")}</option>
+                        <option value="newest">{t("sortNewest")}</option>
+                        <option value="oldest">{t("sortOldest")}</option>
+                        <option value="title">{t("sortTitleAZ")}</option>
                     </select>
                 </div>
 
@@ -482,7 +485,7 @@ export default function App() {
                             className={`tag-chip ${selectedTag === null ? "active" : ""}`}
                             onClick={() => setSelectedTag(null)}
                         >
-                            All
+                            {t("tagFilterAll")}
                         </button>
                         {availableTags.map(({ tag, count }) => (
                             <button
@@ -507,7 +510,7 @@ export default function App() {
 
             {loading ? (
                 <div className="empty-state">
-                    <p className="empty-text">Loading Vault...</p>
+                    <p className="empty-text">{t("loadingVault")}</p>
                 </div>
             ) : tab === "notes" ? (
                 <NotesTab

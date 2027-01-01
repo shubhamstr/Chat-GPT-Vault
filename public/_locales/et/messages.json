@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Halda ChatGPT vestlusi nagu professionaal"
+  },
+  "untitled": {
+    "message": "Pealkirjata"
+  },
+  "cancel": {
+    "message": "Tühista"
+  },
+  "save": {
+    "message": "Salvesta"
+  },
+  "close": {
+    "message": "Sulge"
+  },
+  "done": {
+    "message": "Valmis"
+  },
+  "dismiss": {
+    "message": "Sulge"
+  },
+  "back": {
+    "message": "Tagasi"
+  },
+  "copyFailed": {
+    "message": "Kopeerimine ebaõnnestus"
+  },
+  "copiedToClipboard": {
+    "message": "Kopeeritud lõikelauale"
+  },
+  "errorExtensionUpdated": {
+    "message": "Laiendus on uuendatud! Palun värskenda lehte."
+  },
+  "storageUnavailableError": {
+    "message": "Laienduse salvestusruum pole saadaval. Palun värskenda lehte."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Keelatud)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Aktiveerimiseks ava chatgpt.com)"
+  },
+  "menuSaveNote": {
+    "message": "Salvesta valik märkmena"
+  },
+  "menuSavePrompt": {
+    "message": "Salvesta valik viibana"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Valik salvestati märkmena!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Valik salvestati viibana!"
+  },
+  "btnSavePrompt": {
+    "message": "Salvesta viip"
+  },
+  "btnSavedPrompt": {
+    "message": "Salvestatud viip"
+  },
+  "btnSaveNote": {
+    "message": "Salvesta märge"
+  },
+  "btnSavedNote": {
+    "message": "Salvestatud märge"
+  },
+  "btnSavedTitle": {
+    "message": "Juba ChatGPT Vaultis — klõpsa pealkirja või siltide muutmiseks"
+  },
+  "btnCopy": {
+    "message": "Kopeeri"
+  },
+  "btnCopyTitle": {
+    "message": "Kopeeri lihttekst"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopeeri Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopeeri vormindatud Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Viip sisestatud!"
+  },
+  "errorComposerNotFound": {
+    "message": "ChatGPT sisestuskasti ei leitud."
+  },
+  "toastNoteUpdated": {
+    "message": "Märge uuendatud!"
+  },
+  "toastPromptUpdated": {
+    "message": "Viip uuendatud!"
+  },
+  "errorUpdateNote": {
+    "message": "Viga märkme uuendamisel"
+  },
+  "errorUpdatePrompt": {
+    "message": "Viga viiba uuendamisel"
+  },
+  "errorEmptyPrompt": {
+    "message": "Tühja viipa ei saa salvestada"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Juba salvestatud — muuda pealkirja/silte"
+  },
+  "toastPromptSaved": {
+    "message": "Viip salvestatud!"
+  },
+  "errorSavePrompt": {
+    "message": "Viga viiba salvestamisel"
+  },
+  "errorEmptyNote": {
+    "message": "Tühja märget ei saa salvestada"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Märge salvestati Markdownina!"
+  },
+  "errorSaveNote": {
+    "message": "Viga märkme salvestamisel"
+  },
+  "errorNoMessagesFound": {
+    "message": "Salvestamiseks ei leitud ühtegi sõnumit"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Sellelt lehelt ei leitud ühtegi sõnumit."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Vestlus juba salvestatud — muuda pealkirja/silte"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 sõnumit)"
+  },
+  "threadSavedWithCount": {
+    "message": "Vestlus salvestatud ($1 sõnumit)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Viga kogu vestluse salvestamisel"
+  },
+  "toastCopiedPlain": {
+    "message": "Kopeeritud lõikelauale!"
+  },
+  "errorCopyText": {
+    "message": "Viga teksti kopeerimisel"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown kopeeritud lõikelauale!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Viga Markdowni kopeerimisel"
+  },
+  "toastLabelTitle": {
+    "message": "Pealkiri"
+  },
+  "toastLabelTags": {
+    "message": "Sildid (komadega eraldatud)"
+  },
+  "toastPlaceholderTags": {
+    "message": "nt õpetus, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Sisestuskasti ei leitud — viip kopeeriti selle asemel"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Täida muutujad viibale \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Sisesta väärtus muutujale $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Sisesta viip"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Otsi salvestatud viipu pealkirja, sisu või sildi järgi..."
+  },
+  "paletteSaveThread": {
+    "message": "Salvesta vestlus"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Salvesta kogu vestlus Markdown-märkmena"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Liigu · Enter Sisesta · Esc Sulge"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Ühtegi viipa pole veel salvestatud. Klõpsa ChatGPT-s mis tahes sõnumil \"Salvesta viip\"."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Sobivaid viipu ei leitud."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 muutuja}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 muutujat}}"
+  },
+  "fabLabel": {
+    "message": "Viibad"
+  },
+  "fabTitle": {
+    "message": "Ava ChatGPT Vaulti viibavalija ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Märge kustutatud"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Märkme kustutamine ebaõnnestus"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Viip kustutatud"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Viiba kustutamine ebaõnnestus"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Märkme uuendamine ebaõnnestus"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Viiba uuendamine ebaõnnestus"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Aktiivset ChatGPT vahekaarti pole — viip kopeeriti selle asemel"
+  },
+  "popupNoticeInserted": {
+    "message": "Sisestatud ChatGPT-sse!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Kopeeriti selle asemel — otse sisestamiseks värskenda ChatGPT vahekaarti"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Täidetud viip kopeeriti!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault lubatud ChatGPT-s"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault peatatud ChatGPT-s"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Laienduse oleku muutmine ebaõnnestus"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Ava esmalt ChatGPT vestlus"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Vestlus salvestatud!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Värskenda ChatGPT vahekaarti ja proovi uuesti"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Salvesta kogu ChatGPT vestlus Markdown-märkmena"
+  },
+  "headerExportImportTitle": {
+    "message": "Ekspordi / Impordi Vault (JSON ja Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Keela ChatGPT Vault ChatGPT-s"
+  },
+  "headerEnableAria": {
+    "message": "Luba ChatGPT Vault ChatGPT-s"
+  },
+  "headerDisableTitle": {
+    "message": "Lubatud — klõpsa ChatGPT-s keelamiseks"
+  },
+  "headerEnableTitle": {
+    "message": "Keelatud — klõpsa ChatGPT-s lubamiseks"
+  },
+  "pausedBannerText": {
+    "message": "ChatGPT-s peatatud — lehe nupud ja otsetee on peidetud."
+  },
+  "pausedBannerEnable": {
+    "message": "Luba"
+  },
+  "tabNotes": {
+    "message": "Märkmed"
+  },
+  "tabPrompts": {
+    "message": "Viibad"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Otsi..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Otsi märkmeid, sisu või silte..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Otsi viipu, sisu või silte..."
+  },
+  "searchClearTitle": {
+    "message": "Tühjenda otsing"
+  },
+  "sortTitle": {
+    "message": "Sordi üksusi"
+  },
+  "sortPinnedNewest": {
+    "message": "Kinnitatud + Uuemad"
+  },
+  "sortNewest": {
+    "message": "Uuemad"
+  },
+  "sortOldest": {
+    "message": "Vanemad"
+  },
+  "sortTitleAZ": {
+    "message": "Pealkiri A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Kõik"
+  },
+  "loadingVault": {
+    "message": "Vaulti laadimine..."
+  },
+  "itemNoteUpdated": {
+    "message": "Märge uuendatud"
+  },
+  "itemPromptUpdated": {
+    "message": "Viip uuendatud"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown kopeeritud lõikelauale"
+  },
+  "itemUnknownDate": {
+    "message": "Tundmatu kuupäev"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Sobivaid märkmeid ei leitud"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Sobivaid viipu ei leitud"
+  },
+  "emptyNoNotes": {
+    "message": "Märkmeid pole veel salvestatud"
+  },
+  "emptyNoPrompts": {
+    "message": "Viipu pole veel salvestatud"
+  },
+  "emptyClearFilterHint": {
+    "message": "Proovi otsing või sildifilter tühjendada."
+  },
+  "emptyNotesHint": {
+    "message": "Klõpsa ChatGPT-s mis tahes assistendi vastusel \"Salvesta märge\"."
+  },
+  "emptyPromptsHint": {
+    "message": "Klõpsa ChatGPT-s mis tahes sõnumil \"Salvesta viip\" või paremklõpsa valitud tekstil."
+  },
+  "editTitlePlaceholder": {
+    "message": "Pealkiri"
+  },
+  "editContentPlaceholder": {
+    "message": "Sisu..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Kinnitatud"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Salvestatud Markdownina"
+  },
+  "badgeVarsTitle": {
+    "message": "Mallimuutujad: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Küsitud:"
+  },
+  "showLess": {
+    "message": "Näita vähem"
+  },
+  "showMore": {
+    "message": "Näita rohkem"
+  },
+  "tagRemoveTitle": {
+    "message": "Klõpsa sildi eemaldamiseks"
+  },
+  "tagAddPlaceholder": {
+    "message": "Lisa silt/sildid..."
+  },
+  "tagAddButton": {
+    "message": "Lisa silt"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Ava allikavestlus"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Allikas"
+  },
+  "itemInsertTitle": {
+    "message": "Sisesta otse ChatGPT sisestuskasti"
+  },
+  "itemInsertLabel": {
+    "message": "Sisesta"
+  },
+  "itemUnpinTitle": {
+    "message": "Eemalda kinnitus"
+  },
+  "itemPinTitle": {
+    "message": "Kinnita üles"
+  },
+  "itemCancelEditTitle": {
+    "message": "Tühista muutmine"
+  },
+  "itemEditTitle": {
+    "message": "Muuda pealkirja ja sisu"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Täida muutujad ja kopeeri"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopeeri tekst"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopeeri Markdownina (koos metaandmetega)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md fail alla laaditud"
+  },
+  "itemExportMdTitle": {
+    "message": "Ekspordi .md failina"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Kustuta märge"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Kustuta viip"
+  },
+  "varModalTitle": {
+    "message": "Täida mallimuutujad"
+  },
+  "varModalPlaceholder": {
+    "message": "Sisesta $1..."
+  },
+  "varModalPreview": {
+    "message": "Eelvaade"
+  },
+  "varModalInsertBtn": {
+    "message": "Sisesta ChatGPT-sse"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopeeri täidetud viip"
+  },
+  "dataModalTitle": {
+    "message": "Ekspordi / Impordi Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Ekspordi ($1 märget, $2 viipa)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Ekspordi JSON-varukoopia"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Ekspordi kõik (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Impordi JSON-varukoopia"
+  },
+  "dataModalImportMerge": {
+    "message": "Ühenda (säilita olemasolev)"
+  },
+  "dataModalImportReplace": {
+    "message": "Asenda kõik"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Vali JSON-fail..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Eksporditi $1 märget ja $2 viipa JSON-ina."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON-i eksportimine ebaõnnestus."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Eksporditi $1 märget ja $2 viipa Markdownina."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdowni eksportimine ebaõnnestus."
+  },
+  "dataModalMergedStatus": {
+    "message": "Ühendatud! Vaultis on nüüd $1 märget ja $2 viipa."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Asendatud! Imporditi $1 märget ja $2 viipa."
+  },
+  "dataModalImportFailed": {
+    "message": "Varukoopia importimine ebaõnnestus."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Vigane varukoopia fail: oodati JSON-objekti."
+  },
+  "errorEmptyBackup": {
+    "message": "Varukoopia fail ei sisalda kehtivaid märkmeid ega viipu."
   }
 }

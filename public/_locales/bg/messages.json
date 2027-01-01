@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Управлявайте чатовете в ChatGPT като професионалист"
+  },
+  "untitled": {
+    "message": "Без заглавие"
+  },
+  "cancel": {
+    "message": "Отказ"
+  },
+  "save": {
+    "message": "Запази"
+  },
+  "close": {
+    "message": "Затвори"
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "dismiss": {
+    "message": "Скрий"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "copyFailed": {
+    "message": "Копирането не бе успешно"
+  },
+  "copiedToClipboard": {
+    "message": "Копирано в клипборда"
+  },
+  "errorExtensionUpdated": {
+    "message": "Разширението бе обновено! Моля, презаредете страницата."
+  },
+  "storageUnavailableError": {
+    "message": "Хранилището на разширението не е достъпно. Моля, презаредете страницата."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Деактивирано)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Отворете chatgpt.com за активиране)"
+  },
+  "menuSaveNote": {
+    "message": "Запази избраното като бележка"
+  },
+  "menuSavePrompt": {
+    "message": "Запази избраното като промпт"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Избраното е запазено като бележка!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Избраното е запазено като промпт!"
+  },
+  "btnSavePrompt": {
+    "message": "Запази промпт"
+  },
+  "btnSavedPrompt": {
+    "message": "Запазен промпт"
+  },
+  "btnSaveNote": {
+    "message": "Запази бележка"
+  },
+  "btnSavedNote": {
+    "message": "Запазена бележка"
+  },
+  "btnSavedTitle": {
+    "message": "Вече е в ChatGPT Vault — кликнете за редакция на заглавие или етикети"
+  },
+  "btnCopy": {
+    "message": "Копирай"
+  },
+  "btnCopyTitle": {
+    "message": "Копирай като обикновен текст"
+  },
+  "btnCopyMarkdown": {
+    "message": "Копирай Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Копирай форматиран Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Промптът е вмъкнат!"
+  },
+  "errorComposerNotFound": {
+    "message": "Полето за въвеждане на ChatGPT не бе намерено."
+  },
+  "toastNoteUpdated": {
+    "message": "Бележката е обновена!"
+  },
+  "toastPromptUpdated": {
+    "message": "Промптът е обновен!"
+  },
+  "errorUpdateNote": {
+    "message": "Грешка при обновяване на бележката"
+  },
+  "errorUpdatePrompt": {
+    "message": "Грешка при обновяване на промпта"
+  },
+  "errorEmptyPrompt": {
+    "message": "Не може да се запази празен промпт"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Вече е запазено — редактирайте заглавието/етикетите"
+  },
+  "toastPromptSaved": {
+    "message": "Промптът е запазен!"
+  },
+  "errorSavePrompt": {
+    "message": "Грешка при запазване на промпта"
+  },
+  "errorEmptyNote": {
+    "message": "Не може да се запази празна бележка"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Бележката е запазена като Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Грешка при запазване на бележката"
+  },
+  "errorNoMessagesFound": {
+    "message": "Няма намерени съобщения за запазване"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Няма намерени съобщения на тази страница."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Разговорът вече е запазен — редактирайте заглавието/етикетите"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 съобщ.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Разговорът е запазен ($1 съобщения)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Грешка при запазване на целия разговор"
+  },
+  "toastCopiedPlain": {
+    "message": "Копирано в клипборда!"
+  },
+  "errorCopyText": {
+    "message": "Грешка при копиране на текста"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown е копиран в клипборда!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Грешка при копиране на Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Заглавие"
+  },
+  "toastLabelTags": {
+    "message": "Етикети (разделени със запетая)"
+  },
+  "toastPlaceholderTags": {
+    "message": "напр. урок, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Полето за въвеждане не е намерено — промптът бе копиран вместо това"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Попълнете променливите за \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Въведете стойност за $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Вмъкни промпт"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Търсене на запазени промпти по заглавие, съдържание или етикет..."
+  },
+  "paletteSaveThread": {
+    "message": "Запази разговор"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Запази целия разговор като Markdown бележка"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Навигация · Enter Вмъкване · Esc Затваряне"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Все още няма запазени промпти. Кликнете върху \"Запази промпт\" на някое съобщение в ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Няма намерени съвпадащи промпти."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Промпти"
+  },
+  "fabTitle": {
+    "message": "Отвори инструмента за избор на промпти на ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Бележката е изтрита"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Неуспешно изтриване на бележката"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Промптът е изтрит"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Неуспешно изтриване на промпта"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Неуспешно обновяване на бележката"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Неуспешно обновяване на промпта"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Няма активен раздел на ChatGPT — промптът бе копиран вместо това"
+  },
+  "popupNoticeInserted": {
+    "message": "Вмъкнато в ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Копирано вместо това — презаредете раздела на ChatGPT за директно вмъкване"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Попълненият промпт е копиран!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault е активирано за ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault е поставено на пауза за ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Неуспешно обновяване на състоянието на разширението"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Първо отворете разговор в ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Разговорът е запазен!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Презаредете раздела на ChatGPT и опитайте отново"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Запази целия разговор в ChatGPT като Markdown бележка"
+  },
+  "headerExportImportTitle": {
+    "message": "Експорт / Импорт на Vault (JSON и Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Деактивирай ChatGPT Vault в ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Активирай ChatGPT Vault в ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Активирано — кликнете за деактивиране в ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Деактивирано — кликнете за активиране в ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "На пауза в ChatGPT — бутоните на страницата и клавишната комбинация са скрити."
+  },
+  "pausedBannerEnable": {
+    "message": "Активирай"
+  },
+  "tabNotes": {
+    "message": "Бележки"
+  },
+  "tabPrompts": {
+    "message": "Промпти"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Търсене..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Търсене на бележки, съдържание или етикети..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Търсене на промпти, съдържание или етикети..."
+  },
+  "searchClearTitle": {
+    "message": "Изчисти търсенето"
+  },
+  "sortTitle": {
+    "message": "Сортиране на елементите"
+  },
+  "sortPinnedNewest": {
+    "message": "Закачени + Нови"
+  },
+  "sortNewest": {
+    "message": "Най-нови"
+  },
+  "sortOldest": {
+    "message": "Най-стари"
+  },
+  "sortTitleAZ": {
+    "message": "Заглавие А–Я"
+  },
+  "tagFilterAll": {
+    "message": "Всички"
+  },
+  "loadingVault": {
+    "message": "Зареждане на Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Бележката е обновена"
+  },
+  "itemPromptUpdated": {
+    "message": "Промптът е обновен"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown е копиран в клипборда"
+  },
+  "itemUnknownDate": {
+    "message": "Неизвестна дата"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Няма намерени съвпадащи бележки"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Няма намерени съвпадащи промпти"
+  },
+  "emptyNoNotes": {
+    "message": "Все още няма запазени бележки"
+  },
+  "emptyNoPrompts": {
+    "message": "Все още няма запазени промпти"
+  },
+  "emptyClearFilterHint": {
+    "message": "Опитайте да изчистите търсенето или филтъра по етикет."
+  },
+  "emptyNotesHint": {
+    "message": "Кликнете върху \"Запази бележка\" на някой отговор на асистента в ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Кликнете върху \"Запази промпт\" на някое съобщение в ChatGPT или кликнете с десен бутон върху избран текст."
+  },
+  "editTitlePlaceholder": {
+    "message": "Заглавие"
+  },
+  "editContentPlaceholder": {
+    "message": "Съдържание..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Закачено"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Запазено като Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Променливи на шаблона: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Зададено:"
+  },
+  "showLess": {
+    "message": "Покажи по-малко"
+  },
+  "showMore": {
+    "message": "Покажи повече"
+  },
+  "tagRemoveTitle": {
+    "message": "Кликнете за премахване на етикета"
+  },
+  "tagAddPlaceholder": {
+    "message": "Добави етикет(и)..."
+  },
+  "tagAddButton": {
+    "message": "Добави етикет"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Отвори изходния чат"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Източник"
+  },
+  "itemInsertTitle": {
+    "message": "Вмъкни директно в полето на ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Вмъкни"
+  },
+  "itemUnpinTitle": {
+    "message": "Откачи"
+  },
+  "itemPinTitle": {
+    "message": "Закачи отгоре"
+  },
+  "itemCancelEditTitle": {
+    "message": "Отказ от редакцията"
+  },
+  "itemEditTitle": {
+    "message": "Редактирай заглавието и съдържанието"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Попълни променливите и копирай"
+  },
+  "itemCopyTextTitle": {
+    "message": "Копирай текст"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Копирай като Markdown (с метаданни)"
+  },
+  "itemDownloadedMd": {
+    "message": "Файлът .md е изтеглен"
+  },
+  "itemExportMdTitle": {
+    "message": "Експортирай като .md файл"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Изтрий бележка"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Изтрий промпт"
+  },
+  "varModalTitle": {
+    "message": "Попълване на променливите на шаблона"
+  },
+  "varModalPlaceholder": {
+    "message": "Въведете $1..."
+  },
+  "varModalPreview": {
+    "message": "Преглед"
+  },
+  "varModalInsertBtn": {
+    "message": "Вмъкни в ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Копирай попълнения промпт"
+  },
+  "dataModalTitle": {
+    "message": "Експорт / Импорт на Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Експорт ($1 бележки, $2 промпта)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Експортирай JSON архив"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Експортирай всичко (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Импортирай JSON архив"
+  },
+  "dataModalImportMerge": {
+    "message": "Обедини (запази съществуващите)"
+  },
+  "dataModalImportReplace": {
+    "message": "Замени всички"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Избери JSON файл..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Експортирани $1 бележки и $2 промпта като JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Неуспешен експорт като JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Експортирани $1 бележки и $2 промпта като Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Неуспешен експорт като Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Обединено! Vault вече съдържа $1 бележки и $2 промпта."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Заменено! Импортирани $1 бележки и $2 промпта."
+  },
+  "dataModalImportFailed": {
+    "message": "Неуспешно импортиране на архивния файл."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Невалиден архивен файл: очаква се JSON обект."
+  },
+  "errorEmptyBackup": {
+    "message": "Архивният файл не съдържа валидни бележки или промпти."
   }
 }

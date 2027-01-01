@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Quản lý trò chuyện trong ChatGPT như một chuyên gia"
+  },
+  "untitled": {
+    "message": "Không có tiêu đề"
+  },
+  "cancel": {
+    "message": "Hủy"
+  },
+  "save": {
+    "message": "Lưu"
+  },
+  "close": {
+    "message": "Đóng"
+  },
+  "done": {
+    "message": "Xong"
+  },
+  "dismiss": {
+    "message": "Bỏ qua"
+  },
+  "back": {
+    "message": "Quay lại"
+  },
+  "copyFailed": {
+    "message": "Sao chép thất bại"
+  },
+  "copiedToClipboard": {
+    "message": "Đã sao chép vào khay nhớ tạm"
+  },
+  "errorExtensionUpdated": {
+    "message": "Tiện ích đã được cập nhật! Vui lòng tải lại trang."
+  },
+  "storageUnavailableError": {
+    "message": "Bộ nhớ tiện ích không khả dụng. Vui lòng tải lại trang."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Đã tắt)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Mở chatgpt.com để kích hoạt)"
+  },
+  "menuSaveNote": {
+    "message": "Lưu vùng chọn làm Ghi chú"
+  },
+  "menuSavePrompt": {
+    "message": "Lưu vùng chọn làm Prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Đã lưu vùng chọn làm Ghi chú!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Đã lưu vùng chọn làm Prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Lưu Prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Prompt đã lưu"
+  },
+  "btnSaveNote": {
+    "message": "Lưu Ghi chú"
+  },
+  "btnSavedNote": {
+    "message": "Ghi chú đã lưu"
+  },
+  "btnSavedTitle": {
+    "message": "Đã có trong ChatGPT Vault — nhấp để sửa tiêu đề hoặc thẻ"
+  },
+  "btnCopy": {
+    "message": "Sao chép"
+  },
+  "btnCopyTitle": {
+    "message": "Sao chép văn bản thuần"
+  },
+  "btnCopyMarkdown": {
+    "message": "Sao chép Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Sao chép Markdown đã định dạng"
+  },
+  "toastPromptInserted": {
+    "message": "Đã chèn Prompt!"
+  },
+  "errorComposerNotFound": {
+    "message": "Không tìm thấy ô nhập liệu của ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Đã cập nhật Ghi chú!"
+  },
+  "toastPromptUpdated": {
+    "message": "Đã cập nhật Prompt!"
+  },
+  "errorUpdateNote": {
+    "message": "Lỗi khi cập nhật ghi chú"
+  },
+  "errorUpdatePrompt": {
+    "message": "Lỗi khi cập nhật prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "Không thể lưu prompt trống"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Đã lưu — sửa tiêu đề/thẻ"
+  },
+  "toastPromptSaved": {
+    "message": "Đã lưu Prompt!"
+  },
+  "errorSavePrompt": {
+    "message": "Lỗi khi lưu prompt"
+  },
+  "errorEmptyNote": {
+    "message": "Không thể lưu ghi chú trống"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Đã lưu Ghi chú dưới dạng Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Lỗi khi lưu ghi chú"
+  },
+  "errorNoMessagesFound": {
+    "message": "Không tìm thấy tin nhắn nào để lưu"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Không tìm thấy tin nhắn nào trên trang này."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Đã lưu chuỗi hội thoại — sửa tiêu đề/thẻ"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 tin nhắn)"
+  },
+  "threadSavedWithCount": {
+    "message": "Đã lưu chuỗi hội thoại ($1 tin nhắn)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Lỗi khi lưu toàn bộ chuỗi hội thoại"
+  },
+  "toastCopiedPlain": {
+    "message": "Đã sao chép vào khay nhớ tạm!"
+  },
+  "errorCopyText": {
+    "message": "Lỗi khi sao chép văn bản"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Đã sao chép Markdown vào khay nhớ tạm!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Lỗi khi sao chép Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Tiêu đề"
+  },
+  "toastLabelTags": {
+    "message": "Thẻ (phân tách bằng dấu phẩy)"
+  },
+  "toastPlaceholderTags": {
+    "message": "vd: tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Không tìm thấy ô nhập liệu — đã sao chép prompt thay thế"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Điền biến cho \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Nhập giá trị cho $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Chèn Prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Tìm prompt đã lưu theo tiêu đề, nội dung hoặc thẻ..."
+  },
+  "paletteSaveThread": {
+    "message": "Lưu chuỗi hội thoại"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Lưu toàn bộ cuộc trò chuyện thành ghi chú Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Điều hướng · Enter Chèn · Esc Đóng"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Chưa có prompt nào được lưu. Nhấp \"Lưu Prompt\" trên bất kỳ tin nhắn nào trong ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Không tìm thấy prompt phù hợp."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 biến}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 biến}}"
+  },
+  "fabLabel": {
+    "message": "Prompts"
+  },
+  "fabTitle": {
+    "message": "Mở bộ chọn Prompt ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Đã xóa ghi chú"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Xóa ghi chú thất bại"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Đã xóa prompt"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Xóa prompt thất bại"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Cập nhật ghi chú thất bại"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Cập nhật prompt thất bại"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Không có tab ChatGPT đang hoạt động — đã sao chép prompt thay thế"
+  },
+  "popupNoticeInserted": {
+    "message": "Đã chèn vào ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Đã sao chép thay thế — tải lại tab ChatGPT để chèn trực tiếp"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Đã sao chép prompt đã điền!"
+  },
+  "popupNoticeEnabled": {
+    "message": "Đã bật ChatGPT Vault trên ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "Đã tạm dừng ChatGPT Vault trên ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Cập nhật trạng thái tiện ích thất bại"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Vui lòng mở một cuộc trò chuyện ChatGPT trước"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Đã lưu chuỗi hội thoại!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Tải lại tab ChatGPT và thử lại"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Lưu toàn bộ cuộc trò chuyện ChatGPT thành ghi chú Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Xuất / Nhập Vault (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Tắt ChatGPT Vault trên ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Bật ChatGPT Vault trên ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Đang bật — nhấp để tắt trên ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Đang tắt — nhấp để bật trên ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Đang tạm dừng trên ChatGPT — các nút trên trang và phím tắt đã được ẩn."
+  },
+  "pausedBannerEnable": {
+    "message": "Bật"
+  },
+  "tabNotes": {
+    "message": "Ghi chú"
+  },
+  "tabPrompts": {
+    "message": "Prompts"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Tìm kiếm..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Tìm ghi chú, nội dung hoặc thẻ..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Tìm prompt, nội dung hoặc thẻ..."
+  },
+  "searchClearTitle": {
+    "message": "Xóa tìm kiếm"
+  },
+  "sortTitle": {
+    "message": "Sắp xếp mục"
+  },
+  "sortPinnedNewest": {
+    "message": "Đã ghim + Mới nhất"
+  },
+  "sortNewest": {
+    "message": "Mới nhất"
+  },
+  "sortOldest": {
+    "message": "Cũ nhất"
+  },
+  "sortTitleAZ": {
+    "message": "Tiêu đề A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Tất cả"
+  },
+  "loadingVault": {
+    "message": "Đang tải Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Đã cập nhật ghi chú"
+  },
+  "itemPromptUpdated": {
+    "message": "Đã cập nhật prompt"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Đã sao chép Markdown vào khay nhớ tạm"
+  },
+  "itemUnknownDate": {
+    "message": "Không rõ ngày"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Không tìm thấy ghi chú phù hợp"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Không tìm thấy prompt phù hợp"
+  },
+  "emptyNoNotes": {
+    "message": "Chưa có ghi chú nào được lưu"
+  },
+  "emptyNoPrompts": {
+    "message": "Chưa có prompt nào được lưu"
+  },
+  "emptyClearFilterHint": {
+    "message": "Hãy thử xóa từ khóa tìm kiếm hoặc bộ lọc thẻ."
+  },
+  "emptyNotesHint": {
+    "message": "Nhấp \"Lưu Ghi chú\" trên bất kỳ câu trả lời nào của trợ lý trong ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Nhấp \"Lưu Prompt\" trên bất kỳ tin nhắn nào trong ChatGPT, hoặc nhấp chuột phải vào văn bản đã chọn."
+  },
+  "editTitlePlaceholder": {
+    "message": "Tiêu đề"
+  },
+  "editContentPlaceholder": {
+    "message": "Nội dung..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Đã ghim"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Đã lưu dưới dạng Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Biến mẫu: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Đã hỏi:"
+  },
+  "showLess": {
+    "message": "Thu gọn"
+  },
+  "showMore": {
+    "message": "Xem thêm"
+  },
+  "tagRemoveTitle": {
+    "message": "Nhấp để xóa thẻ"
+  },
+  "tagAddPlaceholder": {
+    "message": "Thêm thẻ..."
+  },
+  "tagAddButton": {
+    "message": "Thêm thẻ"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Mở cuộc trò chuyện nguồn"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Nguồn"
+  },
+  "itemInsertTitle": {
+    "message": "Chèn trực tiếp vào ô nhập liệu ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Chèn"
+  },
+  "itemUnpinTitle": {
+    "message": "Bỏ ghim"
+  },
+  "itemPinTitle": {
+    "message": "Ghim lên đầu"
+  },
+  "itemCancelEditTitle": {
+    "message": "Hủy chỉnh sửa"
+  },
+  "itemEditTitle": {
+    "message": "Sửa tiêu đề & nội dung"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Điền biến & sao chép"
+  },
+  "itemCopyTextTitle": {
+    "message": "Sao chép văn bản"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Sao chép dưới dạng Markdown (kèm siêu dữ liệu)"
+  },
+  "itemDownloadedMd": {
+    "message": "Đã tải xuống tệp .md"
+  },
+  "itemExportMdTitle": {
+    "message": "Xuất thành tệp .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Xóa ghi chú"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Xóa prompt"
+  },
+  "varModalTitle": {
+    "message": "Điền biến mẫu"
+  },
+  "varModalPlaceholder": {
+    "message": "Nhập $1..."
+  },
+  "varModalPreview": {
+    "message": "Xem trước"
+  },
+  "varModalInsertBtn": {
+    "message": "Chèn vào ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Sao chép Prompt đã điền"
+  },
+  "dataModalTitle": {
+    "message": "Xuất / Nhập Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Xuất ($1 ghi chú, $2 prompt)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Xuất bản sao lưu JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Xuất tất cả (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Nhập bản sao lưu JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Gộp (giữ dữ liệu hiện có)"
+  },
+  "dataModalImportReplace": {
+    "message": "Thay thế tất cả"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Chọn tệp JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Đã xuất $1 ghi chú & $2 prompt dưới dạng JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Xuất JSON thất bại."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Đã xuất $1 ghi chú & $2 prompt dưới dạng Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Xuất Markdown thất bại."
+  },
+  "dataModalMergedStatus": {
+    "message": "Đã gộp! Vault hiện có $1 ghi chú & $2 prompt."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Đã thay thế! Đã nhập $1 ghi chú & $2 prompt."
+  },
+  "dataModalImportFailed": {
+    "message": "Nhập tệp sao lưu thất bại."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Tệp sao lưu không hợp lệ: cần một đối tượng JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "Tệp sao lưu không chứa ghi chú hoặc prompt hợp lệ nào."
   }
 }

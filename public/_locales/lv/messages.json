@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Pārvaldiet ChatGPT tērzēšanas sarunas kā profesionālis"
+  },
+  "untitled": {
+    "message": "Bez nosaukuma"
+  },
+  "cancel": {
+    "message": "Atcelt"
+  },
+  "save": {
+    "message": "Saglabāt"
+  },
+  "close": {
+    "message": "Aizvērt"
+  },
+  "done": {
+    "message": "Gatavs"
+  },
+  "dismiss": {
+    "message": "Slēpt"
+  },
+  "back": {
+    "message": "Atpakaļ"
+  },
+  "copyFailed": {
+    "message": "Kopēšana neizdevās"
+  },
+  "copiedToClipboard": {
+    "message": "Nokopēts starpliktuvē"
+  },
+  "errorExtensionUpdated": {
+    "message": "Paplašinājums atjaunināts! Lūdzu, atsvaidziniet lapu."
+  },
+  "storageUnavailableError": {
+    "message": "Paplašinājuma krātuve nav pieejama. Lūdzu, atsvaidziniet lapu."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Atspējots)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Atveriet chatgpt.com, lai aktivizētu)"
+  },
+  "menuSaveNote": {
+    "message": "Saglabāt atlasi kā piezīmi"
+  },
+  "menuSavePrompt": {
+    "message": "Saglabāt atlasi kā uzvedni"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Atlase saglabāta kā piezīme!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Atlase saglabāta kā uzvedne!"
+  },
+  "btnSavePrompt": {
+    "message": "Saglabāt uzvedni"
+  },
+  "btnSavedPrompt": {
+    "message": "Saglabāta uzvedne"
+  },
+  "btnSaveNote": {
+    "message": "Saglabāt piezīmi"
+  },
+  "btnSavedNote": {
+    "message": "Saglabāta piezīme"
+  },
+  "btnSavedTitle": {
+    "message": "Jau ir ChatGPT Vault — noklikšķiniet, lai rediģētu nosaukumu vai birkas"
+  },
+  "btnCopy": {
+    "message": "Kopēt"
+  },
+  "btnCopyTitle": {
+    "message": "Kopēt vienkāršu tekstu"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopēt Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopēt formatētu Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Uzvedne ievietota!"
+  },
+  "errorComposerNotFound": {
+    "message": "Neizdevās atrast ChatGPT ievades lauku."
+  },
+  "toastNoteUpdated": {
+    "message": "Piezīme atjaunināta!"
+  },
+  "toastPromptUpdated": {
+    "message": "Uzvedne atjaunināta!"
+  },
+  "errorUpdateNote": {
+    "message": "Kļūda, atjauninot piezīmi"
+  },
+  "errorUpdatePrompt": {
+    "message": "Kļūda, atjauninot uzvedni"
+  },
+  "errorEmptyPrompt": {
+    "message": "Nevar saglabāt tukšu uzvedni"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Jau saglabāts — rediģējiet nosaukumu/birkas"
+  },
+  "toastPromptSaved": {
+    "message": "Uzvedne saglabāta!"
+  },
+  "errorSavePrompt": {
+    "message": "Kļūda, saglabājot uzvedni"
+  },
+  "errorEmptyNote": {
+    "message": "Nevar saglabāt tukšu piezīmi"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Piezīme saglabāta kā Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Kļūda, saglabājot piezīmi"
+  },
+  "errorNoMessagesFound": {
+    "message": "Nav atrasti ziņojumi saglabāšanai"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Šajā lapā nav atrasts neviens ziņojums."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Saruna jau ir saglabāta — rediģējiet nosaukumu/birkas"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 ziņ.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Saruna saglabāta ($1 ziņojumi)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Kļūda, saglabājot visu sarunu"
+  },
+  "toastCopiedPlain": {
+    "message": "Nokopēts starpliktuvē!"
+  },
+  "errorCopyText": {
+    "message": "Kļūda, kopējot tekstu"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown nokopēts starpliktuvē!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Kļūda, kopējot Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Nosaukums"
+  },
+  "toastLabelTags": {
+    "message": "Birkas (atdalītas ar komatu)"
+  },
+  "toastPlaceholderTags": {
+    "message": "piem., pamācība, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Ievades lauks nav atrasts — uzvedne tā vietā nokopēta"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Aizpildiet mainīgos: \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Ievadiet vērtību priekš $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Ievietot uzvedni"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Meklēt saglabātās uzvednes pēc nosaukuma, satura vai birkas..."
+  },
+  "paletteSaveThread": {
+    "message": "Saglabāt sarunu"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Saglabāt visu sarunu kā Markdown piezīmi"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigācija · Enter Ievietot · Esc Aizvērt"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Vēl nav saglabātu uzvedņu. Noklikšķiniet uz \"Saglabāt uzvedni\" pie jebkura ziņojuma ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Nav atrastas atbilstošas uzvednes."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Uzvednes"
+  },
+  "fabTitle": {
+    "message": "Atvērt ChatGPT Vault uzvedņu atlasītāju ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Piezīme dzēsta"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Neizdevās dzēst piezīmi"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Uzvedne dzēsta"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Neizdevās dzēst uzvedni"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Neizdevās atjaunināt piezīmi"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Neizdevās atjaunināt uzvedni"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Nav aktīvas ChatGPT cilnes — uzvedne tā vietā nokopēta"
+  },
+  "popupNoticeInserted": {
+    "message": "Ievietots ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Tā vietā nokopēts — atsvaidziniet ChatGPT cilni tiešai ievietošanai"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Aizpildītā uzvedne nokopēta!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault iespējots vietnē ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault apturēts vietnē ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Neizdevās atjaunināt paplašinājuma statusu"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Vispirms atveriet ChatGPT sarunu"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Saruna saglabāta!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Atsvaidziniet ChatGPT cilni un mēģiniet vēlreiz"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Saglabāt visu ChatGPT sarunu kā Markdown piezīmi"
+  },
+  "headerExportImportTitle": {
+    "message": "Eksportēt / importēt krātuvi (JSON un Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Atspējot ChatGPT Vault vietnē ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Iespējot ChatGPT Vault vietnē ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Iespējots — noklikšķiniet, lai atspējotu vietnē ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Atspējots — noklikšķiniet, lai iespējotu vietnē ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Apturēts vietnē ChatGPT — lapas pogas un saīsne ir paslēptas."
+  },
+  "pausedBannerEnable": {
+    "message": "Iespējot"
+  },
+  "tabNotes": {
+    "message": "Piezīmes"
+  },
+  "tabPrompts": {
+    "message": "Uzvednes"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Meklēt..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Meklēt piezīmes, saturu vai birkas..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Meklēt uzvednes, saturu vai birkas..."
+  },
+  "searchClearTitle": {
+    "message": "Notīrīt meklēšanu"
+  },
+  "sortTitle": {
+    "message": "Kārtot vienumus"
+  },
+  "sortPinnedNewest": {
+    "message": "Piespraustie + Jaunākie"
+  },
+  "sortNewest": {
+    "message": "Jaunākie"
+  },
+  "sortOldest": {
+    "message": "Vecākie"
+  },
+  "sortTitleAZ": {
+    "message": "Nosaukums A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Visi"
+  },
+  "loadingVault": {
+    "message": "Ielādē krātuvi..."
+  },
+  "itemNoteUpdated": {
+    "message": "Piezīme atjaunināta"
+  },
+  "itemPromptUpdated": {
+    "message": "Uzvedne atjaunināta"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown nokopēts starpliktuvē"
+  },
+  "itemUnknownDate": {
+    "message": "Nezināms datums"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Nav atrastu atbilstošu piezīmju"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Nav atrastu atbilstošu uzvedņu"
+  },
+  "emptyNoNotes": {
+    "message": "Vēl nav saglabātu piezīmju"
+  },
+  "emptyNoPrompts": {
+    "message": "Vēl nav saglabātu uzvedņu"
+  },
+  "emptyClearFilterHint": {
+    "message": "Mēģiniet notīrīt meklēšanu vai birku filtru."
+  },
+  "emptyNotesHint": {
+    "message": "Noklikšķiniet uz \"Saglabāt piezīmi\" pie jebkuras asistenta atbildes ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Noklikšķiniet uz \"Saglabāt uzvedni\" pie jebkura ziņojuma ChatGPT vai ar peles labo pogu uz atlasītā teksta."
+  },
+  "editTitlePlaceholder": {
+    "message": "Nosaukums"
+  },
+  "editContentPlaceholder": {
+    "message": "Saturs..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Piesprausts"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Saglabāts kā Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Veidnes mainīgie: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Jautāts:"
+  },
+  "showLess": {
+    "message": "Rādīt mazāk"
+  },
+  "showMore": {
+    "message": "Rādīt vairāk"
+  },
+  "tagRemoveTitle": {
+    "message": "Noklikšķiniet, lai noņemtu birku"
+  },
+  "tagAddPlaceholder": {
+    "message": "Pievienot birku(-as)..."
+  },
+  "tagAddButton": {
+    "message": "Pievienot birku"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Atvērt avota sarunu"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Avots"
+  },
+  "itemInsertTitle": {
+    "message": "Ievietot tieši ChatGPT ievades laukā"
+  },
+  "itemInsertLabel": {
+    "message": "Ievietot"
+  },
+  "itemUnpinTitle": {
+    "message": "Atspraust"
+  },
+  "itemPinTitle": {
+    "message": "Piespraust augšpusē"
+  },
+  "itemCancelEditTitle": {
+    "message": "Atcelt rediģēšanu"
+  },
+  "itemEditTitle": {
+    "message": "Rediģēt nosaukumu un saturu"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Aizpildīt mainīgos un kopēt"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopēt tekstu"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopēt kā Markdown (ar metadatiem)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md fails lejupielādēts"
+  },
+  "itemExportMdTitle": {
+    "message": "Eksportēt kā .md failu"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Dzēst piezīmi"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Dzēst uzvedni"
+  },
+  "varModalTitle": {
+    "message": "Aizpildīt veidnes mainīgos"
+  },
+  "varModalPlaceholder": {
+    "message": "Ievadiet $1..."
+  },
+  "varModalPreview": {
+    "message": "Priekšskatījums"
+  },
+  "varModalInsertBtn": {
+    "message": "Ievietot ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopēt aizpildīto uzvedni"
+  },
+  "dataModalTitle": {
+    "message": "Eksportēt / importēt krātuvi"
+  },
+  "dataModalExportLabel": {
+    "message": "Eksportēt ($1 piezīmes, $2 uzvednes)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Eksportēt JSON dublējumu"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Eksportēt visu (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importēt JSON dublējumu"
+  },
+  "dataModalImportMerge": {
+    "message": "Apvienot (paturēt esošos)"
+  },
+  "dataModalImportReplace": {
+    "message": "Aizstāt visu"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Izvēlēties JSON failu..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Eksportētas $1 piezīmes un $2 uzvednes kā JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Neizdevās eksportēt JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Eksportētas $1 piezīmes un $2 uzvednes kā Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Neizdevās eksportēt Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Apvienots! Krātuve tagad satur $1 piezīmes un $2 uzvednes."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Aizstāts! Importētas $1 piezīmes un $2 uzvednes."
+  },
+  "dataModalImportFailed": {
+    "message": "Neizdevās importēt dublējuma failu."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Nederīgs dublējuma fails: paredzēts JSON objekts."
+  },
+  "errorEmptyBackup": {
+    "message": "Dublējuma failā nav derīgu piezīmju vai uzvedņu."
   }
 }

@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "પ્રોની જેમ ChatGPT માં ચેટ્સ મેનેજ કરો"
+  },
+  "untitled": {
+    "message": "શીર્ષક વિનાનું"
+  },
+  "cancel": {
+    "message": "રદ કરો"
+  },
+  "save": {
+    "message": "સાચવો"
+  },
+  "close": {
+    "message": "બંધ કરો"
+  },
+  "done": {
+    "message": "પૂર્ણ"
+  },
+  "dismiss": {
+    "message": "કાઢી નાખો"
+  },
+  "back": {
+    "message": "પાછા"
+  },
+  "copyFailed": {
+    "message": "કૉપિ નિષ્ફળ ગઈ"
+  },
+  "copiedToClipboard": {
+    "message": "ક્લિપબોર્ડ પર કૉપિ થયું"
+  },
+  "errorExtensionUpdated": {
+    "message": "એક્સ્ટેંશન અપડેટ થયું છે! કૃપા કરીને પેજ રિફ્રેશ કરો."
+  },
+  "storageUnavailableError": {
+    "message": "એક્સ્ટેંશન સ્ટોરેજ ઉપલબ્ધ નથી. કૃપા કરીને પેજ રિફ્રેશ કરો."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (નિષ્ક્રિય)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (સક્રિય કરવા માટે chatgpt.com ખોલો)"
+  },
+  "menuSaveNote": {
+    "message": "પસંદગીને નોંધ તરીકે સાચવો"
+  },
+  "menuSavePrompt": {
+    "message": "પસંદગીને પ્રોમ્પ્ટ તરીકે સાચવો"
+  },
+  "toastSelectionSavedNote": {
+    "message": "પસંદગી નોંધ તરીકે સાચવવામાં આવી!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "પસંદગી પ્રોમ્પ્ટ તરીકે સાચવવામાં આવી!"
+  },
+  "btnSavePrompt": {
+    "message": "પ્રોમ્પ્ટ સાચવો"
+  },
+  "btnSavedPrompt": {
+    "message": "સાચવેલ પ્રોમ્પ્ટ"
+  },
+  "btnSaveNote": {
+    "message": "નોંધ સાચવો"
+  },
+  "btnSavedNote": {
+    "message": "સાચવેલ નોંધ"
+  },
+  "btnSavedTitle": {
+    "message": "પહેલેથી ChatGPT Vault માં છે — શીર્ષક અથવા ટેગ્સ સંપાદિત કરવા ક્લિક કરો"
+  },
+  "btnCopy": {
+    "message": "કૉપિ"
+  },
+  "btnCopyTitle": {
+    "message": "સાદો ટેક્સ્ટ કૉપિ કરો"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown કૉપિ કરો"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "ફોર્મેટ કરેલ Markdown કૉપિ કરો"
+  },
+  "toastPromptInserted": {
+    "message": "પ્રોમ્પ્ટ ઉમેરાયો!"
+  },
+  "errorComposerNotFound": {
+    "message": "ChatGPT ઇનપુટ બૉક્સ મળ્યું નહીં."
+  },
+  "toastNoteUpdated": {
+    "message": "નોંધ અપડેટ થઈ!"
+  },
+  "toastPromptUpdated": {
+    "message": "પ્રોમ્પ્ટ અપડેટ થયો!"
+  },
+  "errorUpdateNote": {
+    "message": "નોંધ અપડેટ કરવામાં ભૂલ"
+  },
+  "errorUpdatePrompt": {
+    "message": "પ્રોમ્પ્ટ અપડેટ કરવામાં ભૂલ"
+  },
+  "errorEmptyPrompt": {
+    "message": "ખાલી પ્રોમ્પ્ટ સાચવી શકાતો નથી"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "પહેલેથી સાચવેલ — શીર્ષક/ટેગ્સ સંપાદિત કરો"
+  },
+  "toastPromptSaved": {
+    "message": "પ્રોમ્પ્ટ સાચવાયો!"
+  },
+  "errorSavePrompt": {
+    "message": "પ્રોમ્પ્ટ સાચવવામાં ભૂલ"
+  },
+  "errorEmptyNote": {
+    "message": "ખાલી નોંધ સાચવી શકાતી નથી"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "નોંધ Markdown તરીકે સાચવવામાં આવી!"
+  },
+  "errorSaveNote": {
+    "message": "નોંધ સાચવવામાં ભૂલ"
+  },
+  "errorNoMessagesFound": {
+    "message": "સાચવવા માટે કોઈ સંદેશા મળ્યા નથી"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "આ પેજ પર કોઈ સંદેશા મળ્યા નથી."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "થ્રેડ પહેલેથી સાચવેલ છે — શીર્ષક/ટેગ્સ સંપાદિત કરો"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 સંદેશા)"
+  },
+  "threadSavedWithCount": {
+    "message": "થ્રેડ સાચવ્યો ($1 સંદેશા)!"
+  },
+  "errorSaveFullThread": {
+    "message": "સંપૂર્ણ થ્રેડ સાચવવામાં ભૂલ"
+  },
+  "toastCopiedPlain": {
+    "message": "ક્લિપબોર્ડ પર કૉપિ થયું!"
+  },
+  "errorCopyText": {
+    "message": "ટેક્સ્ટ કૉપિ કરવામાં ભૂલ"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown ક્લિપબોર્ડ પર કૉપિ થયું!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Markdown કૉપિ કરવામાં ભૂલ"
+  },
+  "toastLabelTitle": {
+    "message": "શીર્ષક"
+  },
+  "toastLabelTags": {
+    "message": "ટેગ્સ (અલ્પવિરામથી અલગ કરેલા)"
+  },
+  "toastPlaceholderTags": {
+    "message": "દા.ત. ટ્યુટોરિયલ, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "કમ્પોઝર મળ્યો નહીં — તેના બદલે પ્રોમ્પ્ટ કૉપિ કર્યો"
+  },
+  "paletteFillVarsTitle": {
+    "message": "\"$1\" માટે વેરિએબલ્સ ભરો"
+  },
+  "paletteVarPlaceholder": {
+    "message": "$1 માટે મૂલ્ય દાખલ કરો..."
+  },
+  "paletteInsertPrompt": {
+    "message": "પ્રોમ્પ્ટ ઉમેરો"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "શીર્ષક, સામગ્રી અથવા ટેગ દ્વારા સાચવેલા પ્રોમ્પ્ટ્સ શોધો..."
+  },
+  "paletteSaveThread": {
+    "message": "થ્રેડ સાચવો"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "સંપૂર્ણ વાતચીતને Markdown નોંધ તરીકે સાચવો"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ નેવિગેટ · Enter ઉમેરો · Esc બંધ કરો"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "હજુ સુધી કોઈ પ્રોમ્પ્ટ સાચવ્યા નથી. ChatGPT માં કોઈપણ સંદેશ પર \"પ્રોમ્પ્ટ સાચવો\" ક્લિક કરો."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "મેળ ખાતા કોઈ પ્રોમ્પ્ટ્સ મળ્યા નથી."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 વેરિએબલ}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 વેરિએબલ}}"
+  },
+  "fabLabel": {
+    "message": "પ્રોમ્પ્ટ્સ"
+  },
+  "fabTitle": {
+    "message": "ChatGPT Vault પ્રોમ્પ્ટ પિકર ખોલો ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "નોંધ કાઢી નાખી"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "નોંધ કાઢી નાખવામાં નિષ્ફળ"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "પ્રોમ્પ્ટ કાઢી નાખ્યો"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "પ્રોમ્પ્ટ કાઢી નાખવામાં નિષ્ફળ"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "નોંધ અપડેટ કરવામાં નિષ્ફળ"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "પ્રોમ્પ્ટ અપડેટ કરવામાં નિષ્ફળ"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "કોઈ સક્રિય ChatGPT ટૅબ નથી — તેના બદલે પ્રોમ્પ્ટ કૉપિ કર્યો"
+  },
+  "popupNoticeInserted": {
+    "message": "ChatGPT માં ઉમેરાયું!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "તેના બદલે કૉપિ થયું — સીધું ઉમેરવા ChatGPT ટૅબ રિફ્રેશ કરો"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "ભરેલો પ્રોમ્પ્ટ કૉપિ થયો!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT પર ChatGPT Vault સક્રિય થયું"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT પર ChatGPT Vault થોભાવ્યું"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "એક્સ્ટેંશન સ્થિતિ અપડેટ કરવામાં નિષ્ફળ"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "પહેલા ChatGPT વાતચીત ખોલો"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "થ્રેડ સાચવ્યો!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "ChatGPT ટૅબ રિફ્રેશ કરો અને ફરી પ્રયાસ કરો"
+  },
+  "headerSaveThreadTitle": {
+    "message": "સંપૂર્ણ ChatGPT વાતચીતને Markdown નોંધ તરીકે સાચવો"
+  },
+  "headerExportImportTitle": {
+    "message": "વૉલ્ટ નિકાસ / આયાત (JSON અને Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT પર ChatGPT Vault નિષ્ક્રિય કરો"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT પર ChatGPT Vault સક્રિય કરો"
+  },
+  "headerDisableTitle": {
+    "message": "સક્રિય — ChatGPT પર નિષ્ક્રિય કરવા ક્લિક કરો"
+  },
+  "headerEnableTitle": {
+    "message": "નિષ્ક્રિય — ChatGPT પર સક્રિય કરવા ક્લિક કરો"
+  },
+  "pausedBannerText": {
+    "message": "ChatGPT પર થોભાવેલ છે — પેજ બટનો અને શૉર્ટકટ છુપાયેલા છે."
+  },
+  "pausedBannerEnable": {
+    "message": "સક્રિય કરો"
+  },
+  "tabNotes": {
+    "message": "નોંધો"
+  },
+  "tabPrompts": {
+    "message": "પ્રોમ્પ્ટ્સ"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "શોધો..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "નોંધો, સામગ્રી અથવા ટેગ્સ શોધો..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "પ્રોમ્પ્ટ્સ, સામગ્રી અથવા ટેગ્સ શોધો..."
+  },
+  "searchClearTitle": {
+    "message": "શોધ સાફ કરો"
+  },
+  "sortTitle": {
+    "message": "વસ્તુઓ ગોઠવો"
+  },
+  "sortPinnedNewest": {
+    "message": "પિન કરેલ + નવું"
+  },
+  "sortNewest": {
+    "message": "નવીનતમ"
+  },
+  "sortOldest": {
+    "message": "સૌથી જૂનું"
+  },
+  "sortTitleAZ": {
+    "message": "શીર્ષક A–Z"
+  },
+  "tagFilterAll": {
+    "message": "બધા"
+  },
+  "loadingVault": {
+    "message": "વૉલ્ટ લોડ થઈ રહ્યું છે..."
+  },
+  "itemNoteUpdated": {
+    "message": "નોંધ અપડેટ થઈ"
+  },
+  "itemPromptUpdated": {
+    "message": "પ્રોમ્પ્ટ અપડેટ થયો"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown ક્લિપબોર્ડ પર કૉપિ થયું"
+  },
+  "itemUnknownDate": {
+    "message": "અજ્ઞાત તારીખ"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "મેળ ખાતી કોઈ નોંધો મળી નથી"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "મેળ ખાતા કોઈ પ્રોમ્પ્ટ્સ મળ્યા નથી"
+  },
+  "emptyNoNotes": {
+    "message": "હજુ સુધી કોઈ નોંધો સાચવી નથી"
+  },
+  "emptyNoPrompts": {
+    "message": "હજુ સુધી કોઈ પ્રોમ્પ્ટ્સ સાચવ્યા નથી"
+  },
+  "emptyClearFilterHint": {
+    "message": "તમારી શોધ અથવા ટેગ ફિલ્ટર સાફ કરીને જુઓ."
+  },
+  "emptyNotesHint": {
+    "message": "ChatGPT માં કોઈપણ સહાયકના જવાબ પર \"નોંધ સાચવો\" ક્લિક કરો."
+  },
+  "emptyPromptsHint": {
+    "message": "ChatGPT માં કોઈપણ સંદેશ પર \"પ્રોમ્પ્ટ સાચવો\" ક્લિક કરો, અથવા પસંદ કરેલ ટેક્સ્ટ પર રાઇટ-ક્લિક કરો."
+  },
+  "editTitlePlaceholder": {
+    "message": "શીર્ષક"
+  },
+  "editContentPlaceholder": {
+    "message": "સામગ્રી..."
+  },
+  "pinIndicatorTitle": {
+    "message": "પિન કરેલ"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Markdown તરીકે સાચવેલ"
+  },
+  "badgeVarsTitle": {
+    "message": "ટેમ્પ્લેટ વેરિએબલ્સ: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "પૂછેલ:"
+  },
+  "showLess": {
+    "message": "ઓછું બતાવો"
+  },
+  "showMore": {
+    "message": "વધુ બતાવો"
+  },
+  "tagRemoveTitle": {
+    "message": "ટેગ દૂર કરવા ક્લિક કરો"
+  },
+  "tagAddPlaceholder": {
+    "message": "ટેગ(્સ) ઉમેરો..."
+  },
+  "tagAddButton": {
+    "message": "ટેગ ઉમેરો"
+  },
+  "itemSourceLinkTitle": {
+    "message": "સ્રોત ચૅટ ખોલો"
+  },
+  "itemSourceLinkLabel": {
+    "message": "સ્રોત"
+  },
+  "itemInsertTitle": {
+    "message": "સીધું ChatGPT કમ્પોઝરમાં ઉમેરો"
+  },
+  "itemInsertLabel": {
+    "message": "ઉમેરો"
+  },
+  "itemUnpinTitle": {
+    "message": "અનપિન કરો"
+  },
+  "itemPinTitle": {
+    "message": "ટોચ પર પિન કરો"
+  },
+  "itemCancelEditTitle": {
+    "message": "સંપાદન રદ કરો"
+  },
+  "itemEditTitle": {
+    "message": "શીર્ષક અને સામગ્રી સંપાદિત કરો"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "વેરિએબલ્સ ભરો અને કૉપિ કરો"
+  },
+  "itemCopyTextTitle": {
+    "message": "ટેક્સ્ટ કૉપિ કરો"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Markdown તરીકે કૉપિ કરો (મેટાડેટા સાથે)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md ફાઇલ ડાઉનલોડ થઈ"
+  },
+  "itemExportMdTitle": {
+    "message": ".md ફાઇલ તરીકે નિકાસ કરો"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "નોંધ કાઢી નાખો"
+  },
+  "itemDeletePromptTitle": {
+    "message": "પ્રોમ્પ્ટ કાઢી નાખો"
+  },
+  "varModalTitle": {
+    "message": "ટેમ્પ્લેટ વેરિએબલ્સ ભરો"
+  },
+  "varModalPlaceholder": {
+    "message": "$1 દાખલ કરો..."
+  },
+  "varModalPreview": {
+    "message": "પૂર્વાવલોકન"
+  },
+  "varModalInsertBtn": {
+    "message": "ChatGPT માં ઉમેરો"
+  },
+  "varModalCopyBtn": {
+    "message": "ભરેલો પ્રોમ્પ્ટ કૉપિ કરો"
+  },
+  "dataModalTitle": {
+    "message": "વૉલ્ટ નિકાસ / આયાત"
+  },
+  "dataModalExportLabel": {
+    "message": "નિકાસ ($1 નોંધો, $2 પ્રોમ્પ્ટ્સ)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON બૅકઅપ નિકાસ કરો"
+  },
+  "dataModalExportMdBtn": {
+    "message": "બધું નિકાસ કરો (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON બૅકઅપ આયાત કરો"
+  },
+  "dataModalImportMerge": {
+    "message": "મર્જ કરો (હાલનું રાખો)"
+  },
+  "dataModalImportReplace": {
+    "message": "બધું બદલો"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "JSON ફાઇલ પસંદ કરો..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 નોંધો અને $2 પ્રોમ્પ્ટ્સ JSON તરીકે નિકાસ કર્યા."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON નિકાસ નિષ્ફળ ગઈ."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 નોંધો અને $2 પ્રોમ્પ્ટ્સ Markdown તરીકે નિકાસ કર્યા."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdown નિકાસ નિષ્ફળ ગઈ."
+  },
+  "dataModalMergedStatus": {
+    "message": "મર્જ થયું! વૉલ્ટમાં હવે $1 નોંધો અને $2 પ્રોમ્પ્ટ્સ છે."
+  },
+  "dataModalReplacedStatus": {
+    "message": "બદલાયું! $1 નોંધો અને $2 પ્રોમ્પ્ટ્સ આયાત કર્યા."
+  },
+  "dataModalImportFailed": {
+    "message": "બૅકઅપ ફાઇલ આયાત કરવામાં નિષ્ફળ."
+  },
+  "errorInvalidBackupObject": {
+    "message": "અમાન્ય બૅકઅપ ફાઇલ: JSON ઑબ્જેક્ટ અપેક્ષિત હતો."
+  },
+  "errorEmptyBackup": {
+    "message": "બૅકઅપ ફાઇલમાં કોઈ માન્ય નોંધો કે પ્રોમ્પ્ટ્સ નથી."
   }
 }

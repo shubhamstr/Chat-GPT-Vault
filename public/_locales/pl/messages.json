@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Zarządzaj czatami w ChatGPT jak profesjonalista"
+  },
+  "untitled": {
+    "message": "Bez tytułu"
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "close": {
+    "message": "Zamknij"
+  },
+  "done": {
+    "message": "Gotowe"
+  },
+  "dismiss": {
+    "message": "Ukryj"
+  },
+  "back": {
+    "message": "Wstecz"
+  },
+  "copyFailed": {
+    "message": "Kopiowanie nie powiodło się"
+  },
+  "copiedToClipboard": {
+    "message": "Skopiowano do schowka"
+  },
+  "errorExtensionUpdated": {
+    "message": "Rozszerzenie zostało zaktualizowane! Odśwież stronę."
+  },
+  "storageUnavailableError": {
+    "message": "Pamięć rozszerzenia jest niedostępna. Odśwież stronę."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Wyłączone)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Otwórz chatgpt.com, aby aktywować)"
+  },
+  "menuSaveNote": {
+    "message": "Zapisz zaznaczenie jako notatkę"
+  },
+  "menuSavePrompt": {
+    "message": "Zapisz zaznaczenie jako prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Zaznaczenie zapisano jako notatkę!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Zaznaczenie zapisano jako prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Zapisz prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Zapisany prompt"
+  },
+  "btnSaveNote": {
+    "message": "Zapisz notatkę"
+  },
+  "btnSavedNote": {
+    "message": "Zapisana notatka"
+  },
+  "btnSavedTitle": {
+    "message": "Już w ChatGPT Vault — kliknij, aby edytować tytuł lub tagi"
+  },
+  "btnCopy": {
+    "message": "Kopiuj"
+  },
+  "btnCopyTitle": {
+    "message": "Kopiuj zwykły tekst"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopiuj Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopiuj sformatowany Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt wstawiony!"
+  },
+  "errorComposerNotFound": {
+    "message": "Nie znaleziono pola wprowadzania ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Notatka zaktualizowana!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt zaktualizowany!"
+  },
+  "errorUpdateNote": {
+    "message": "Błąd podczas aktualizacji notatki"
+  },
+  "errorUpdatePrompt": {
+    "message": "Błąd podczas aktualizacji promptu"
+  },
+  "errorEmptyPrompt": {
+    "message": "Nie można zapisać pustego promptu"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Już zapisano — edytuj tytuł/tagi"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt zapisany!"
+  },
+  "errorSavePrompt": {
+    "message": "Błąd podczas zapisywania promptu"
+  },
+  "errorEmptyNote": {
+    "message": "Nie można zapisać pustej notatki"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Notatka zapisana jako Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Błąd podczas zapisywania notatki"
+  },
+  "errorNoMessagesFound": {
+    "message": "Nie znaleziono wiadomości do zapisania"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Nie znaleziono wiadomości na tej stronie."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Wątek już zapisany — edytuj tytuł/tagi"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 wiad.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Wątek zapisany ($1 wiadomości)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Błąd podczas zapisywania całego wątku"
+  },
+  "toastCopiedPlain": {
+    "message": "Skopiowano do schowka!"
+  },
+  "errorCopyText": {
+    "message": "Błąd podczas kopiowania tekstu"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown skopiowany do schowka!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Błąd podczas kopiowania Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Tytuł"
+  },
+  "toastLabelTags": {
+    "message": "Tagi (rozdzielone przecinkiem)"
+  },
+  "toastPlaceholderTags": {
+    "message": "np. poradnik, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Nie znaleziono pola wprowadzania — prompt został skopiowany"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Uzupełnij zmienne dla \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Wpisz wartość dla $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Wstaw prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Szukaj zapisanych promptów po tytule, treści lub tagu..."
+  },
+  "paletteSaveThread": {
+    "message": "Zapisz wątek"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Zapisz całą rozmowę jako notatkę Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Nawigacja · Enter Wstaw · Esc Zamknij"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Brak zapisanych promptów. Kliknij \"Zapisz prompt\" przy dowolnej wiadomości w ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Nie znaleziono pasujących promptów."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Prompty"
+  },
+  "fabTitle": {
+    "message": "Otwórz wybór promptów ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Notatka usunięta"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Nie udało się usunąć notatki"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt usunięty"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Nie udało się usunąć promptu"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Nie udało się zaktualizować notatki"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Nie udało się zaktualizować promptu"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Brak aktywnej karty ChatGPT — prompt został skopiowany"
+  },
+  "popupNoticeInserted": {
+    "message": "Wstawiono do ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Skopiowano — odśwież kartę ChatGPT, aby wstawić bezpośrednio"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Skopiowano uzupełniony prompt!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault włączone w ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault wstrzymane w ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Nie udało się zaktualizować stanu rozszerzenia"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Najpierw otwórz rozmowę w ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Wątek zapisany!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Odśwież kartę ChatGPT i spróbuj ponownie"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Zapisz całą rozmowę ChatGPT jako notatkę Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Eksport / Import skarbca (JSON i Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Wyłącz ChatGPT Vault w ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Włącz ChatGPT Vault w ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Włączone — kliknij, aby wyłączyć w ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Wyłączone — kliknij, aby włączyć w ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Wstrzymano w ChatGPT — przyciski na stronie i skrót są ukryte."
+  },
+  "pausedBannerEnable": {
+    "message": "Włącz"
+  },
+  "tabNotes": {
+    "message": "Notatki"
+  },
+  "tabPrompts": {
+    "message": "Prompty"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Szukaj..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Szukaj notatek, treści lub tagów..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Szukaj promptów, treści lub tagów..."
+  },
+  "searchClearTitle": {
+    "message": "Wyczyść wyszukiwanie"
+  },
+  "sortTitle": {
+    "message": "Sortuj elementy"
+  },
+  "sortPinnedNewest": {
+    "message": "Przypięte + Nowe"
+  },
+  "sortNewest": {
+    "message": "Najnowsze"
+  },
+  "sortOldest": {
+    "message": "Najstarsze"
+  },
+  "sortTitleAZ": {
+    "message": "Tytuł A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Wszystkie"
+  },
+  "loadingVault": {
+    "message": "Ładowanie skarbca..."
+  },
+  "itemNoteUpdated": {
+    "message": "Notatka zaktualizowana"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt zaktualizowany"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown skopiowany do schowka"
+  },
+  "itemUnknownDate": {
+    "message": "Nieznana data"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Brak pasujących notatek"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Brak pasujących promptów"
+  },
+  "emptyNoNotes": {
+    "message": "Brak zapisanych notatek"
+  },
+  "emptyNoPrompts": {
+    "message": "Brak zapisanych promptów"
+  },
+  "emptyClearFilterHint": {
+    "message": "Spróbuj wyczyścić wyszukiwanie lub filtr tagów."
+  },
+  "emptyNotesHint": {
+    "message": "Kliknij \"Zapisz notatkę\" przy dowolnej odpowiedzi asystenta w ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Kliknij \"Zapisz prompt\" przy dowolnej wiadomości w ChatGPT lub kliknij prawym przyciskiem zaznaczony tekst."
+  },
+  "editTitlePlaceholder": {
+    "message": "Tytuł"
+  },
+  "editContentPlaceholder": {
+    "message": "Treść..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Przypięto"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Zapisano jako Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Zmienne szablonu: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Pytanie:"
+  },
+  "showLess": {
+    "message": "Pokaż mniej"
+  },
+  "showMore": {
+    "message": "Pokaż więcej"
+  },
+  "tagRemoveTitle": {
+    "message": "Kliknij, aby usunąć tag"
+  },
+  "tagAddPlaceholder": {
+    "message": "Dodaj tag(i)..."
+  },
+  "tagAddButton": {
+    "message": "Dodaj tag"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Otwórz źródłowy czat"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Źródło"
+  },
+  "itemInsertTitle": {
+    "message": "Wstaw bezpośrednio do pola wprowadzania ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Wstaw"
+  },
+  "itemUnpinTitle": {
+    "message": "Odepnij"
+  },
+  "itemPinTitle": {
+    "message": "Przypnij na górze"
+  },
+  "itemCancelEditTitle": {
+    "message": "Anuluj edycję"
+  },
+  "itemEditTitle": {
+    "message": "Edytuj tytuł i treść"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Uzupełnij zmienne i kopiuj"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopiuj tekst"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopiuj jako Markdown (z metadanymi)"
+  },
+  "itemDownloadedMd": {
+    "message": "Pobrano plik .md"
+  },
+  "itemExportMdTitle": {
+    "message": "Eksportuj jako plik .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Usuń notatkę"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Usuń prompt"
+  },
+  "varModalTitle": {
+    "message": "Uzupełnij zmienne szablonu"
+  },
+  "varModalPlaceholder": {
+    "message": "Wpisz $1..."
+  },
+  "varModalPreview": {
+    "message": "Podgląd"
+  },
+  "varModalInsertBtn": {
+    "message": "Wstaw do ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopiuj uzupełniony prompt"
+  },
+  "dataModalTitle": {
+    "message": "Eksport / Import skarbca"
+  },
+  "dataModalExportLabel": {
+    "message": "Eksport ($1 notatek, $2 promptów)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Eksportuj kopię JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Eksportuj wszystko (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importuj kopię JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Scal (zachowaj istniejące)"
+  },
+  "dataModalImportReplace": {
+    "message": "Zastąp wszystko"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Wybierz plik JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Wyeksportowano $1 notatek i $2 promptów jako JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Eksport do JSON nie powiódł się."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Wyeksportowano $1 notatek i $2 promptów jako Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Eksport do Markdown nie powiódł się."
+  },
+  "dataModalMergedStatus": {
+    "message": "Scalono! Skarbiec zawiera teraz $1 notatek i $2 promptów."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Zastąpiono! Zaimportowano $1 notatek i $2 promptów."
+  },
+  "dataModalImportFailed": {
+    "message": "Import pliku kopii zapasowej nie powiódł się."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Nieprawidłowy plik kopii zapasowej: oczekiwano obiektu JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "Plik kopii zapasowej nie zawiera prawidłowych notatek ani promptów."
   }
 }

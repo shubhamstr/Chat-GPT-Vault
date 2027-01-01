@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Gestiona els xats a ChatGPT com un professional"
+  },
+  "untitled": {
+    "message": "Sense títol"
+  },
+  "cancel": {
+    "message": "Cancel·la"
+  },
+  "save": {
+    "message": "Desa"
+  },
+  "close": {
+    "message": "Tanca"
+  },
+  "done": {
+    "message": "Fet"
+  },
+  "dismiss": {
+    "message": "Descarta"
+  },
+  "back": {
+    "message": "Enrere"
+  },
+  "copyFailed": {
+    "message": "No s'ha pogut copiar"
+  },
+  "copiedToClipboard": {
+    "message": "Copiat al porta-retalls"
+  },
+  "errorExtensionUpdated": {
+    "message": "Extensió actualitzada! Actualitza la pàgina."
+  },
+  "storageUnavailableError": {
+    "message": "L'emmagatzematge de l'extensió no està disponible. Actualitza la pàgina."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Desactivat)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Obre chatgpt.com per activar)"
+  },
+  "menuSaveNote": {
+    "message": "Desa la selecció com a nota"
+  },
+  "menuSavePrompt": {
+    "message": "Desa la selecció com a prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Selecció desada com a nota!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Selecció desada com a prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Desa el prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Prompt desat"
+  },
+  "btnSaveNote": {
+    "message": "Desa la nota"
+  },
+  "btnSavedNote": {
+    "message": "Nota desada"
+  },
+  "btnSavedTitle": {
+    "message": "Ja és a ChatGPT Vault — fes clic per editar el títol o les etiquetes"
+  },
+  "btnCopy": {
+    "message": "Copia"
+  },
+  "btnCopyTitle": {
+    "message": "Copia text pla"
+  },
+  "btnCopyMarkdown": {
+    "message": "Copia Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Copia Markdown amb format"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt inserit!"
+  },
+  "errorComposerNotFound": {
+    "message": "No s'ha trobat el quadre d'entrada de ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Nota actualitzada!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt actualitzat!"
+  },
+  "errorUpdateNote": {
+    "message": "Error en actualitzar la nota"
+  },
+  "errorUpdatePrompt": {
+    "message": "Error en actualitzar el prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "No es pot desar un prompt buit"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Ja està desat — edita el títol o les etiquetes"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt desat!"
+  },
+  "errorSavePrompt": {
+    "message": "Error en desar el prompt"
+  },
+  "errorEmptyNote": {
+    "message": "No es pot desar una nota buida"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Nota desada com a Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Error en desar la nota"
+  },
+  "errorNoMessagesFound": {
+    "message": "No s'han trobat missatges per desar"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "No s'han trobat missatges en aquesta pàgina."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Fil ja desat — edita el títol o les etiquetes"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 miss.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Fil desat ($1 missatges)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Error en desar el fil complet"
+  },
+  "toastCopiedPlain": {
+    "message": "Copiat al porta-retalls!"
+  },
+  "errorCopyText": {
+    "message": "Error en copiar el text"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown copiat al porta-retalls!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Error en copiar el Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Títol"
+  },
+  "toastLabelTags": {
+    "message": "Etiquetes (separades per comes)"
+  },
+  "toastPlaceholderTags": {
+    "message": "p. ex. tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "No s'ha trobat l'editor — s'ha copiat el prompt"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Omple les variables de \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Introdueix un valor per a $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Insereix el prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Cerca prompts desats per títol, contingut o etiqueta..."
+  },
+  "paletteSaveThread": {
+    "message": "Desa el fil"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Desa tota la conversa com a nota Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navega · Enter Insereix · Esc Tanca"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Encara no hi ha prompts desats. Fes clic a \"Desa el prompt\" en qualsevol missatge de ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "No s'han trobat prompts coincidents."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Prompts"
+  },
+  "fabTitle": {
+    "message": "Obre el selector de prompts de ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Nota suprimida"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "No s'ha pogut suprimir la nota"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt suprimit"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "No s'ha pogut suprimir el prompt"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "No s'ha pogut actualitzar la nota"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "No s'ha pogut actualitzar el prompt"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Cap pestanya activa de ChatGPT — s'ha copiat el prompt"
+  },
+  "popupNoticeInserted": {
+    "message": "Inserit a ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Copiat — actualitza la pestanya de ChatGPT per inserir-lo directament"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Prompt omplert copiat!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault activat a ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault en pausa a ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "No s'ha pogut actualitzar l'estat de l'extensió"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Obre primer una conversa de ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Fil desat!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Actualitza la pestanya de ChatGPT i torna-ho a provar"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Desa tota la conversa de ChatGPT com a nota Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Exporta / Importa el Vault (JSON i Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Desactiva ChatGPT Vault a ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Activa ChatGPT Vault a ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Activat — fes clic per desactivar a ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Desactivat — fes clic per activar a ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "En pausa a ChatGPT — els botons de la pàgina i la drecera estan ocults."
+  },
+  "pausedBannerEnable": {
+    "message": "Activa"
+  },
+  "tabNotes": {
+    "message": "Notes"
+  },
+  "tabPrompts": {
+    "message": "Prompts"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Cerca..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Cerca notes, contingut o etiquetes..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Cerca prompts, contingut o etiquetes..."
+  },
+  "searchClearTitle": {
+    "message": "Esborra la cerca"
+  },
+  "sortTitle": {
+    "message": "Ordena els elements"
+  },
+  "sortPinnedNewest": {
+    "message": "Fixats + Nous"
+  },
+  "sortNewest": {
+    "message": "Més nous"
+  },
+  "sortOldest": {
+    "message": "Més antics"
+  },
+  "sortTitleAZ": {
+    "message": "Títol A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Tots"
+  },
+  "loadingVault": {
+    "message": "Carregant el Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Nota actualitzada"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt actualitzat"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown copiat al porta-retalls"
+  },
+  "itemUnknownDate": {
+    "message": "Data desconeguda"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "No s'han trobat notes coincidents"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "No s'han trobat prompts coincidents"
+  },
+  "emptyNoNotes": {
+    "message": "Encara no hi ha notes desades"
+  },
+  "emptyNoPrompts": {
+    "message": "Encara no hi ha prompts desats"
+  },
+  "emptyClearFilterHint": {
+    "message": "Prova d'esborrar la cerca o el filtre d'etiquetes."
+  },
+  "emptyNotesHint": {
+    "message": "Fes clic a \"Desa la nota\" en qualsevol resposta de l'assistent a ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Fes clic a \"Desa el prompt\" en qualsevol missatge de ChatGPT o fes clic dret al text seleccionat."
+  },
+  "editTitlePlaceholder": {
+    "message": "Títol"
+  },
+  "editContentPlaceholder": {
+    "message": "Contingut..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Fixat"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Desat com a Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Variables de plantilla: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Preguntat:"
+  },
+  "showLess": {
+    "message": "Mostra'n menys"
+  },
+  "showMore": {
+    "message": "Mostra'n més"
+  },
+  "tagRemoveTitle": {
+    "message": "Fes clic per treure l'etiqueta"
+  },
+  "tagAddPlaceholder": {
+    "message": "Afegeix etiqueta(es)..."
+  },
+  "tagAddButton": {
+    "message": "Afegeix etiqueta"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Obre el xat d'origen"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Origen"
+  },
+  "itemInsertTitle": {
+    "message": "Insereix directament a l'editor de ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Insereix"
+  },
+  "itemUnpinTitle": {
+    "message": "Desfixa"
+  },
+  "itemPinTitle": {
+    "message": "Fixa a dalt"
+  },
+  "itemCancelEditTitle": {
+    "message": "Cancel·la l'edició"
+  },
+  "itemEditTitle": {
+    "message": "Edita el títol i el contingut"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Omple les variables i copia"
+  },
+  "itemCopyTextTitle": {
+    "message": "Copia el text"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Copia com a Markdown (amb metadades)"
+  },
+  "itemDownloadedMd": {
+    "message": "Fitxer .md baixat"
+  },
+  "itemExportMdTitle": {
+    "message": "Exporta com a fitxer .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Suprimeix la nota"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Suprimeix el prompt"
+  },
+  "varModalTitle": {
+    "message": "Omple les variables de la plantilla"
+  },
+  "varModalPlaceholder": {
+    "message": "Introdueix $1..."
+  },
+  "varModalPreview": {
+    "message": "Previsualització"
+  },
+  "varModalInsertBtn": {
+    "message": "Insereix a ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Copia el prompt omplert"
+  },
+  "dataModalTitle": {
+    "message": "Exporta / Importa el Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Exporta ($1 notes, $2 prompts)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Exporta còpia de seguretat JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Exporta-ho tot (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importa còpia de seguretat JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Fusiona (conserva els existents)"
+  },
+  "dataModalImportReplace": {
+    "message": "Substitueix-ho tot"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Tria un fitxer JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "S'han exportat $1 notes i $2 prompts com a JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "No s'ha pogut exportar el JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "S'han exportat $1 notes i $2 prompts com a Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "No s'ha pogut exportar el Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Fusionat! El Vault ara té $1 notes i $2 prompts."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Substituït! S'han importat $1 notes i $2 prompts."
+  },
+  "dataModalImportFailed": {
+    "message": "No s'ha pogut importar el fitxer de còpia de seguretat."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Fitxer de còpia de seguretat no vàlid: s'esperava un objecte JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "El fitxer de còpia de seguretat no conté cap nota ni prompt vàlid."
   }
 }

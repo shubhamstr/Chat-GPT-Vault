@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Upravljajte razgovorima u ChatGPT-ju kao profesionalac"
+  },
+  "untitled": {
+    "message": "Bez naslova"
+  },
+  "cancel": {
+    "message": "Odustani"
+  },
+  "save": {
+    "message": "Spremi"
+  },
+  "close": {
+    "message": "Zatvori"
+  },
+  "done": {
+    "message": "Gotovo"
+  },
+  "dismiss": {
+    "message": "Odbaci"
+  },
+  "back": {
+    "message": "Natrag"
+  },
+  "copyFailed": {
+    "message": "Kopiranje nije uspjelo"
+  },
+  "copiedToClipboard": {
+    "message": "Kopirano u međuspremnik"
+  },
+  "errorExtensionUpdated": {
+    "message": "Proširenje je ažurirano! Osvježite stranicu."
+  },
+  "storageUnavailableError": {
+    "message": "Pohrana proširenja nije dostupna. Osvježite stranicu."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Onemogućeno)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Otvorite chatgpt.com za aktivaciju)"
+  },
+  "menuSaveNote": {
+    "message": "Spremi odabir kao bilješku"
+  },
+  "menuSavePrompt": {
+    "message": "Spremi odabir kao upit"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Odabir je spremljen kao bilješka!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Odabir je spremljen kao upit!"
+  },
+  "btnSavePrompt": {
+    "message": "Spremi upit"
+  },
+  "btnSavedPrompt": {
+    "message": "Spremljeni upit"
+  },
+  "btnSaveNote": {
+    "message": "Spremi bilješku"
+  },
+  "btnSavedNote": {
+    "message": "Spremljena bilješka"
+  },
+  "btnSavedTitle": {
+    "message": "Već u ChatGPT Vault — kliknite za uređivanje naslova ili oznaka"
+  },
+  "btnCopy": {
+    "message": "Kopiraj"
+  },
+  "btnCopyTitle": {
+    "message": "Kopiraj običan tekst"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopiraj Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopiraj oblikovani Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Upit je umetnut!"
+  },
+  "errorComposerNotFound": {
+    "message": "Polje za unos u ChatGPT-u nije pronađeno."
+  },
+  "toastNoteUpdated": {
+    "message": "Bilješka je ažurirana!"
+  },
+  "toastPromptUpdated": {
+    "message": "Upit je ažuriran!"
+  },
+  "errorUpdateNote": {
+    "message": "Pogreška pri ažuriranju bilješke"
+  },
+  "errorUpdatePrompt": {
+    "message": "Pogreška pri ažuriranju upita"
+  },
+  "errorEmptyPrompt": {
+    "message": "Nije moguće spremiti prazan upit"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Već spremljeno — uredite naslov/oznake"
+  },
+  "toastPromptSaved": {
+    "message": "Upit je spremljen!"
+  },
+  "errorSavePrompt": {
+    "message": "Pogreška pri spremanju upita"
+  },
+  "errorEmptyNote": {
+    "message": "Nije moguće spremiti praznu bilješku"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Bilješka je spremljena kao Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Pogreška pri spremanju bilješke"
+  },
+  "errorNoMessagesFound": {
+    "message": "Nema pronađenih poruka za spremanje"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Na ovoj stranici nisu pronađene poruke."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Razgovor je već spremljen — uredite naslov/oznake"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 por.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Razgovor je spremljen ($1 poruka)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Pogreška pri spremanju cijelog razgovora"
+  },
+  "toastCopiedPlain": {
+    "message": "Kopirano u međuspremnik!"
+  },
+  "errorCopyText": {
+    "message": "Pogreška pri kopiranju teksta"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown je kopiran u međuspremnik!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Pogreška pri kopiranju Markdowna"
+  },
+  "toastLabelTitle": {
+    "message": "Naslov"
+  },
+  "toastLabelTags": {
+    "message": "Oznake (odvojene zarezom)"
+  },
+  "toastPlaceholderTags": {
+    "message": "npr. vodič, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Polje za unos nije pronađeno — upit je umjesto toga kopiran"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Ispuni varijable za \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Unesite vrijednost za $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Umetni upit"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Pretraži spremljene upite po naslovu, sadržaju ili oznaci..."
+  },
+  "paletteSaveThread": {
+    "message": "Spremi razgovor"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Spremi cijeli razgovor kao Markdown bilješku"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigacija · Enter Umetni · Esc Zatvori"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Još nema spremljenih upita. Kliknite \"Spremi upit\" na bilo kojoj poruci u ChatGPT-u."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Nema podudarajućih upita."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Upiti"
+  },
+  "fabTitle": {
+    "message": "Otvori birač upita za ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Bilješka je izbrisana"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Brisanje bilješke nije uspjelo"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Upit je izbrisan"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Brisanje upita nije uspjelo"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Ažuriranje bilješke nije uspjelo"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Ažuriranje upita nije uspjelo"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Nema aktivne ChatGPT kartice — upit je umjesto toga kopiran"
+  },
+  "popupNoticeInserted": {
+    "message": "Umetnuto u ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Umjesto toga kopirano — osvježite ChatGPT karticu za izravno umetanje"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Ispunjeni upit je kopiran!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault je omogućeno na ChatGPT-u"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault je pauzirano na ChatGPT-u"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Ažuriranje stanja proširenja nije uspjelo"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Prvo otvorite ChatGPT razgovor"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Razgovor je spremljen!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Osvježite ChatGPT karticu i pokušajte ponovno"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Spremi cijeli ChatGPT razgovor kao Markdown bilješku"
+  },
+  "headerExportImportTitle": {
+    "message": "Izvoz / Uvoz trezora (JSON i Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Onemogući ChatGPT Vault na ChatGPT-u"
+  },
+  "headerEnableAria": {
+    "message": "Omogući ChatGPT Vault na ChatGPT-u"
+  },
+  "headerDisableTitle": {
+    "message": "Omogućeno — kliknite za onemogućavanje na ChatGPT-u"
+  },
+  "headerEnableTitle": {
+    "message": "Onemogućeno — kliknite za omogućavanje na ChatGPT-u"
+  },
+  "pausedBannerText": {
+    "message": "Pauzirano na ChatGPT-u — gumbi na stranici i prečac su skriveni."
+  },
+  "pausedBannerEnable": {
+    "message": "Omogući"
+  },
+  "tabNotes": {
+    "message": "Bilješke"
+  },
+  "tabPrompts": {
+    "message": "Upiti"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Pretraži..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Pretraži bilješke, sadržaj ili oznake..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Pretraži upite, sadržaj ili oznake..."
+  },
+  "searchClearTitle": {
+    "message": "Očisti pretragu"
+  },
+  "sortTitle": {
+    "message": "Sortiraj stavke"
+  },
+  "sortPinnedNewest": {
+    "message": "Prikvačeno + Novo"
+  },
+  "sortNewest": {
+    "message": "Najnovije"
+  },
+  "sortOldest": {
+    "message": "Najstarije"
+  },
+  "sortTitleAZ": {
+    "message": "Naslov A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Sve"
+  },
+  "loadingVault": {
+    "message": "Učitavanje trezora..."
+  },
+  "itemNoteUpdated": {
+    "message": "Bilješka je ažurirana"
+  },
+  "itemPromptUpdated": {
+    "message": "Upit je ažuriran"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown je kopiran u međuspremnik"
+  },
+  "itemUnknownDate": {
+    "message": "Nepoznat datum"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Nema podudarajućih bilješki"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Nema podudarajućih upita"
+  },
+  "emptyNoNotes": {
+    "message": "Još nema spremljenih bilješki"
+  },
+  "emptyNoPrompts": {
+    "message": "Još nema spremljenih upita"
+  },
+  "emptyClearFilterHint": {
+    "message": "Pokušajte očistiti pretragu ili filtar oznaka."
+  },
+  "emptyNotesHint": {
+    "message": "Kliknite \"Spremi bilješku\" na bilo kojem odgovoru asistenta u ChatGPT-u."
+  },
+  "emptyPromptsHint": {
+    "message": "Kliknite \"Spremi upit\" na bilo kojoj poruci u ChatGPT-u ili kliknite desnom tipkom miša na odabrani tekst."
+  },
+  "editTitlePlaceholder": {
+    "message": "Naslov"
+  },
+  "editContentPlaceholder": {
+    "message": "Sadržaj..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Prikvačeno"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Spremljeno kao Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Varijable predloška: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Upitano:"
+  },
+  "showLess": {
+    "message": "Prikaži manje"
+  },
+  "showMore": {
+    "message": "Prikaži više"
+  },
+  "tagRemoveTitle": {
+    "message": "Kliknite za uklanjanje oznake"
+  },
+  "tagAddPlaceholder": {
+    "message": "Dodaj oznake..."
+  },
+  "tagAddButton": {
+    "message": "Dodaj oznaku"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Otvori izvorni razgovor"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Izvor"
+  },
+  "itemInsertTitle": {
+    "message": "Umetni izravno u ChatGPT polje za unos"
+  },
+  "itemInsertLabel": {
+    "message": "Umetni"
+  },
+  "itemUnpinTitle": {
+    "message": "Otkvači"
+  },
+  "itemPinTitle": {
+    "message": "Prikvači na vrh"
+  },
+  "itemCancelEditTitle": {
+    "message": "Odustani od uređivanja"
+  },
+  "itemEditTitle": {
+    "message": "Uredi naslov i sadržaj"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Ispuni varijable i kopiraj"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopiraj tekst"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopiraj kao Markdown (s metapodacima)"
+  },
+  "itemDownloadedMd": {
+    "message": "Datoteka .md je preuzeta"
+  },
+  "itemExportMdTitle": {
+    "message": "Izvezi kao .md datoteku"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Izbriši bilješku"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Izbriši upit"
+  },
+  "varModalTitle": {
+    "message": "Ispuni varijable predloška"
+  },
+  "varModalPlaceholder": {
+    "message": "Unesite $1..."
+  },
+  "varModalPreview": {
+    "message": "Pregled"
+  },
+  "varModalInsertBtn": {
+    "message": "Umetni u ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopiraj ispunjeni upit"
+  },
+  "dataModalTitle": {
+    "message": "Izvoz / Uvoz trezora"
+  },
+  "dataModalExportLabel": {
+    "message": "Izvoz ($1 bilješki, $2 upita)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Izvezi JSON sigurnosnu kopiju"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Izvezi sve (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Uvezi JSON sigurnosnu kopiju"
+  },
+  "dataModalImportMerge": {
+    "message": "Spoji (zadrži postojeće)"
+  },
+  "dataModalImportReplace": {
+    "message": "Zamijeni sve"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Odaberi JSON datoteku..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Izvezeno $1 bilješki i $2 upita kao JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Izvoz u JSON nije uspio."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Izvezeno $1 bilješki i $2 upita kao Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Izvoz u Markdown nije uspio."
+  },
+  "dataModalMergedStatus": {
+    "message": "Spojeno! Trezor sada ima $1 bilješki i $2 upita."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Zamijenjeno! Uvezeno $1 bilješki i $2 upita."
+  },
+  "dataModalImportFailed": {
+    "message": "Uvoz sigurnosne kopije nije uspio."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Nevažeća sigurnosna kopija: očekuje se JSON objekt."
+  },
+  "errorEmptyBackup": {
+    "message": "Datoteka sigurnosne kopije ne sadrži valjane bilješke ili upite."
   }
 }

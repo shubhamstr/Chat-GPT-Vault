@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "像專業人士一樣管理 ChatGPT 對話"
+  },
+  "untitled": {
+    "message": "未命名"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "close": {
+    "message": "關閉"
+  },
+  "done": {
+    "message": "完成"
+  },
+  "dismiss": {
+    "message": "關閉"
+  },
+  "back": {
+    "message": "返回"
+  },
+  "copyFailed": {
+    "message": "複製失敗"
+  },
+  "copiedToClipboard": {
+    "message": "已複製到剪貼簿"
+  },
+  "errorExtensionUpdated": {
+    "message": "擴充功能已更新！請重新整理頁面。"
+  },
+  "storageUnavailableError": {
+    "message": "擴充功能儲存空間無法使用，請重新整理頁面。"
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault（已停用）"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault（開啟 chatgpt.com 以啟用）"
+  },
+  "menuSaveNote": {
+    "message": "將選取內容儲存為筆記"
+  },
+  "menuSavePrompt": {
+    "message": "將選取內容儲存為提示詞"
+  },
+  "toastSelectionSavedNote": {
+    "message": "已將選取內容儲存為筆記！"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "已將選取內容儲存為提示詞！"
+  },
+  "btnSavePrompt": {
+    "message": "儲存提示詞"
+  },
+  "btnSavedPrompt": {
+    "message": "已儲存提示詞"
+  },
+  "btnSaveNote": {
+    "message": "儲存筆記"
+  },
+  "btnSavedNote": {
+    "message": "已儲存筆記"
+  },
+  "btnSavedTitle": {
+    "message": "已儲存在 ChatGPT Vault 中 — 點擊編輯標題或標籤"
+  },
+  "btnCopy": {
+    "message": "複製"
+  },
+  "btnCopyTitle": {
+    "message": "複製純文字"
+  },
+  "btnCopyMarkdown": {
+    "message": "複製 Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "複製帶格式的 Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "已插入提示詞！"
+  },
+  "errorComposerNotFound": {
+    "message": "找不到 ChatGPT 輸入框。"
+  },
+  "toastNoteUpdated": {
+    "message": "筆記已更新！"
+  },
+  "toastPromptUpdated": {
+    "message": "提示詞已更新！"
+  },
+  "errorUpdateNote": {
+    "message": "更新筆記時發生錯誤"
+  },
+  "errorUpdatePrompt": {
+    "message": "更新提示詞時發生錯誤"
+  },
+  "errorEmptyPrompt": {
+    "message": "無法儲存空白提示詞"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "已儲存 — 編輯標題/標籤"
+  },
+  "toastPromptSaved": {
+    "message": "提示詞已儲存！"
+  },
+  "errorSavePrompt": {
+    "message": "儲存提示詞時發生錯誤"
+  },
+  "errorEmptyNote": {
+    "message": "無法儲存空白筆記"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "已將筆記儲存為 Markdown！"
+  },
+  "errorSaveNote": {
+    "message": "儲存筆記時發生錯誤"
+  },
+  "errorNoMessagesFound": {
+    "message": "找不到可儲存的訊息"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "此頁面上找不到任何訊息。"
+  },
+  "toastThreadAlreadySaved": {
+    "message": "對話串已儲存 — 編輯標題/標籤"
+  },
+  "threadTitleWithCount": {
+    "message": "$1（$2 則訊息）"
+  },
+  "threadSavedWithCount": {
+    "message": "已儲存對話串（$1 則訊息）！"
+  },
+  "errorSaveFullThread": {
+    "message": "儲存完整對話串時發生錯誤"
+  },
+  "toastCopiedPlain": {
+    "message": "已複製到剪貼簿！"
+  },
+  "errorCopyText": {
+    "message": "複製文字時發生錯誤"
+  },
+  "toastCopiedMarkdown": {
+    "message": "已將 Markdown 複製到剪貼簿！"
+  },
+  "errorCopyMarkdown": {
+    "message": "複製 Markdown 時發生錯誤"
+  },
+  "toastLabelTitle": {
+    "message": "標題"
+  },
+  "toastLabelTags": {
+    "message": "標籤（以逗號分隔）"
+  },
+  "toastPlaceholderTags": {
+    "message": "例如: tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "找不到輸入框 — 已改為複製提示詞"
+  },
+  "paletteFillVarsTitle": {
+    "message": "填寫 \"$1\" 的變數"
+  },
+  "paletteVarPlaceholder": {
+    "message": "輸入 $1 的值..."
+  },
+  "paletteInsertPrompt": {
+    "message": "插入提示詞"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "依標題、內容或標籤搜尋已儲存的提示詞..."
+  },
+  "paletteSaveThread": {
+    "message": "儲存對話串"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "將整段對話儲存為 Markdown 筆記"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ 瀏覽 · Enter 插入 · Esc 關閉"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "尚未儲存任何提示詞。請在 ChatGPT 的任一訊息上點擊「儲存提示詞」。"
+  },
+  "paletteEmptyNoMatch": {
+    "message": "找不到符合的提示詞。"
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 個變數}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 個變數}}"
+  },
+  "fabLabel": {
+    "message": "提示詞"
+  },
+  "fabTitle": {
+    "message": "開啟 ChatGPT Vault 提示詞選擇器 ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "已刪除筆記"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "刪除筆記失敗"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "已刪除提示詞"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "刪除提示詞失敗"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "更新筆記失敗"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "更新提示詞失敗"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "沒有使用中的 ChatGPT 分頁 — 已改為複製提示詞"
+  },
+  "popupNoticeInserted": {
+    "message": "已插入到 ChatGPT！"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "已改為複製 — 重新整理 ChatGPT 分頁即可直接插入"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "已複製填入後的提示詞！"
+  },
+  "popupNoticeEnabled": {
+    "message": "已在 ChatGPT 上啟用 ChatGPT Vault"
+  },
+  "popupNoticePaused": {
+    "message": "已在 ChatGPT 上暫停 ChatGPT Vault"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "更新擴充功能狀態失敗"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "請先開啟一段 ChatGPT 對話"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "已儲存對話串！"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "請重新整理 ChatGPT 分頁後再試一次"
+  },
+  "headerSaveThreadTitle": {
+    "message": "將整段 ChatGPT 對話儲存為 Markdown 筆記"
+  },
+  "headerExportImportTitle": {
+    "message": "匯出 / 匯入 Vault（JSON 與 Markdown）"
+  },
+  "headerDisableAria": {
+    "message": "在 ChatGPT 上停用 ChatGPT Vault"
+  },
+  "headerEnableAria": {
+    "message": "在 ChatGPT 上啟用 ChatGPT Vault"
+  },
+  "headerDisableTitle": {
+    "message": "已啟用 — 點擊在 ChatGPT 上停用"
+  },
+  "headerEnableTitle": {
+    "message": "已停用 — 點擊在 ChatGPT 上啟用"
+  },
+  "pausedBannerText": {
+    "message": "已在 ChatGPT 上暫停 — 頁面按鈕與快捷鍵已隱藏。"
+  },
+  "pausedBannerEnable": {
+    "message": "啟用"
+  },
+  "tabNotes": {
+    "message": "筆記"
+  },
+  "tabPrompts": {
+    "message": "提示詞"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "搜尋..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "搜尋筆記、內容或標籤..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "搜尋提示詞、內容或標籤..."
+  },
+  "searchClearTitle": {
+    "message": "清除搜尋"
+  },
+  "sortTitle": {
+    "message": "排序項目"
+  },
+  "sortPinnedNewest": {
+    "message": "釘選 + 最新"
+  },
+  "sortNewest": {
+    "message": "最新"
+  },
+  "sortOldest": {
+    "message": "最舊"
+  },
+  "sortTitleAZ": {
+    "message": "標題 A–Z"
+  },
+  "tagFilterAll": {
+    "message": "全部"
+  },
+  "loadingVault": {
+    "message": "正在載入 Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "筆記已更新"
+  },
+  "itemPromptUpdated": {
+    "message": "提示詞已更新"
+  },
+  "itemCopiedMarkdown": {
+    "message": "已將 Markdown 複製到剪貼簿"
+  },
+  "itemUnknownDate": {
+    "message": "未知日期"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "找不到符合的筆記"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "找不到符合的提示詞"
+  },
+  "emptyNoNotes": {
+    "message": "尚未儲存任何筆記"
+  },
+  "emptyNoPrompts": {
+    "message": "尚未儲存任何提示詞"
+  },
+  "emptyClearFilterHint": {
+    "message": "請嘗試清除搜尋字詞或標籤篩選。"
+  },
+  "emptyNotesHint": {
+    "message": "在 ChatGPT 的任一助理回覆上點擊「儲存筆記」。"
+  },
+  "emptyPromptsHint": {
+    "message": "在 ChatGPT 的任一訊息上點擊「儲存提示詞」，或在選取的文字上按右鍵。"
+  },
+  "editTitlePlaceholder": {
+    "message": "標題"
+  },
+  "editContentPlaceholder": {
+    "message": "內容..."
+  },
+  "pinIndicatorTitle": {
+    "message": "已釘選"
+  },
+  "badgeMarkdownTitle": {
+    "message": "已儲存為 Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "範本變數: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "提問:"
+  },
+  "showLess": {
+    "message": "顯示較少"
+  },
+  "showMore": {
+    "message": "顯示更多"
+  },
+  "tagRemoveTitle": {
+    "message": "點擊移除標籤"
+  },
+  "tagAddPlaceholder": {
+    "message": "新增標籤..."
+  },
+  "tagAddButton": {
+    "message": "新增標籤"
+  },
+  "itemSourceLinkTitle": {
+    "message": "開啟來源對話"
+  },
+  "itemSourceLinkLabel": {
+    "message": "來源"
+  },
+  "itemInsertTitle": {
+    "message": "直接插入到 ChatGPT 輸入框"
+  },
+  "itemInsertLabel": {
+    "message": "插入"
+  },
+  "itemUnpinTitle": {
+    "message": "取消釘選"
+  },
+  "itemPinTitle": {
+    "message": "釘選到頂部"
+  },
+  "itemCancelEditTitle": {
+    "message": "取消編輯"
+  },
+  "itemEditTitle": {
+    "message": "編輯標題與內容"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "填寫變數並複製"
+  },
+  "itemCopyTextTitle": {
+    "message": "複製文字"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "複製為 Markdown（含中繼資料）"
+  },
+  "itemDownloadedMd": {
+    "message": "已下載 .md 檔案"
+  },
+  "itemExportMdTitle": {
+    "message": "匯出為 .md 檔案"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "刪除筆記"
+  },
+  "itemDeletePromptTitle": {
+    "message": "刪除提示詞"
+  },
+  "varModalTitle": {
+    "message": "填寫範本變數"
+  },
+  "varModalPlaceholder": {
+    "message": "輸入 $1..."
+  },
+  "varModalPreview": {
+    "message": "預覽"
+  },
+  "varModalInsertBtn": {
+    "message": "插入到 ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "複製填入後的提示詞"
+  },
+  "dataModalTitle": {
+    "message": "匯出 / 匯入 Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "匯出（$1 則筆記，$2 則提示詞）"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "匯出 JSON 備份"
+  },
+  "dataModalExportMdBtn": {
+    "message": "全部匯出 (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "匯入 JSON 備份"
+  },
+  "dataModalImportMerge": {
+    "message": "合併（保留現有項目）"
+  },
+  "dataModalImportReplace": {
+    "message": "全部取代"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "選擇 JSON 檔案..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "已將 $1 則筆記與 $2 則提示詞匯出為 JSON。"
+  },
+  "dataModalExportJsonFailed": {
+    "message": "匯出 JSON 失敗。"
+  },
+  "dataModalExportedMdStatus": {
+    "message": "已將 $1 則筆記與 $2 則提示詞匯出為 Markdown。"
+  },
+  "dataModalExportMdFailed": {
+    "message": "匯出 Markdown 失敗。"
+  },
+  "dataModalMergedStatus": {
+    "message": "合併完成！Vault 目前共有 $1 則筆記與 $2 則提示詞。"
+  },
+  "dataModalReplacedStatus": {
+    "message": "取代完成！已匯入 $1 則筆記與 $2 則提示詞。"
+  },
+  "dataModalImportFailed": {
+    "message": "匯入備份檔案失敗。"
+  },
+  "errorInvalidBackupObject": {
+    "message": "無效的備份檔案：需要 JSON 物件。"
+  },
+  "errorEmptyBackup": {
+    "message": "備份檔案未包含有效的筆記或提示詞。"
   }
 }

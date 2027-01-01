@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Керуйте чатами в ChatGPT як професіонал"
+  },
+  "untitled": {
+    "message": "Без назви"
+  },
+  "cancel": {
+    "message": "Скасувати"
+  },
+  "save": {
+    "message": "Зберегти"
+  },
+  "close": {
+    "message": "Закрити"
+  },
+  "done": {
+    "message": "Готово"
+  },
+  "dismiss": {
+    "message": "Приховати"
+  },
+  "back": {
+    "message": "Назад"
+  },
+  "copyFailed": {
+    "message": "Не вдалося скопіювати"
+  },
+  "copiedToClipboard": {
+    "message": "Скопійовано в буфер обміну"
+  },
+  "errorExtensionUpdated": {
+    "message": "Розширення оновлено! Будь ласка, оновіть сторінку."
+  },
+  "storageUnavailableError": {
+    "message": "Сховище розширення недоступне. Будь ласка, оновіть сторінку."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Вимкнено)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Відкрийте chatgpt.com для активації)"
+  },
+  "menuSaveNote": {
+    "message": "Зберегти виділене як нотатку"
+  },
+  "menuSavePrompt": {
+    "message": "Зберегти виділене як промпт"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Виділене збережено як нотатку!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Виділене збережено як промпт!"
+  },
+  "btnSavePrompt": {
+    "message": "Зберегти промпт"
+  },
+  "btnSavedPrompt": {
+    "message": "Промпт збережено"
+  },
+  "btnSaveNote": {
+    "message": "Зберегти нотатку"
+  },
+  "btnSavedNote": {
+    "message": "Нотатку збережено"
+  },
+  "btnSavedTitle": {
+    "message": "Уже в ChatGPT Vault — натисніть, щоб змінити назву або теги"
+  },
+  "btnCopy": {
+    "message": "Копіювати"
+  },
+  "btnCopyTitle": {
+    "message": "Копіювати звичайний текст"
+  },
+  "btnCopyMarkdown": {
+    "message": "Копіювати Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Копіювати форматований Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Промпт вставлено!"
+  },
+  "errorComposerNotFound": {
+    "message": "Не вдалося знайти поле введення ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Нотатку оновлено!"
+  },
+  "toastPromptUpdated": {
+    "message": "Промпт оновлено!"
+  },
+  "errorUpdateNote": {
+    "message": "Помилка оновлення нотатки"
+  },
+  "errorUpdatePrompt": {
+    "message": "Помилка оновлення промпта"
+  },
+  "errorEmptyPrompt": {
+    "message": "Не можна зберегти порожній промпт"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Уже збережено — змініть назву/теги"
+  },
+  "toastPromptSaved": {
+    "message": "Промпт збережено!"
+  },
+  "errorSavePrompt": {
+    "message": "Помилка збереження промпта"
+  },
+  "errorEmptyNote": {
+    "message": "Не можна зберегти порожню нотатку"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Нотатку збережено як Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Помилка збереження нотатки"
+  },
+  "errorNoMessagesFound": {
+    "message": "Не знайдено повідомлень для збереження"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "На цій сторінці не знайдено повідомлень."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Розмову вже збережено — змініть назву/теги"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 повід.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Розмову збережено ($1 повідомлень)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Помилка збереження всієї розмови"
+  },
+  "toastCopiedPlain": {
+    "message": "Скопійовано в буфер обміну!"
+  },
+  "errorCopyText": {
+    "message": "Помилка копіювання тексту"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown скопійовано в буфер обміну!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Помилка копіювання Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Назва"
+  },
+  "toastLabelTags": {
+    "message": "Теги (через кому)"
+  },
+  "toastPlaceholderTags": {
+    "message": "напр., посібник, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Поле введення не знайдено — промпт скопійовано"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Заповнити змінні для \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Введіть значення для $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Вставити промпт"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Пошук збережених промптів за назвою, текстом або тегом..."
+  },
+  "paletteSaveThread": {
+    "message": "Зберегти розмову"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Зберегти всю розмову як нотатку Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Навігація · Enter Вставити · Esc Закрити"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Ще немає збережених промптів. Натисніть «Зберегти промпт» на будь-якому повідомленні в ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Відповідних промптів не знайдено."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 змінна}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 змінн.}}"
+  },
+  "fabLabel": {
+    "message": "Промпти"
+  },
+  "fabTitle": {
+    "message": "Відкрити вибір промптів ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Нотатку видалено"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Не вдалося видалити нотатку"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Промпт видалено"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Не вдалося видалити промпт"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Не вдалося оновити нотатку"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Не вдалося оновити промпт"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Немає активної вкладки ChatGPT — промпт скопійовано"
+  },
+  "popupNoticeInserted": {
+    "message": "Вставлено в ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Скопійовано — оновіть вкладку ChatGPT для прямої вставки"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Заповнений промпт скопійовано!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault увімкнено на ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault призупинено на ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Не вдалося оновити стан розширення"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Спочатку відкрийте розмову в ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Розмову збережено!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Оновіть вкладку ChatGPT і спробуйте ще раз"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Зберегти всю розмову ChatGPT як нотатку Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Експорт / Імпорт сховища (JSON і Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Вимкнути ChatGPT Vault на ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Увімкнути ChatGPT Vault на ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Увімкнено — натисніть, щоб вимкнути на ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Вимкнено — натисніть, щоб увімкнути на ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Призупинено на ChatGPT — кнопки на сторінці та гаряча клавіша приховані."
+  },
+  "pausedBannerEnable": {
+    "message": "Увімкнути"
+  },
+  "tabNotes": {
+    "message": "Нотатки"
+  },
+  "tabPrompts": {
+    "message": "Промпти"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Пошук..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Пошук нотаток, тексту або тегів..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Пошук промптів, тексту або тегів..."
+  },
+  "searchClearTitle": {
+    "message": "Очистити пошук"
+  },
+  "sortTitle": {
+    "message": "Сортувати елементи"
+  },
+  "sortPinnedNewest": {
+    "message": "Закріплені + Нові"
+  },
+  "sortNewest": {
+    "message": "Спочатку нові"
+  },
+  "sortOldest": {
+    "message": "Спочатку старі"
+  },
+  "sortTitleAZ": {
+    "message": "Назва А–Я"
+  },
+  "tagFilterAll": {
+    "message": "Усі"
+  },
+  "loadingVault": {
+    "message": "Завантаження сховища..."
+  },
+  "itemNoteUpdated": {
+    "message": "Нотатку оновлено"
+  },
+  "itemPromptUpdated": {
+    "message": "Промпт оновлено"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown скопійовано в буфер обміну"
+  },
+  "itemUnknownDate": {
+    "message": "Невідома дата"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Відповідних нотаток не знайдено"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Відповідних промптів не знайдено"
+  },
+  "emptyNoNotes": {
+    "message": "Ще немає збережених нотаток"
+  },
+  "emptyNoPrompts": {
+    "message": "Ще немає збережених промптів"
+  },
+  "emptyClearFilterHint": {
+    "message": "Спробуйте очистити пошук або фільтр тегів."
+  },
+  "emptyNotesHint": {
+    "message": "Натисніть «Зберегти нотатку» на будь-якій відповіді асистента в ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Натисніть «Зберегти промпт» на будь-якому повідомленні в ChatGPT або клацніть правою кнопкою по виділеному тексту."
+  },
+  "editTitlePlaceholder": {
+    "message": "Назва"
+  },
+  "editContentPlaceholder": {
+    "message": "Вміст..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Закріплено"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Збережено як Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Змінні шаблону: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Запитано:"
+  },
+  "showLess": {
+    "message": "Згорнути"
+  },
+  "showMore": {
+    "message": "Показати більше"
+  },
+  "tagRemoveTitle": {
+    "message": "Натисніть, щоб видалити тег"
+  },
+  "tagAddPlaceholder": {
+    "message": "Додати теги..."
+  },
+  "tagAddButton": {
+    "message": "Додати тег"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Відкрити вихідний чат"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Джерело"
+  },
+  "itemInsertTitle": {
+    "message": "Вставити прямо в поле введення ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Вставити"
+  },
+  "itemUnpinTitle": {
+    "message": "Відкріпити"
+  },
+  "itemPinTitle": {
+    "message": "Закріпити вгорі"
+  },
+  "itemCancelEditTitle": {
+    "message": "Скасувати редагування"
+  },
+  "itemEditTitle": {
+    "message": "Редагувати назву та вміст"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Заповнити змінні та скопіювати"
+  },
+  "itemCopyTextTitle": {
+    "message": "Копіювати текст"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Копіювати як Markdown (із метаданими)"
+  },
+  "itemDownloadedMd": {
+    "message": "Файл .md завантажено"
+  },
+  "itemExportMdTitle": {
+    "message": "Експортувати як файл .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Видалити нотатку"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Видалити промпт"
+  },
+  "varModalTitle": {
+    "message": "Заповнити змінні шаблону"
+  },
+  "varModalPlaceholder": {
+    "message": "Введіть $1..."
+  },
+  "varModalPreview": {
+    "message": "Попередній перегляд"
+  },
+  "varModalInsertBtn": {
+    "message": "Вставити в ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Копіювати заповнений промпт"
+  },
+  "dataModalTitle": {
+    "message": "Експорт / Імпорт сховища"
+  },
+  "dataModalExportLabel": {
+    "message": "Експорт (нотаток: $1, промптів: $2)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Експортувати резервну копію JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Експортувати все (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Імпортувати резервну копію JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Об'єднати (зберегти наявні)"
+  },
+  "dataModalImportReplace": {
+    "message": "Замінити все"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Вибрати файл JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Експортовано нотаток: $1 та промптів: $2 у JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Не вдалося експортувати JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Експортовано нотаток: $1 та промптів: $2 у Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Не вдалося експортувати Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Об'єднано! У сховищі тепер нотаток: $1 та промптів: $2."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Замінено! Імпортовано нотаток: $1 та промптів: $2."
+  },
+  "dataModalImportFailed": {
+    "message": "Не вдалося імпортувати файл резервної копії."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Неприпустимий файл резервної копії: очікується об'єкт JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "Файл резервної копії не містить дійсних нотаток або промптів."
   }
 }

@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "נהלו צ'אטים ב-ChatGPT כמו מקצוענים"
+  },
+  "untitled": {
+    "message": "ללא כותרת"
+  },
+  "cancel": {
+    "message": "ביטול"
+  },
+  "save": {
+    "message": "שמירה"
+  },
+  "close": {
+    "message": "סגירה"
+  },
+  "done": {
+    "message": "סיום"
+  },
+  "dismiss": {
+    "message": "התעלם"
+  },
+  "back": {
+    "message": "חזרה"
+  },
+  "copyFailed": {
+    "message": "ההעתקה נכשלה"
+  },
+  "copiedToClipboard": {
+    "message": "הועתק ללוח"
+  },
+  "errorExtensionUpdated": {
+    "message": "התוסף עודכן! יש לרענן את הדף."
+  },
+  "storageUnavailableError": {
+    "message": "אחסון התוסף אינו זמין. יש לרענן את הדף."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (מושבת)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (פתח את chatgpt.com להפעלה)"
+  },
+  "menuSaveNote": {
+    "message": "שמור בחירה כהערה"
+  },
+  "menuSavePrompt": {
+    "message": "שמור בחירה כפרומפט"
+  },
+  "toastSelectionSavedNote": {
+    "message": "הבחירה נשמרה כהערה!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "הבחירה נשמרה כפרומפט!"
+  },
+  "btnSavePrompt": {
+    "message": "שמור פרומפט"
+  },
+  "btnSavedPrompt": {
+    "message": "הפרומפט נשמר"
+  },
+  "btnSaveNote": {
+    "message": "שמור הערה"
+  },
+  "btnSavedNote": {
+    "message": "ההערה נשמרה"
+  },
+  "btnSavedTitle": {
+    "message": "כבר ב-ChatGPT Vault — לחץ לעריכת הכותרת או התגיות"
+  },
+  "btnCopy": {
+    "message": "העתק"
+  },
+  "btnCopyTitle": {
+    "message": "העתק טקסט רגיל"
+  },
+  "btnCopyMarkdown": {
+    "message": "העתק Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "העתק Markdown מעוצב"
+  },
+  "toastPromptInserted": {
+    "message": "הפרומפט הוכנס!"
+  },
+  "errorComposerNotFound": {
+    "message": "תיבת הקלט של ChatGPT לא נמצאה."
+  },
+  "toastNoteUpdated": {
+    "message": "ההערה עודכנה!"
+  },
+  "toastPromptUpdated": {
+    "message": "הפרומפט עודכן!"
+  },
+  "errorUpdateNote": {
+    "message": "שגיאה בעדכון ההערה"
+  },
+  "errorUpdatePrompt": {
+    "message": "שגיאה בעדכון הפרומפט"
+  },
+  "errorEmptyPrompt": {
+    "message": "לא ניתן לשמור פרומפט ריק"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "כבר נשמר — ערוך כותרת/תגיות"
+  },
+  "toastPromptSaved": {
+    "message": "הפרומפט נשמר!"
+  },
+  "errorSavePrompt": {
+    "message": "שגיאה בשמירת הפרומפט"
+  },
+  "errorEmptyNote": {
+    "message": "לא ניתן לשמור הערה ריקה"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "ההערה נשמרה כ-Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "שגיאה בשמירת ההערה"
+  },
+  "errorNoMessagesFound": {
+    "message": "לא נמצאו הודעות לשמירה"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "לא נמצאו הודעות בדף זה."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "השיחה כבר נשמרה — ערוך כותרת/תגיות"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 הודעות)"
+  },
+  "threadSavedWithCount": {
+    "message": "השיחה נשמרה ($1 הודעות)!"
+  },
+  "errorSaveFullThread": {
+    "message": "שגיאה בשמירת השיחה המלאה"
+  },
+  "toastCopiedPlain": {
+    "message": "הועתק ללוח!"
+  },
+  "errorCopyText": {
+    "message": "שגיאה בהעתקת הטקסט"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown הועתק ללוח!"
+  },
+  "errorCopyMarkdown": {
+    "message": "שגיאה בהעתקת Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "כותרת"
+  },
+  "toastLabelTags": {
+    "message": "תגיות (מופרדות בפסיק)"
+  },
+  "toastPlaceholderTags": {
+    "message": "לדוגמה: tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "תיבת הכתיבה לא נמצאה — הפרומפט הועתק במקום זאת"
+  },
+  "paletteFillVarsTitle": {
+    "message": "מלא משתנים עבור \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "הזן ערך עבור $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "הכנס פרומפט"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "חפש פרומפטים שמורים לפי כותרת, תוכן או תגית..."
+  },
+  "paletteSaveThread": {
+    "message": "שמור שיחה"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "שמור את השיחה המלאה כהערת Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ ניווט · Enter הכנסה · Esc סגירה"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "עדיין לא נשמרו פרומפטים. לחץ על \"שמור פרומפט\" בכל הודעה ב-ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "לא נמצאו פרומפטים תואמים."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 משתנה}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 משתנים}}"
+  },
+  "fabLabel": {
+    "message": "פרומפטים"
+  },
+  "fabTitle": {
+    "message": "פתח את בוחר הפרומפטים של ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "ההערה נמחקה"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "מחיקת ההערה נכשלה"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "הפרומפט נמחק"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "מחיקת הפרומפט נכשלה"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "עדכון ההערה נכשל"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "עדכון הפרומפט נכשל"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "אין כרטיסיית ChatGPT פעילה — הפרומפט הועתק במקום זאת"
+  },
+  "popupNoticeInserted": {
+    "message": "הוכנס ל-ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "הועתק במקום זאת — רענן את כרטיסיית ChatGPT להכנסה ישירה"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "הפרומפט הממולא הועתק!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault הופעל ב-ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault הושהה ב-ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "עדכון מצב התוסף נכשל"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "פתח תחילה שיחת ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "השיחה נשמרה!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "רענן את כרטיסיית ChatGPT ונסה שוב"
+  },
+  "headerSaveThreadTitle": {
+    "message": "שמור את כל שיחת ה-ChatGPT כהערת Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "ייצוא / ייבוא של Vault (JSON ו-Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "השבת את ChatGPT Vault ב-ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "הפעל את ChatGPT Vault ב-ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "מופעל — לחץ להשבתה ב-ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "מושבת — לחץ להפעלה ב-ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "מושהה ב-ChatGPT — כפתורי הדף והקיצור מוסתרים."
+  },
+  "pausedBannerEnable": {
+    "message": "הפעל"
+  },
+  "tabNotes": {
+    "message": "הערות"
+  },
+  "tabPrompts": {
+    "message": "פרומפטים"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "חיפוש..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "חפש הערות, תוכן או תגיות..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "חפש פרומפטים, תוכן או תגיות..."
+  },
+  "searchClearTitle": {
+    "message": "נקה חיפוש"
+  },
+  "sortTitle": {
+    "message": "מיין פריטים"
+  },
+  "sortPinnedNewest": {
+    "message": "נעוצים + חדש"
+  },
+  "sortNewest": {
+    "message": "החדש ביותר"
+  },
+  "sortOldest": {
+    "message": "הישן ביותר"
+  },
+  "sortTitleAZ": {
+    "message": "כותרת A–Z"
+  },
+  "tagFilterAll": {
+    "message": "הכול"
+  },
+  "loadingVault": {
+    "message": "טוען את Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "ההערה עודכנה"
+  },
+  "itemPromptUpdated": {
+    "message": "הפרומפט עודכן"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown הועתק ללוח"
+  },
+  "itemUnknownDate": {
+    "message": "תאריך לא ידוע"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "לא נמצאו הערות תואמות"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "לא נמצאו פרומפטים תואמים"
+  },
+  "emptyNoNotes": {
+    "message": "עדיין לא נשמרו הערות"
+  },
+  "emptyNoPrompts": {
+    "message": "עדיין לא נשמרו פרומפטים"
+  },
+  "emptyClearFilterHint": {
+    "message": "נסה לנקות את החיפוש או מסנן התגיות."
+  },
+  "emptyNotesHint": {
+    "message": "לחץ על \"שמור הערה\" בכל תשובת עוזר ב-ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "לחץ על \"שמור פרומפט\" בכל הודעה ב-ChatGPT, או לחץ לחיצה ימנית על טקסט נבחר."
+  },
+  "editTitlePlaceholder": {
+    "message": "כותרת"
+  },
+  "editContentPlaceholder": {
+    "message": "תוכן..."
+  },
+  "pinIndicatorTitle": {
+    "message": "נעוץ"
+  },
+  "badgeMarkdownTitle": {
+    "message": "נשמר כ-Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "משתני תבנית: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "נשאל:"
+  },
+  "showLess": {
+    "message": "הצג פחות"
+  },
+  "showMore": {
+    "message": "הצג עוד"
+  },
+  "tagRemoveTitle": {
+    "message": "לחץ להסרת התגית"
+  },
+  "tagAddPlaceholder": {
+    "message": "הוסף תגית..."
+  },
+  "tagAddButton": {
+    "message": "הוסף תגית"
+  },
+  "itemSourceLinkTitle": {
+    "message": "פתח שיחת מקור"
+  },
+  "itemSourceLinkLabel": {
+    "message": "מקור"
+  },
+  "itemInsertTitle": {
+    "message": "הכנס ישירות לתיבת הכתיבה של ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "הכנס"
+  },
+  "itemUnpinTitle": {
+    "message": "בטל נעיצה"
+  },
+  "itemPinTitle": {
+    "message": "נעץ לראש"
+  },
+  "itemCancelEditTitle": {
+    "message": "בטל עריכה"
+  },
+  "itemEditTitle": {
+    "message": "ערוך כותרת ותוכן"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "מלא משתנים והעתק"
+  },
+  "itemCopyTextTitle": {
+    "message": "העתק טקסט"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "העתק כ-Markdown (עם מטא-דאטה)"
+  },
+  "itemDownloadedMd": {
+    "message": "קובץ .md הורד"
+  },
+  "itemExportMdTitle": {
+    "message": "ייצא כקובץ .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "מחק הערה"
+  },
+  "itemDeletePromptTitle": {
+    "message": "מחק פרומפט"
+  },
+  "varModalTitle": {
+    "message": "מלא משתני תבנית"
+  },
+  "varModalPlaceholder": {
+    "message": "הזן $1..."
+  },
+  "varModalPreview": {
+    "message": "תצוגה מקדימה"
+  },
+  "varModalInsertBtn": {
+    "message": "הכנס ל-ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "העתק פרומפט ממולא"
+  },
+  "dataModalTitle": {
+    "message": "ייצוא / ייבוא של Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "ייצוא ($1 הערות, $2 פרומפטים)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "ייצא גיבוי JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "ייצא הכול (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "ייבא גיבוי JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "מזג (שמור קיימים)"
+  },
+  "dataModalImportReplace": {
+    "message": "החלף הכול"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "בחר קובץ JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "יוצאו $1 הערות ו-$2 פרומפטים כ-JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "ייצוא ה-JSON נכשל."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "יוצאו $1 הערות ו-$2 פרומפטים כ-Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "ייצוא ה-Markdown נכשל."
+  },
+  "dataModalMergedStatus": {
+    "message": "מוזג! ב-Vault יש כעת $1 הערות ו-$2 פרומפטים."
+  },
+  "dataModalReplacedStatus": {
+    "message": "הוחלף! יובאו $1 הערות ו-$2 פרומפטים."
+  },
+  "dataModalImportFailed": {
+    "message": "ייבוא קובץ הגיבוי נכשל."
+  },
+  "errorInvalidBackupObject": {
+    "message": "קובץ גיבוי לא תקין: נדרש אובייקט JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "קובץ הגיבוי אינו מכיל הערות או פרומפטים תקינים."
   }
 }

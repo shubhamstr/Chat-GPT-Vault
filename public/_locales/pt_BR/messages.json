@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Gerencie chats no ChatGPT como um profissional"
+  },
+  "untitled": {
+    "message": "Sem título"
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "save": {
+    "message": "Salvar"
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "done": {
+    "message": "Concluído"
+  },
+  "dismiss": {
+    "message": "Dispensar"
+  },
+  "back": {
+    "message": "Voltar"
+  },
+  "copyFailed": {
+    "message": "Falha ao copiar"
+  },
+  "copiedToClipboard": {
+    "message": "Copiado para a área de transferência"
+  },
+  "errorExtensionUpdated": {
+    "message": "Extensão atualizada! Recarregue a página."
+  },
+  "storageUnavailableError": {
+    "message": "Armazenamento da extensão indisponível. Recarregue a página."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Desativado)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Abra chatgpt.com para ativar)"
+  },
+  "menuSaveNote": {
+    "message": "Salvar seleção como Nota"
+  },
+  "menuSavePrompt": {
+    "message": "Salvar seleção como Prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Seleção salva como Nota!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Seleção salva como Prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Salvar Prompt"
+  },
+  "btnSavedPrompt": {
+    "message": "Prompt Salvo"
+  },
+  "btnSaveNote": {
+    "message": "Salvar Nota"
+  },
+  "btnSavedNote": {
+    "message": "Nota Salva"
+  },
+  "btnSavedTitle": {
+    "message": "Já está no ChatGPT Vault — clique para editar título ou tags"
+  },
+  "btnCopy": {
+    "message": "Copiar"
+  },
+  "btnCopyTitle": {
+    "message": "Copiar texto simples"
+  },
+  "btnCopyMarkdown": {
+    "message": "Copiar Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Copiar Markdown formatado"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt inserido!"
+  },
+  "errorComposerNotFound": {
+    "message": "Não foi possível encontrar a caixa de entrada do ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Nota atualizada!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt atualizado!"
+  },
+  "errorUpdateNote": {
+    "message": "Erro ao atualizar nota"
+  },
+  "errorUpdatePrompt": {
+    "message": "Erro ao atualizar prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "Não é possível salvar um prompt vazio"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Já salvo — edite o título/tags"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt salvo!"
+  },
+  "errorSavePrompt": {
+    "message": "Erro ao salvar prompt"
+  },
+  "errorEmptyNote": {
+    "message": "Não é possível salvar uma nota vazia"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Nota salva como Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Erro ao salvar nota"
+  },
+  "errorNoMessagesFound": {
+    "message": "Nenhuma mensagem encontrada para salvar"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Nenhuma mensagem encontrada nesta página."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Conversa já salva — edite o título/tags"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 msgs)"
+  },
+  "threadSavedWithCount": {
+    "message": "Conversa salva ($1 mensagens)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Erro ao salvar a conversa completa"
+  },
+  "toastCopiedPlain": {
+    "message": "Copiado para a área de transferência!"
+  },
+  "errorCopyText": {
+    "message": "Erro ao copiar texto"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown copiado para a área de transferência!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Erro ao copiar Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Título"
+  },
+  "toastLabelTags": {
+    "message": "Tags (separadas por vírgula)"
+  },
+  "toastPlaceholderTags": {
+    "message": "ex.: tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Campo de texto não encontrado — prompt copiado em vez disso"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Preencher variáveis para \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Digite o valor para $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Inserir Prompt"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Buscar prompts salvos por título, conteúdo ou tag..."
+  },
+  "paletteSaveThread": {
+    "message": "Salvar Conversa"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Salvar toda a conversa como uma nota em Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navegar · Enter Inserir · Esc Fechar"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Nenhum prompt salvo ainda. Clique em \"Salvar Prompt\" em qualquer mensagem no ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Nenhum prompt correspondente encontrado."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 variável}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 variáveis}}"
+  },
+  "fabLabel": {
+    "message": "Prompts"
+  },
+  "fabTitle": {
+    "message": "Abrir Seletor de Prompts do ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Nota excluída"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Falha ao excluir nota"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt excluído"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Falha ao excluir prompt"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Falha ao atualizar nota"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Falha ao atualizar prompt"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Nenhuma aba ativa do ChatGPT — prompt copiado em vez disso"
+  },
+  "popupNoticeInserted": {
+    "message": "Inserido no ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Copiado em vez disso — recarregue a aba do ChatGPT para inserir diretamente"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Prompt preenchido copiado!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault ativado no ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault pausado no ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Falha ao atualizar o estado da extensão"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Abra uma conversa do ChatGPT primeiro"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Conversa salva!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Recarregue a aba do ChatGPT e tente novamente"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Salvar toda a conversa do ChatGPT como nota em Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Exportar / Importar Vault (JSON e Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Desativar ChatGPT Vault no ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Ativar ChatGPT Vault no ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Ativado — clique para desativar no ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Desativado — clique para ativar no ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Pausado no ChatGPT — botões na página e atalho estão ocultos."
+  },
+  "pausedBannerEnable": {
+    "message": "Ativar"
+  },
+  "tabNotes": {
+    "message": "Notas"
+  },
+  "tabPrompts": {
+    "message": "Prompts"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Buscar..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Buscar notas, conteúdo ou tags..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Buscar prompts, conteúdo ou tags..."
+  },
+  "searchClearTitle": {
+    "message": "Limpar busca"
+  },
+  "sortTitle": {
+    "message": "Ordenar itens"
+  },
+  "sortPinnedNewest": {
+    "message": "Fixados + Recentes"
+  },
+  "sortNewest": {
+    "message": "Mais recentes"
+  },
+  "sortOldest": {
+    "message": "Mais antigos"
+  },
+  "sortTitleAZ": {
+    "message": "Título A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Todos"
+  },
+  "loadingVault": {
+    "message": "Carregando Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Nota atualizada"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt atualizado"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown copiado para a área de transferência"
+  },
+  "itemUnknownDate": {
+    "message": "Data desconhecida"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Nenhuma nota correspondente encontrada"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Nenhum prompt correspondente encontrado"
+  },
+  "emptyNoNotes": {
+    "message": "Nenhuma nota salva ainda"
+  },
+  "emptyNoPrompts": {
+    "message": "Nenhum prompt salvo ainda"
+  },
+  "emptyClearFilterHint": {
+    "message": "Tente limpar sua busca ou filtro de tags."
+  },
+  "emptyNotesHint": {
+    "message": "Clique em \"Salvar Nota\" em qualquer resposta do assistente no ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Clique em \"Salvar Prompt\" em qualquer mensagem no ChatGPT ou clique com o botão direito no texto selecionado."
+  },
+  "editTitlePlaceholder": {
+    "message": "Título"
+  },
+  "editContentPlaceholder": {
+    "message": "Conteúdo..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Fixado"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Salvo como Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Variáveis de modelo: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Perguntado:"
+  },
+  "showLess": {
+    "message": "Mostrar menos"
+  },
+  "showMore": {
+    "message": "Mostrar mais"
+  },
+  "tagRemoveTitle": {
+    "message": "Clique para remover a tag"
+  },
+  "tagAddPlaceholder": {
+    "message": "Adicionar tag(s)..."
+  },
+  "tagAddButton": {
+    "message": "Adicionar Tag"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Abrir conversa de origem"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Origem"
+  },
+  "itemInsertTitle": {
+    "message": "Inserir diretamente no campo do ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Inserir"
+  },
+  "itemUnpinTitle": {
+    "message": "Desafixar"
+  },
+  "itemPinTitle": {
+    "message": "Fixar no topo"
+  },
+  "itemCancelEditTitle": {
+    "message": "Cancelar edição"
+  },
+  "itemEditTitle": {
+    "message": "Editar título e conteúdo"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Preencher variáveis e copiar"
+  },
+  "itemCopyTextTitle": {
+    "message": "Copiar texto"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Copiar como Markdown (com metadados)"
+  },
+  "itemDownloadedMd": {
+    "message": "Arquivo .md baixado"
+  },
+  "itemExportMdTitle": {
+    "message": "Exportar como arquivo .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Excluir nota"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Excluir prompt"
+  },
+  "varModalTitle": {
+    "message": "Preencher variáveis de modelo"
+  },
+  "varModalPlaceholder": {
+    "message": "Digite $1..."
+  },
+  "varModalPreview": {
+    "message": "Pré-visualização"
+  },
+  "varModalInsertBtn": {
+    "message": "Inserir no ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Copiar Prompt Preenchido"
+  },
+  "dataModalTitle": {
+    "message": "Exportar / Importar Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Exportar ($1 notas, $2 prompts)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Exportar Backup JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Exportar Tudo (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importar Backup JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Mesclar (manter existentes)"
+  },
+  "dataModalImportReplace": {
+    "message": "Substituir tudo"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Escolher arquivo JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Exportados $1 notas e $2 prompts como JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Falha ao exportar JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Exportados $1 notas e $2 prompts como Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Falha ao exportar Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Mesclado! O Vault agora tem $1 notas e $2 prompts."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Substituído! Importados $1 notas e $2 prompts."
+  },
+  "dataModalImportFailed": {
+    "message": "Falha ao importar arquivo de backup."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Arquivo de backup inválido: esperado um objeto JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "O arquivo de backup não contém notas ou prompts válidos."
   }
 }

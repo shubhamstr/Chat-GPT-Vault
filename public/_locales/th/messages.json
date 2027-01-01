@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "จัดการแชทใน ChatGPT อย่างมืออาชีพ"
+  },
+  "untitled": {
+    "message": "ไม่มีชื่อ"
+  },
+  "cancel": {
+    "message": "ยกเลิก"
+  },
+  "save": {
+    "message": "บันทึก"
+  },
+  "close": {
+    "message": "ปิด"
+  },
+  "done": {
+    "message": "เสร็จสิ้น"
+  },
+  "dismiss": {
+    "message": "ปิด"
+  },
+  "back": {
+    "message": "กลับ"
+  },
+  "copyFailed": {
+    "message": "คัดลอกไม่สำเร็จ"
+  },
+  "copiedToClipboard": {
+    "message": "คัดลอกไปยังคลิปบอร์ดแล้ว"
+  },
+  "errorExtensionUpdated": {
+    "message": "อัปเดตส่วนขยายแล้ว! โปรดรีเฟรชหน้าเว็บ"
+  },
+  "storageUnavailableError": {
+    "message": "พื้นที่จัดเก็บของส่วนขยายไม่พร้อมใช้งาน โปรดรีเฟรชหน้าเว็บ"
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (ปิดใช้งานอยู่)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (เปิด chatgpt.com เพื่อเปิดใช้งาน)"
+  },
+  "menuSaveNote": {
+    "message": "บันทึกข้อความที่เลือกเป็นโน้ต"
+  },
+  "menuSavePrompt": {
+    "message": "บันทึกข้อความที่เลือกเป็นพรอมต์"
+  },
+  "toastSelectionSavedNote": {
+    "message": "บันทึกข้อความที่เลือกเป็นโน้ตแล้ว!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "บันทึกข้อความที่เลือกเป็นพรอมต์แล้ว!"
+  },
+  "btnSavePrompt": {
+    "message": "บันทึกพรอมต์"
+  },
+  "btnSavedPrompt": {
+    "message": "พรอมต์ที่บันทึกไว้"
+  },
+  "btnSaveNote": {
+    "message": "บันทึกโน้ต"
+  },
+  "btnSavedNote": {
+    "message": "โน้ตที่บันทึกไว้"
+  },
+  "btnSavedTitle": {
+    "message": "อยู่ใน ChatGPT Vault แล้ว — คลิกเพื่อแก้ไขชื่อหรือแท็ก"
+  },
+  "btnCopy": {
+    "message": "คัดลอก"
+  },
+  "btnCopyTitle": {
+    "message": "คัดลอกข้อความธรรมดา"
+  },
+  "btnCopyMarkdown": {
+    "message": "คัดลอก Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "คัดลอก Markdown แบบจัดรูปแบบ"
+  },
+  "toastPromptInserted": {
+    "message": "แทรกพรอมต์แล้ว!"
+  },
+  "errorComposerNotFound": {
+    "message": "ไม่พบช่องป้อนข้อความของ ChatGPT"
+  },
+  "toastNoteUpdated": {
+    "message": "อัปเดตโน้ตแล้ว!"
+  },
+  "toastPromptUpdated": {
+    "message": "อัปเดตพรอมต์แล้ว!"
+  },
+  "errorUpdateNote": {
+    "message": "เกิดข้อผิดพลาดในการอัปเดตโน้ต"
+  },
+  "errorUpdatePrompt": {
+    "message": "เกิดข้อผิดพลาดในการอัปเดตพรอมต์"
+  },
+  "errorEmptyPrompt": {
+    "message": "ไม่สามารถบันทึกพรอมต์ที่ว่างเปล่าได้"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "บันทึกแล้ว — แก้ไขชื่อ/แท็ก"
+  },
+  "toastPromptSaved": {
+    "message": "บันทึกพรอมต์แล้ว!"
+  },
+  "errorSavePrompt": {
+    "message": "เกิดข้อผิดพลาดในการบันทึกพรอมต์"
+  },
+  "errorEmptyNote": {
+    "message": "ไม่สามารถบันทึกโน้ตที่ว่างเปล่าได้"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "บันทึกโน้ตเป็น Markdown แล้ว!"
+  },
+  "errorSaveNote": {
+    "message": "เกิดข้อผิดพลาดในการบันทึกโน้ต"
+  },
+  "errorNoMessagesFound": {
+    "message": "ไม่พบข้อความที่จะบันทึก"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "ไม่พบข้อความในหน้านี้"
+  },
+  "toastThreadAlreadySaved": {
+    "message": "บันทึกเธรดไว้แล้ว — แก้ไขชื่อ/แท็ก"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 ข้อความ)"
+  },
+  "threadSavedWithCount": {
+    "message": "บันทึกเธรดแล้ว ($1 ข้อความ)!"
+  },
+  "errorSaveFullThread": {
+    "message": "เกิดข้อผิดพลาดในการบันทึกเธรดทั้งหมด"
+  },
+  "toastCopiedPlain": {
+    "message": "คัดลอกไปยังคลิปบอร์ดแล้ว!"
+  },
+  "errorCopyText": {
+    "message": "เกิดข้อผิดพลาดในการคัดลอกข้อความ"
+  },
+  "toastCopiedMarkdown": {
+    "message": "คัดลอก Markdown ไปยังคลิปบอร์ดแล้ว!"
+  },
+  "errorCopyMarkdown": {
+    "message": "เกิดข้อผิดพลาดในการคัดลอก Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "ชื่อเรื่อง"
+  },
+  "toastLabelTags": {
+    "message": "แท็ก (คั่นด้วยจุลภาค)"
+  },
+  "toastPlaceholderTags": {
+    "message": "เช่น tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "ไม่พบช่องป้อนข้อความ — คัดลอกพรอมต์แทนแล้ว"
+  },
+  "paletteFillVarsTitle": {
+    "message": "กรอกตัวแปรสำหรับ \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "ป้อนค่าสำหรับ $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "แทรกพรอมต์"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "ค้นหาพรอมต์ที่บันทึกไว้ตามชื่อ เนื้อหา หรือแท็ก..."
+  },
+  "paletteSaveThread": {
+    "message": "บันทึกเธรด"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "บันทึกการสนทนาทั้งหมดเป็นโน้ต Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ เลื่อน · Enter แทรก · Esc ปิด"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "ยังไม่มีพรอมต์ที่บันทึกไว้ คลิก \"บันทึกพรอมต์\" บนข้อความใดก็ได้ใน ChatGPT"
+  },
+  "paletteEmptyNoMatch": {
+    "message": "ไม่พบพรอมต์ที่ตรงกัน"
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 ตัวแปร}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 ตัวแปร}}"
+  },
+  "fabLabel": {
+    "message": "พรอมต์"
+  },
+  "fabTitle": {
+    "message": "เปิดตัวเลือกพรอมต์ ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "ลบโน้ตแล้ว"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "ลบโน้ตไม่สำเร็จ"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "ลบพรอมต์แล้ว"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "ลบพรอมต์ไม่สำเร็จ"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "อัปเดตโน้ตไม่สำเร็จ"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "อัปเดตพรอมต์ไม่สำเร็จ"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "ไม่มีแท็บ ChatGPT ที่ใช้งานอยู่ — คัดลอกพรอมต์แทนแล้ว"
+  },
+  "popupNoticeInserted": {
+    "message": "แทรกลงใน ChatGPT แล้ว!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "คัดลอกแทนแล้ว — รีเฟรชแท็บ ChatGPT เพื่อแทรกโดยตรง"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "คัดลอกพรอมต์ที่กรอกแล้ว!"
+  },
+  "popupNoticeEnabled": {
+    "message": "เปิดใช้งาน ChatGPT Vault บน ChatGPT แล้ว"
+  },
+  "popupNoticePaused": {
+    "message": "หยุดพัก ChatGPT Vault บน ChatGPT ชั่วคราวแล้ว"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "อัปเดตสถานะส่วนขยายไม่สำเร็จ"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "โปรดเปิดการสนทนา ChatGPT ก่อน"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "บันทึกเธรดแล้ว!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "รีเฟรชแท็บ ChatGPT แล้วลองอีกครั้ง"
+  },
+  "headerSaveThreadTitle": {
+    "message": "บันทึกการสนทนา ChatGPT ทั้งหมดเป็นโน้ต Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "ส่งออก / นำเข้า Vault (JSON และ Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ปิดใช้งาน ChatGPT Vault บน ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "เปิดใช้งาน ChatGPT Vault บน ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "เปิดใช้งานอยู่ — คลิกเพื่อปิดใช้งานบน ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "ปิดใช้งานอยู่ — คลิกเพื่อเปิดใช้งานบน ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "หยุดพักบน ChatGPT ชั่วคราว — ปุ่มบนหน้าเว็บและทางลัดถูกซ่อนอยู่"
+  },
+  "pausedBannerEnable": {
+    "message": "เปิดใช้งาน"
+  },
+  "tabNotes": {
+    "message": "โน้ต"
+  },
+  "tabPrompts": {
+    "message": "พรอมต์"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "ค้นหา..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "ค้นหาโน้ต เนื้อหา หรือแท็ก..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "ค้นหาพรอมต์ เนื้อหา หรือแท็ก..."
+  },
+  "searchClearTitle": {
+    "message": "ล้างการค้นหา"
+  },
+  "sortTitle": {
+    "message": "เรียงลำดับ"
+  },
+  "sortPinnedNewest": {
+    "message": "ปักหมุด + ใหม่สุด"
+  },
+  "sortNewest": {
+    "message": "ใหม่สุด"
+  },
+  "sortOldest": {
+    "message": "เก่าสุด"
+  },
+  "sortTitleAZ": {
+    "message": "ชื่อ A–Z"
+  },
+  "tagFilterAll": {
+    "message": "ทั้งหมด"
+  },
+  "loadingVault": {
+    "message": "กำลังโหลด Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "อัปเดตโน้ตแล้ว"
+  },
+  "itemPromptUpdated": {
+    "message": "อัปเดตพรอมต์แล้ว"
+  },
+  "itemCopiedMarkdown": {
+    "message": "คัดลอก Markdown ไปยังคลิปบอร์ดแล้ว"
+  },
+  "itemUnknownDate": {
+    "message": "ไม่ทราบวันที่"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "ไม่พบโน้ตที่ตรงกัน"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "ไม่พบพรอมต์ที่ตรงกัน"
+  },
+  "emptyNoNotes": {
+    "message": "ยังไม่มีโน้ตที่บันทึกไว้"
+  },
+  "emptyNoPrompts": {
+    "message": "ยังไม่มีพรอมต์ที่บันทึกไว้"
+  },
+  "emptyClearFilterHint": {
+    "message": "ลองล้างคำค้นหาหรือตัวกรองแท็กของคุณ"
+  },
+  "emptyNotesHint": {
+    "message": "คลิก \"บันทึกโน้ต\" บนคำตอบของผู้ช่วยใน ChatGPT"
+  },
+  "emptyPromptsHint": {
+    "message": "คลิก \"บันทึกพรอมต์\" บนข้อความใดก็ได้ใน ChatGPT หรือคลิกขวาที่ข้อความที่เลือก"
+  },
+  "editTitlePlaceholder": {
+    "message": "ชื่อเรื่อง"
+  },
+  "editContentPlaceholder": {
+    "message": "เนื้อหา..."
+  },
+  "pinIndicatorTitle": {
+    "message": "ปักหมุดแล้ว"
+  },
+  "badgeMarkdownTitle": {
+    "message": "บันทึกเป็น Markdown แล้ว"
+  },
+  "badgeVarsTitle": {
+    "message": "ตัวแปรเทมเพลต: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "ถาม:"
+  },
+  "showLess": {
+    "message": "แสดงน้อยลง"
+  },
+  "showMore": {
+    "message": "แสดงเพิ่มเติม"
+  },
+  "tagRemoveTitle": {
+    "message": "คลิกเพื่อลบแท็ก"
+  },
+  "tagAddPlaceholder": {
+    "message": "เพิ่มแท็ก..."
+  },
+  "tagAddButton": {
+    "message": "เพิ่มแท็ก"
+  },
+  "itemSourceLinkTitle": {
+    "message": "เปิดแชทต้นฉบับ"
+  },
+  "itemSourceLinkLabel": {
+    "message": "แหล่งที่มา"
+  },
+  "itemInsertTitle": {
+    "message": "แทรกลงในช่องป้อนข้อความของ ChatGPT โดยตรง"
+  },
+  "itemInsertLabel": {
+    "message": "แทรก"
+  },
+  "itemUnpinTitle": {
+    "message": "เลิกปักหมุด"
+  },
+  "itemPinTitle": {
+    "message": "ปักหมุดไว้ด้านบน"
+  },
+  "itemCancelEditTitle": {
+    "message": "ยกเลิกการแก้ไข"
+  },
+  "itemEditTitle": {
+    "message": "แก้ไขชื่อเรื่องและเนื้อหา"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "กรอกตัวแปรและคัดลอก"
+  },
+  "itemCopyTextTitle": {
+    "message": "คัดลอกข้อความ"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "คัดลอกเป็น Markdown (พร้อมข้อมูลเมตา)"
+  },
+  "itemDownloadedMd": {
+    "message": "ดาวน์โหลดไฟล์ .md แล้ว"
+  },
+  "itemExportMdTitle": {
+    "message": "ส่งออกเป็นไฟล์ .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "ลบโน้ต"
+  },
+  "itemDeletePromptTitle": {
+    "message": "ลบพรอมต์"
+  },
+  "varModalTitle": {
+    "message": "กรอกตัวแปรเทมเพลต"
+  },
+  "varModalPlaceholder": {
+    "message": "ป้อน $1..."
+  },
+  "varModalPreview": {
+    "message": "ตัวอย่าง"
+  },
+  "varModalInsertBtn": {
+    "message": "แทรกลงใน ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "คัดลอกพรอมต์ที่กรอกแล้ว"
+  },
+  "dataModalTitle": {
+    "message": "ส่งออก / นำเข้า Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "ส่งออก ($1 โน้ต, $2 พรอมต์)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "ส่งออกข้อมูลสำรอง JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "ส่งออกทั้งหมด (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "นำเข้าข้อมูลสำรอง JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "ผสาน (เก็บข้อมูลเดิมไว้)"
+  },
+  "dataModalImportReplace": {
+    "message": "แทนที่ทั้งหมด"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "เลือกไฟล์ JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "ส่งออก $1 โน้ต และ $2 พรอมต์ เป็น JSON แล้ว"
+  },
+  "dataModalExportJsonFailed": {
+    "message": "ส่งออก JSON ไม่สำเร็จ"
+  },
+  "dataModalExportedMdStatus": {
+    "message": "ส่งออก $1 โน้ต และ $2 พรอมต์ เป็น Markdown แล้ว"
+  },
+  "dataModalExportMdFailed": {
+    "message": "ส่งออก Markdown ไม่สำเร็จ"
+  },
+  "dataModalMergedStatus": {
+    "message": "ผสานแล้ว! ขณะนี้ Vault มี $1 โน้ต และ $2 พรอมต์"
+  },
+  "dataModalReplacedStatus": {
+    "message": "แทนที่แล้ว! นำเข้า $1 โน้ต และ $2 พรอมต์"
+  },
+  "dataModalImportFailed": {
+    "message": "นำเข้าไฟล์สำรองไม่สำเร็จ"
+  },
+  "errorInvalidBackupObject": {
+    "message": "ไฟล์สำรองไม่ถูกต้อง: ต้องเป็นออบเจ็กต์ JSON"
+  },
+  "errorEmptyBackup": {
+    "message": "ไฟล์สำรองไม่มีโน้ตหรือพรอมต์ที่ถูกต้อง"
   }
 }

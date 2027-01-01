@@ -13,6 +13,7 @@ import {
 } from "./commandPalette";
 import { getExtensionEnabled, onExtensionEnabledChanged } from "../services/storage";
 import { showToast } from "../utils/toast";
+import { t } from "../utils/i18n";
 import type { ExtensionMessage, ExtensionResponse } from "../types";
 
 const STYLE_ID = "chatgpt-workspace-content-styles";
@@ -173,10 +174,10 @@ function registerMessageListener() {
             if (message.type === "INSERT_PROMPT") {
                 const inserted = insertTextIntoComposer(message.text);
                 if (inserted) {
-                    showToast("Prompt inserted!", { type: "success", duration: 1800 });
+                    showToast(t("toastPromptInserted"), { type: "success", duration: 1800 });
                     sendResponse({ ok: true });
                 } else {
-                    sendResponse({ ok: false, error: "Could not find ChatGPT input box." });
+                    sendResponse({ ok: false, error: t("errorComposerNotFound") });
                 }
                 return false;
             }

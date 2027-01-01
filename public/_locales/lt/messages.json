@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Tvarkykite ChatGPT pokalbius kaip profesionalas"
+  },
+  "untitled": {
+    "message": "Be pavadinimo"
+  },
+  "cancel": {
+    "message": "Atšaukti"
+  },
+  "save": {
+    "message": "Išsaugoti"
+  },
+  "close": {
+    "message": "Uždaryti"
+  },
+  "done": {
+    "message": "Atlikta"
+  },
+  "dismiss": {
+    "message": "Slėpti"
+  },
+  "back": {
+    "message": "Atgal"
+  },
+  "copyFailed": {
+    "message": "Kopijuoti nepavyko"
+  },
+  "copiedToClipboard": {
+    "message": "Nukopijuota į iškarpinę"
+  },
+  "errorExtensionUpdated": {
+    "message": "Plėtinys atnaujintas! Atnaujinkite puslapį."
+  },
+  "storageUnavailableError": {
+    "message": "Plėtinio saugykla nepasiekiama. Atnaujinkite puslapį."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Išjungta)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Atidarykite chatgpt.com, kad suaktyvintumėte)"
+  },
+  "menuSaveNote": {
+    "message": "Išsaugoti pasirinkimą kaip užrašą"
+  },
+  "menuSavePrompt": {
+    "message": "Išsaugoti pasirinkimą kaip užklausą"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Pasirinkimas išsaugotas kaip užrašas!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Pasirinkimas išsaugotas kaip užklausa!"
+  },
+  "btnSavePrompt": {
+    "message": "Išsaugoti užklausą"
+  },
+  "btnSavedPrompt": {
+    "message": "Išsaugota užklausa"
+  },
+  "btnSaveNote": {
+    "message": "Išsaugoti užrašą"
+  },
+  "btnSavedNote": {
+    "message": "Išsaugotas užrašas"
+  },
+  "btnSavedTitle": {
+    "message": "Jau yra ChatGPT Vault — spustelėkite norėdami redaguoti pavadinimą ar žymas"
+  },
+  "btnCopy": {
+    "message": "Kopijuoti"
+  },
+  "btnCopyTitle": {
+    "message": "Kopijuoti paprastą tekstą"
+  },
+  "btnCopyMarkdown": {
+    "message": "Kopijuoti Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Kopijuoti formatuotą Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Užklausa įterpta!"
+  },
+  "errorComposerNotFound": {
+    "message": "Nepavyko rasti ChatGPT įvesties lauko."
+  },
+  "toastNoteUpdated": {
+    "message": "Užrašas atnaujintas!"
+  },
+  "toastPromptUpdated": {
+    "message": "Užklausa atnaujinta!"
+  },
+  "errorUpdateNote": {
+    "message": "Klaida atnaujinant užrašą"
+  },
+  "errorUpdatePrompt": {
+    "message": "Klaida atnaujinant užklausą"
+  },
+  "errorEmptyPrompt": {
+    "message": "Negalima išsaugoti tuščios užklausos"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Jau išsaugota — redaguokite pavadinimą / žymas"
+  },
+  "toastPromptSaved": {
+    "message": "Užklausa išsaugota!"
+  },
+  "errorSavePrompt": {
+    "message": "Klaida išsaugant užklausą"
+  },
+  "errorEmptyNote": {
+    "message": "Negalima išsaugoti tuščio užrašo"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Užrašas išsaugotas kaip Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Klaida išsaugant užrašą"
+  },
+  "errorNoMessagesFound": {
+    "message": "Nerasta pranešimų, kuriuos būtų galima išsaugoti"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Šiame puslapyje pranešimų nerasta."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Pokalbis jau išsaugotas — redaguokite pavadinimą / žymas"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 pran.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Pokalbis išsaugotas ($1 pranešimų)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Klaida išsaugant visą pokalbį"
+  },
+  "toastCopiedPlain": {
+    "message": "Nukopijuota į iškarpinę!"
+  },
+  "errorCopyText": {
+    "message": "Klaida kopijuojant tekstą"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown nukopijuotas į iškarpinę!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Klaida kopijuojant Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Pavadinimas"
+  },
+  "toastLabelTags": {
+    "message": "Žymos (atskirtos kableliais)"
+  },
+  "toastPlaceholderTags": {
+    "message": "pvz., vadovas, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Įvesties laukas nerastas — užklausa nukopijuota į iškarpinę"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Užpildykite kintamuosius: \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Įveskite reikšmę kintamajam $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Įterpti užklausą"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Ieškoti išsaugotų užklausų pagal pavadinimą, turinį ar žymą..."
+  },
+  "paletteSaveThread": {
+    "message": "Išsaugoti pokalbį"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Išsaugoti visą pokalbį kaip Markdown užrašą"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Naršyti · Enter Įterpti · Esc Uždaryti"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Dar nėra išsaugotų užklausų. Spustelėkite \"Išsaugoti užklausą\" prie bet kurio pranešimo ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Atitinkančių užklausų nerasta."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Užklausos"
+  },
+  "fabTitle": {
+    "message": "Atidaryti ChatGPT Vault užklausų parinkiklį ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Užrašas ištrintas"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Nepavyko ištrinti užrašo"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Užklausa ištrinta"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Nepavyko ištrinti užklausos"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Nepavyko atnaujinti užrašo"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Nepavyko atnaujinti užklausos"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Nėra aktyvaus ChatGPT skirtuko — užklausa nukopijuota"
+  },
+  "popupNoticeInserted": {
+    "message": "Įterpta į ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Nukopijuota — atnaujinkite ChatGPT skirtuką, kad įterptumėte tiesiogiai"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Užpildyta užklausa nukopijuota!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault įjungta svetainėje ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault pristabdyta svetainėje ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Nepavyko atnaujinti plėtinio būsenos"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Pirmiausia atidarykite ChatGPT pokalbį"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Pokalbis išsaugotas!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Atnaujinkite ChatGPT skirtuką ir bandykite dar kartą"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Išsaugoti visą ChatGPT pokalbį kaip Markdown užrašą"
+  },
+  "headerExportImportTitle": {
+    "message": "Eksportuoti / importuoti saugyklą (JSON ir Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Išjungti ChatGPT Vault svetainėje ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Įjungti ChatGPT Vault svetainėje ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Įjungta — spustelėkite norėdami išjungti svetainėje ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Išjungta — spustelėkite norėdami įjungti svetainėje ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Pristabdyta svetainėje ChatGPT — puslapio mygtukai ir spartusis klavišas paslėpti."
+  },
+  "pausedBannerEnable": {
+    "message": "Įjungti"
+  },
+  "tabNotes": {
+    "message": "Užrašai"
+  },
+  "tabPrompts": {
+    "message": "Užklausos"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Ieškoti..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Ieškoti užrašų, turinio ar žymų..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Ieškoti užklausų, turinio ar žymų..."
+  },
+  "searchClearTitle": {
+    "message": "Išvalyti paiešką"
+  },
+  "sortTitle": {
+    "message": "Rūšiuoti elementus"
+  },
+  "sortPinnedNewest": {
+    "message": "Prisegti + Nauji"
+  },
+  "sortNewest": {
+    "message": "Naujausi"
+  },
+  "sortOldest": {
+    "message": "Seniausi"
+  },
+  "sortTitleAZ": {
+    "message": "Pavadinimas A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Visi"
+  },
+  "loadingVault": {
+    "message": "Įkeliama saugykla..."
+  },
+  "itemNoteUpdated": {
+    "message": "Užrašas atnaujintas"
+  },
+  "itemPromptUpdated": {
+    "message": "Užklausa atnaujinta"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown nukopijuotas į iškarpinę"
+  },
+  "itemUnknownDate": {
+    "message": "Nežinoma data"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Atitinkančių užrašų nerasta"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Atitinkančių užklausų nerasta"
+  },
+  "emptyNoNotes": {
+    "message": "Dar nėra išsaugotų užrašų"
+  },
+  "emptyNoPrompts": {
+    "message": "Dar nėra išsaugotų užklausų"
+  },
+  "emptyClearFilterHint": {
+    "message": "Pabandykite išvalyti paiešką arba žymų filtrą."
+  },
+  "emptyNotesHint": {
+    "message": "Spustelėkite \"Išsaugoti užrašą\" prie bet kurio asistento atsakymo ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Spustelėkite \"Išsaugoti užklausą\" prie bet kurio pranešimo ChatGPT arba dešiniuoju pelės mygtuku spustelėkite pažymėtą tekstą."
+  },
+  "editTitlePlaceholder": {
+    "message": "Pavadinimas"
+  },
+  "editContentPlaceholder": {
+    "message": "Turinys..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Prisegta"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Išsaugota kaip Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Šablono kintamieji: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Klausta:"
+  },
+  "showLess": {
+    "message": "Rodyti mažiau"
+  },
+  "showMore": {
+    "message": "Rodyti daugiau"
+  },
+  "tagRemoveTitle": {
+    "message": "Spustelėkite norėdami pašalinti žymą"
+  },
+  "tagAddPlaceholder": {
+    "message": "Pridėti žymų..."
+  },
+  "tagAddButton": {
+    "message": "Pridėti žymą"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Atidaryti šaltinio pokalbį"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Šaltinis"
+  },
+  "itemInsertTitle": {
+    "message": "Įterpti tiesiogiai į ChatGPT įvesties lauką"
+  },
+  "itemInsertLabel": {
+    "message": "Įterpti"
+  },
+  "itemUnpinTitle": {
+    "message": "Atsegti"
+  },
+  "itemPinTitle": {
+    "message": "Prisegti viršuje"
+  },
+  "itemCancelEditTitle": {
+    "message": "Atšaukti redagavimą"
+  },
+  "itemEditTitle": {
+    "message": "Redaguoti pavadinimą ir turinį"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Užpildyti kintamuosius ir kopijuoti"
+  },
+  "itemCopyTextTitle": {
+    "message": "Kopijuoti tekstą"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopijuoti kaip Markdown (su metaduomenimis)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md failas atsisiųstas"
+  },
+  "itemExportMdTitle": {
+    "message": "Eksportuoti kaip .md failą"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Ištrinti užrašą"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Ištrinti užklausą"
+  },
+  "varModalTitle": {
+    "message": "Užpildyti šablono kintamuosius"
+  },
+  "varModalPlaceholder": {
+    "message": "Įveskite $1..."
+  },
+  "varModalPreview": {
+    "message": "Peržiūra"
+  },
+  "varModalInsertBtn": {
+    "message": "Įterpti į ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Kopijuoti užpildytą užklausą"
+  },
+  "dataModalTitle": {
+    "message": "Eksportuoti / importuoti saugyklą"
+  },
+  "dataModalExportLabel": {
+    "message": "Eksportuoti ($1 užrašų, $2 užklausų)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Eksportuoti JSON atsarginę kopiją"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Eksportuoti viską (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Importuoti JSON atsarginę kopiją"
+  },
+  "dataModalImportMerge": {
+    "message": "Sujungti (išlaikyti esamus)"
+  },
+  "dataModalImportReplace": {
+    "message": "Pakeisti viską"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Pasirinkti JSON failą..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Eksportuota $1 užrašų ir $2 užklausų kaip JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Nepavyko eksportuoti JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Eksportuota $1 užrašų ir $2 užklausų kaip Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Nepavyko eksportuoti Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Sujungta! Saugykloje dabar yra $1 užrašų ir $2 užklausų."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Pakeista! Importuota $1 užrašų ir $2 užklausų."
+  },
+  "dataModalImportFailed": {
+    "message": "Nepavyko importuoti atsarginės kopijos failo."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Netinkamas atsarginės kopijos failas: tikėtasi JSON objekto."
+  },
+  "errorEmptyBackup": {
+    "message": "Atsarginės kopijos faile nėra galiojančių užrašų ar užklausų."
   }
 }

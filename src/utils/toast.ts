@@ -1,3 +1,5 @@
+import { isRtlLocale, t } from "./i18n";
+
 interface ToastOptions {
     type?: "success" | "error" | "info";
     duration?: number;
@@ -173,6 +175,9 @@ export function showToast(message: string, options: ToastOptions = {}) {
 
     const toast = document.createElement("div");
     toast.className = "cw-toast";
+    if (isRtlLocale()) {
+        toast.setAttribute("dir", "rtl");
+    }
 
     const {
         type = "success",
@@ -198,16 +203,16 @@ export function showToast(message: string, options: ToastOptions = {}) {
         htmlContent += `
             <div class="cw-toast-body">
                 <div class="cw-toast-input-group">
-                    <label class="cw-toast-label">Title</label>
+                    <label class="cw-toast-label">${escapeHtml(t("toastLabelTitle"))}</label>
                     <input type="text" class="cw-toast-input cw-title-input" value="${escapeHtml(defaultTitle)}">
                 </div>
                 <div class="cw-toast-input-group">
-                    <label class="cw-toast-label">Tags (comma separated)</label>
-                    <input type="text" class="cw-toast-input cw-tags-input" value="${escapeHtml(defaultTags.join(", "))}" placeholder="e.g. tutorial, python">
+                    <label class="cw-toast-label">${escapeHtml(t("toastLabelTags"))}</label>
+                    <input type="text" class="cw-toast-input cw-tags-input" value="${escapeHtml(defaultTags.join(", "))}" placeholder="${escapeHtml(t("toastPlaceholderTags"))}">
                 </div>
                 <div class="cw-toast-actions">
-                    <button type="button" class="cw-toast-btn-secondary cw-close-btn">Dismiss</button>
-                    <button type="button" class="cw-toast-btn cw-save-btn">Done</button>
+                    <button type="button" class="cw-toast-btn-secondary cw-close-btn">${escapeHtml(t("dismiss"))}</button>
+                    <button type="button" class="cw-toast-btn cw-save-btn">${escapeHtml(t("done"))}</button>
                 </div>
             </div>
         `;
@@ -257,7 +262,7 @@ export function showToast(message: string, options: ToastOptions = {}) {
         const closeBtn = toast.querySelector(".cw-close-btn") as HTMLButtonElement;
 
         const handleSave = () => {
-            const finalTitle = titleInput.value.trim() || defaultTitle || "Untitled";
+            const finalTitle = titleInput.value.trim() || defaultTitle || t("untitled");
             const tagsList = Array.from(
                 new Set(
                     tagsInput.value

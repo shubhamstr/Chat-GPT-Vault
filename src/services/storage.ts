@@ -1,5 +1,6 @@
 import type { ImportMode, NoteItem, PromptItem, SavedItem, VaultExportData, VaultKind } from "../types";
 import { computeContentHash } from "./templates";
+import { t } from "../utils/i18n";
 
 function isStorageAvailable(): boolean {
     return (
@@ -13,7 +14,7 @@ function normalizeItem(item: SavedItem): SavedItem {
     const content = typeof item.content === "string" ? item.content : "";
     return {
         ...item,
-        title: typeof item.title === "string" && item.title.trim() ? item.title : "Untitled",
+        title: typeof item.title === "string" && item.title.trim() ? item.title : t("untitled"),
         content,
         createdAt: typeof item.createdAt === "string" ? item.createdAt : new Date().toISOString(),
         chatUrl: typeof item.chatUrl === "string" ? item.chatUrl : "",
@@ -29,7 +30,7 @@ function normalizeItem(item: SavedItem): SavedItem {
 
 function assertStorage() {
     if (!isStorageAvailable()) {
-        throw new Error("Extension storage is unavailable. Please refresh the page.");
+        throw new Error(t("storageUnavailableError"));
     }
 }
 
@@ -142,7 +143,7 @@ export async function importVaultData(
 ): Promise<{ notesCount: number; promptsCount: number }> {
     assertStorage();
     if (!raw || typeof raw !== "object") {
-        throw new Error("Invalid backup file: expected a JSON object.");
+        throw new Error(t("errorInvalidBackupObject"));
     }
     const data = raw as Partial<VaultExportData>;
     const incomingNotes = Array.isArray(data.notes)
@@ -163,7 +164,7 @@ export async function importVaultData(
         : [];
 
     if (incomingNotes.length === 0 && incomingPrompts.length === 0) {
-        throw new Error("Backup file contains no valid notes or prompts.");
+        throw new Error(t("errorEmptyBackup"));
     }
 
     if (mode === "replace") {

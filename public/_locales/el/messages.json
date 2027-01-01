@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Διαχειριστείτε τις συνομιλίες στο ChatGPT σαν επαγγελματίας"
+  },
+  "untitled": {
+    "message": "Χωρίς τίτλο"
+  },
+  "cancel": {
+    "message": "Ακύρωση"
+  },
+  "save": {
+    "message": "Αποθήκευση"
+  },
+  "close": {
+    "message": "Κλείσιμο"
+  },
+  "done": {
+    "message": "Τέλος"
+  },
+  "dismiss": {
+    "message": "Απόρριψη"
+  },
+  "back": {
+    "message": "Πίσω"
+  },
+  "copyFailed": {
+    "message": "Αποτυχία αντιγραφής"
+  },
+  "copiedToClipboard": {
+    "message": "Αντιγράφηκε στο πρόχειρο"
+  },
+  "errorExtensionUpdated": {
+    "message": "Η επέκταση ενημερώθηκε! Παρακαλούμε ανανεώστε τη σελίδα."
+  },
+  "storageUnavailableError": {
+    "message": "Ο χώρος αποθήκευσης της επέκτασης δεν είναι διαθέσιμος. Ανανεώστε τη σελίδα."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Απενεργοποιημένο)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Ανοίξτε το chatgpt.com για ενεργοποίηση)"
+  },
+  "menuSaveNote": {
+    "message": "Αποθήκευση επιλογής ως Σημείωση"
+  },
+  "menuSavePrompt": {
+    "message": "Αποθήκευση επιλογής ως Προτροπή"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Η επιλογή αποθηκεύτηκε ως Σημείωση!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Η επιλογή αποθηκεύτηκε ως Προτροπή!"
+  },
+  "btnSavePrompt": {
+    "message": "Αποθήκευση Προτροπής"
+  },
+  "btnSavedPrompt": {
+    "message": "Αποθηκευμένη Προτροπή"
+  },
+  "btnSaveNote": {
+    "message": "Αποθήκευση Σημείωσης"
+  },
+  "btnSavedNote": {
+    "message": "Αποθηκευμένη Σημείωση"
+  },
+  "btnSavedTitle": {
+    "message": "Ήδη στο ChatGPT Vault — κλικ για επεξεργασία τίτλου ή ετικετών"
+  },
+  "btnCopy": {
+    "message": "Αντιγραφή"
+  },
+  "btnCopyTitle": {
+    "message": "Αντιγραφή απλού κειμένου"
+  },
+  "btnCopyMarkdown": {
+    "message": "Αντιγραφή Markdown"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Αντιγραφή μορφοποιημένου Markdown"
+  },
+  "toastPromptInserted": {
+    "message": "Η προτροπή εισήχθη!"
+  },
+  "errorComposerNotFound": {
+    "message": "Δεν βρέθηκε το πλαίσιο εισαγωγής του ChatGPT."
+  },
+  "toastNoteUpdated": {
+    "message": "Η σημείωση ενημερώθηκε!"
+  },
+  "toastPromptUpdated": {
+    "message": "Η προτροπή ενημερώθηκε!"
+  },
+  "errorUpdateNote": {
+    "message": "Σφάλμα ενημέρωσης σημείωσης"
+  },
+  "errorUpdatePrompt": {
+    "message": "Σφάλμα ενημέρωσης προτροπής"
+  },
+  "errorEmptyPrompt": {
+    "message": "Δεν είναι δυνατή η αποθήκευση κενής προτροπής"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Ήδη αποθηκευμένο — επεξεργασία τίτλου/ετικετών"
+  },
+  "toastPromptSaved": {
+    "message": "Η προτροπή αποθηκεύτηκε!"
+  },
+  "errorSavePrompt": {
+    "message": "Σφάλμα αποθήκευσης προτροπής"
+  },
+  "errorEmptyNote": {
+    "message": "Δεν είναι δυνατή η αποθήκευση κενής σημείωσης"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Η σημείωση αποθηκεύτηκε ως Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Σφάλμα αποθήκευσης σημείωσης"
+  },
+  "errorNoMessagesFound": {
+    "message": "Δεν βρέθηκαν μηνύματα για αποθήκευση"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Δεν βρέθηκαν μηνύματα σε αυτή τη σελίδα."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Η συνομιλία έχει ήδη αποθηκευτεί — επεξεργασία τίτλου/ετικετών"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 μην.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Η συνομιλία αποθηκεύτηκε ($1 μηνύματα)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Σφάλμα αποθήκευσης ολόκληρης της συνομιλίας"
+  },
+  "toastCopiedPlain": {
+    "message": "Αντιγράφηκε στο πρόχειρο!"
+  },
+  "errorCopyText": {
+    "message": "Σφάλμα αντιγραφής κειμένου"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Το Markdown αντιγράφηκε στο πρόχειρο!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Σφάλμα αντιγραφής Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Τίτλος"
+  },
+  "toastLabelTags": {
+    "message": "Ετικέτες (διαχωρισμένες με κόμμα)"
+  },
+  "toastPlaceholderTags": {
+    "message": "π.χ. οδηγός, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Δεν βρέθηκε το πεδίο σύνταξης — η προτροπή αντιγράφηκε"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Συμπλήρωση μεταβλητών για \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Εισαγάγετε τιμή για $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Εισαγωγή Προτροπής"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Αναζήτηση προτροπών με τίτλο, περιεχόμενο ή ετικέτα..."
+  },
+  "paletteSaveThread": {
+    "message": "Αποθήκευση Συνομιλίας"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Αποθήκευση ολόκληρης της συνομιλίας ως σημείωση Markdown"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Πλοήγηση · Enter Εισαγωγή · Esc Κλείσιμο"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Δεν υπάρχουν αποθηκευμένες προτροπές ακόμα. Κάντε κλικ στο \"Αποθήκευση Προτροπής\" σε οποιοδήποτε μήνυμα στο ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Δεν βρέθηκαν αντίστοιχες προτροπές."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 μεταβλ.}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 μεταβλ.}}"
+  },
+  "fabLabel": {
+    "message": "Προτροπές"
+  },
+  "fabTitle": {
+    "message": "Άνοιγμα επιλογέα προτροπών ChatGPT Vault ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Η σημείωση διαγράφηκε"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Αποτυχία διαγραφής σημείωσης"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Η προτροπή διαγράφηκε"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Αποτυχία διαγραφής προτροπής"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Αποτυχία ενημέρωσης σημείωσης"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Αποτυχία ενημέρωσης προτροπής"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Δεν υπάρχει ενεργή καρτέλα ChatGPT — η προτροπή αντιγράφηκε"
+  },
+  "popupNoticeInserted": {
+    "message": "Εισήχθη στο ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Αντιγράφηκε — ανανεώστε την καρτέλα ChatGPT για άμεση εισαγωγή"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Η συμπληρωμένη προτροπή αντιγράφηκε!"
+  },
+  "popupNoticeEnabled": {
+    "message": "Το ChatGPT Vault ενεργοποιήθηκε στο ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "Το ChatGPT Vault τέθηκε σε παύση στο ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Αποτυχία ενημέρωσης κατάστασης επέκτασης"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Ανοίξτε πρώτα μια συνομιλία στο ChatGPT"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Η συνομιλία αποθηκεύτηκε!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Ανανεώστε την καρτέλα ChatGPT και δοκιμάστε ξανά"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Αποθήκευση ολόκληρης της συνομιλίας ChatGPT ως σημείωση Markdown"
+  },
+  "headerExportImportTitle": {
+    "message": "Εξαγωγή / Εισαγωγή Vault (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "Απενεργοποίηση ChatGPT Vault στο ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "Ενεργοποίηση ChatGPT Vault στο ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Ενεργό — κλικ για απενεργοποίηση στο ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Απενεργοποιημένο — κλικ για ενεργοποίηση στο ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Σε παύση στο ChatGPT — τα κουμπιά σελίδας και η συντόμευση είναι κρυφά."
+  },
+  "pausedBannerEnable": {
+    "message": "Ενεργοποίηση"
+  },
+  "tabNotes": {
+    "message": "Σημειώσεις"
+  },
+  "tabPrompts": {
+    "message": "Προτροπές"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Αναζήτηση..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Αναζήτηση σημειώσεων, περιεχομένου ή ετικετών..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Αναζήτηση προτροπών, περιεχομένου ή ετικετών..."
+  },
+  "searchClearTitle": {
+    "message": "Εκκαθάριση αναζήτησης"
+  },
+  "sortTitle": {
+    "message": "Ταξινόμηση στοιχείων"
+  },
+  "sortPinnedNewest": {
+    "message": "Καρφιτσωμένα + Νέα"
+  },
+  "sortNewest": {
+    "message": "Νεότερα"
+  },
+  "sortOldest": {
+    "message": "Παλαιότερα"
+  },
+  "sortTitleAZ": {
+    "message": "Τίτλος Α–Ω"
+  },
+  "tagFilterAll": {
+    "message": "Όλα"
+  },
+  "loadingVault": {
+    "message": "Φόρτωση Vault..."
+  },
+  "itemNoteUpdated": {
+    "message": "Η σημείωση ενημερώθηκε"
+  },
+  "itemPromptUpdated": {
+    "message": "Η προτροπή ενημερώθηκε"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Το Markdown αντιγράφηκε στο πρόχειρο"
+  },
+  "itemUnknownDate": {
+    "message": "Άγνωστη ημερομηνία"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Δεν βρέθηκαν αντίστοιχες σημειώσεις"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Δεν βρέθηκαν αντίστοιχες προτροπές"
+  },
+  "emptyNoNotes": {
+    "message": "Δεν υπάρχουν αποθηκευμένες σημειώσεις ακόμα"
+  },
+  "emptyNoPrompts": {
+    "message": "Δεν υπάρχουν αποθηκευμένες προτροπές ακόμα"
+  },
+  "emptyClearFilterHint": {
+    "message": "Δοκιμάστε να εκκαθαρίσετε την αναζήτηση ή το φίλτρο ετικετών."
+  },
+  "emptyNotesHint": {
+    "message": "Κάντε κλικ στο \"Αποθήκευση Σημείωσης\" σε οποιαδήποτε απάντηση βοηθού στο ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Κάντε κλικ στο \"Αποθήκευση Προτροπής\" σε οποιοδήποτε μήνυμα στο ChatGPT ή κάντε δεξί κλικ στο επιλεγμένο κείμενο."
+  },
+  "editTitlePlaceholder": {
+    "message": "Τίτλος"
+  },
+  "editContentPlaceholder": {
+    "message": "Περιεχόμενο..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Καρφιτσωμένο"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Αποθηκευμένο ως Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Μεταβλητές προτύπου: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Ερώτηση:"
+  },
+  "showLess": {
+    "message": "Λιγότερα"
+  },
+  "showMore": {
+    "message": "Περισσότερα"
+  },
+  "tagRemoveTitle": {
+    "message": "Κλικ για αφαίρεση ετικέτας"
+  },
+  "tagAddPlaceholder": {
+    "message": "Προσθήκη ετικετών..."
+  },
+  "tagAddButton": {
+    "message": "Προσθήκη"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Άνοιγμα αρχικής συνομιλίας"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Πηγή"
+  },
+  "itemInsertTitle": {
+    "message": "Άμεση εισαγωγή στο πεδίο σύνταξης του ChatGPT"
+  },
+  "itemInsertLabel": {
+    "message": "Εισαγωγή"
+  },
+  "itemUnpinTitle": {
+    "message": "Ξεκαρφίτσωμα"
+  },
+  "itemPinTitle": {
+    "message": "Καρφίτσωμα στην κορυφή"
+  },
+  "itemCancelEditTitle": {
+    "message": "Ακύρωση επεξεργασίας"
+  },
+  "itemEditTitle": {
+    "message": "Επεξεργασία τίτλου και περιεχομένου"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Συμπλήρωση μεταβλητών & αντιγραφή"
+  },
+  "itemCopyTextTitle": {
+    "message": "Αντιγραφή κειμένου"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Αντιγραφή ως Markdown (με μεταδεδομένα)"
+  },
+  "itemDownloadedMd": {
+    "message": "Λήψη αρχείου .md"
+  },
+  "itemExportMdTitle": {
+    "message": "Εξαγωγή ως αρχείο .md"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Διαγραφή σημείωσης"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Διαγραφή προτροπής"
+  },
+  "varModalTitle": {
+    "message": "Συμπλήρωση Μεταβλητών Προτύπου"
+  },
+  "varModalPlaceholder": {
+    "message": "Εισαγάγετε $1..."
+  },
+  "varModalPreview": {
+    "message": "Προεπισκόπηση"
+  },
+  "varModalInsertBtn": {
+    "message": "Εισαγωγή στο ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Αντιγραφή Συμπληρωμένης Προτροπής"
+  },
+  "dataModalTitle": {
+    "message": "Εξαγωγή / Εισαγωγή Vault"
+  },
+  "dataModalExportLabel": {
+    "message": "Εξαγωγή ($1 σημειώσεις, $2 προτροπές)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "Εξαγωγή Αντιγράφου JSON"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Εξαγωγή Όλων (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "Εισαγωγή Αντιγράφου JSON"
+  },
+  "dataModalImportMerge": {
+    "message": "Συγχώνευση (διατήρηση υπαρχόντων)"
+  },
+  "dataModalImportReplace": {
+    "message": "Αντικατάσταση όλων"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Επιλογή αρχείου JSON..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "Εξήχθησαν $1 σημειώσεις & $2 προτροπές ως JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Αποτυχία εξαγωγής JSON."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "Εξήχθησαν $1 σημειώσεις & $2 προτροπές ως Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Αποτυχία εξαγωγής Markdown."
+  },
+  "dataModalMergedStatus": {
+    "message": "Συγχωνεύτηκε! Το Vault περιέχει πλέον $1 σημειώσεις & $2 προτροπές."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Αντικαταστάθηκε! Εισήχθησαν $1 σημειώσεις & $2 προτροπές."
+  },
+  "dataModalImportFailed": {
+    "message": "Αποτυχία εισαγωγής αρχείου αντιγράφου."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Μη έγκυρο αρχείο αντιγράφου: αναμενόταν αντικείμενο JSON."
+  },
+  "errorEmptyBackup": {
+    "message": "Το αρχείο αντιγράφου δεν περιέχει έγκυρες σημειώσεις ή προτροπές."
   }
 }

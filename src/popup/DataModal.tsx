@@ -2,6 +2,7 @@ import { useRef, useState } from "react";
 import type { ChangeEvent } from "react";
 import { exportVaultData, importVaultData } from "../services/storage";
 import { vaultToMarkdown } from "../services/markdown";
+import { t } from "../utils/i18n";
 import type { ImportMode, NoteItem, PromptItem } from "../types";
 
 interface DataModalProps {
@@ -43,12 +44,15 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
             );
             setStatus({
                 kind: "success",
-                text: `Exported ${data.notes.length} notes & ${data.prompts.length} prompts as JSON.`,
+                text: t("dataModalExportedJsonStatus", [
+                    String(data.notes.length),
+                    String(data.prompts.length),
+                ]),
             });
         } catch (err) {
             setStatus({
                 kind: "error",
-                text: err instanceof Error ? err.message : "Failed to export JSON.",
+                text: err instanceof Error ? err.message : t("dataModalExportJsonFailed"),
             });
         } finally {
             setBusy(false);
@@ -62,12 +66,15 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
             downloadFile(md, `chatgpt-vault-${dateStamp}.md`, "text/markdown;charset=utf-8");
             setStatus({
                 kind: "success",
-                text: `Exported ${notes.length} notes & ${prompts.length} prompts as Markdown.`,
+                text: t("dataModalExportedMdStatus", [
+                    String(notes.length),
+                    String(prompts.length),
+                ]),
             });
         } catch (err) {
             setStatus({
                 kind: "error",
-                text: err instanceof Error ? err.message : "Failed to export Markdown.",
+                text: err instanceof Error ? err.message : t("dataModalExportMdFailed"),
             });
         }
     };
@@ -84,14 +91,20 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
             const result = await importVaultData(parsed, importMode);
             const message =
                 importMode === "merge"
-                    ? `Merged! Vault now has ${result.notesCount} notes & ${result.promptsCount} prompts.`
-                    : `Replaced! Imported ${result.notesCount} notes & ${result.promptsCount} prompts.`;
+                    ? t("dataModalMergedStatus", [
+                          String(result.notesCount),
+                          String(result.promptsCount),
+                      ])
+                    : t("dataModalReplacedStatus", [
+                          String(result.notesCount),
+                          String(result.promptsCount),
+                      ]);
             setStatus({ kind: "success", text: message });
             onImported(message);
         } catch (err) {
             setStatus({
                 kind: "error",
-                text: err instanceof Error ? err.message : "Failed to import backup file.",
+                text: err instanceof Error ? err.message : t("dataModalImportFailed"),
             });
         } finally {
             setBusy(false);
@@ -105,15 +118,17 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
         <div className="modal-overlay" onClick={onClose}>
             <div className="modal-card" onClick={(e) => e.stopPropagation()}>
                 <div className="modal-header">
-                    <h3 className="modal-title">Export / Import Vault</h3>
-                    <button type="button" className="modal-close" onClick={onClose} title="Close">
+                    <h3 className="modal-title">{t("dataModalTitle")}</h3>
+                    <button type="button" className="modal-close" onClick={onClose} title={t("close")}>
                         &times;
                     </button>
                 </div>
 
                 <div className="modal-body">
                     <div className="data-section">
-                        <span className="var-label">Export ({notes.length} notes, {prompts.length} prompts)</span>
+                        <span className="var-label">
+                            {t("dataModalExportLabel", [String(notes.length), String(prompts.length)])}
+                        </span>
                         <div className="data-btn-row">
                             <button
                                 type="button"
@@ -121,7 +136,7 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
                                 disabled={busy}
                                 onClick={handleExportJson}
                             >
-                                Export JSON Backup
+                                {t("dataModalExportJsonBtn")}
                             </button>
                             <button
                                 type="button"
@@ -129,7 +144,7 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
                                 disabled={busy}
                                 onClick={handleExportMarkdown}
                             >
-                                Export All (.md)
+                                {t("dataModalExportMdBtn")}
                             </button>
                         </div>
                     </div>
@@ -137,7 +152,7 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
                     <div className="data-divider" />
 
                     <div className="data-section">
-                        <span className="var-label">Import JSON Backup</span>
+                        <span className="var-label">{t("dataModalImportLabel")}</span>
                         <div className="import-mode-row">
                             <label className="radio-pill">
                                 <input
@@ -146,7 +161,7 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
                                     checked={importMode === "merge"}
                                     onChange={() => setImportMode("merge")}
                                 />
-                                <span>Merge (keep existing)</span>
+                                <span>{t("dataModalImportMerge")}</span>
                             </label>
                             <label className="radio-pill">
                                 <input
@@ -155,7 +170,7 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
                                     checked={importMode === "replace"}
                                     onChange={() => setImportMode("replace")}
                                 />
-                                <span>Replace all</span>
+                                <span>{t("dataModalImportReplace")}</span>
                             </label>
                         </div>
 
@@ -172,7 +187,7 @@ export default function DataModal({ notes, prompts, onImported, onClose }: DataM
                             disabled={busy}
                             onClick={() => fileInputRef.current?.click()}
                         >
-                            Choose JSON File...
+                            {t("dataModalChooseFileBtn")}
                         </button>
                     </div>
 

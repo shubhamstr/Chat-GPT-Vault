@@ -4,6 +4,7 @@ import { insertTextIntoComposer } from "./chatExtractor";
 import { handleSaveFullThread } from "./injectButtons";
 import { copyText } from "../services/clipboard";
 import { showToast } from "../utils/toast";
+import { isRtlLocale, t } from "../utils/i18n";
 import type { PromptItem } from "../types";
 
 const PALETTE_STYLE_ID = "cw-command-palette-styles";
@@ -323,10 +324,10 @@ async function applyPromptText(text: string) {
     closeCommandPalette();
     const ok = insertTextIntoComposer(text);
     if (ok) {
-        showToast("Prompt inserted!", { type: "success", duration: 1800 });
+        showToast(t("toastPromptInserted"), { type: "success", duration: 1800 });
     } else {
         await copyText(text);
-        showToast("Composer not found — copied prompt instead", { type: "info", duration: 2500 });
+        showToast(t("toastComposerNotFoundCopied"), { type: "info", duration: 2500 });
     }
 }
 
@@ -345,7 +346,7 @@ function renderVariableStep(palette: HTMLElement, prompt: PromptItem, vars: stri
 
     const heading = document.createElement("h3");
     heading.className = "cw-palette-vars-title";
-    heading.textContent = `Fill variables for "${prompt.title}"`;
+    heading.textContent = t("paletteFillVarsTitle", [prompt.title]);
     body.appendChild(heading);
 
     const inputs = new Map<string, HTMLInputElement>();
@@ -360,7 +361,7 @@ function renderVariableStep(palette: HTMLElement, prompt: PromptItem, vars: stri
         const input = document.createElement("input");
         input.type = "text";
         input.className = "cw-palette-var-input";
-        input.placeholder = `Enter value for ${v}...`;
+        input.placeholder = t("paletteVarPlaceholder", [v]);
 
         inputs.set(v, input);
         group.appendChild(label);
@@ -374,7 +375,7 @@ function renderVariableStep(palette: HTMLElement, prompt: PromptItem, vars: stri
     const backBtn = document.createElement("button");
     backBtn.type = "button";
     backBtn.className = "cw-palette-btn";
-    backBtn.textContent = "Back";
+    backBtn.textContent = t("back");
     backBtn.addEventListener("click", () => {
         void openCommandPalette();
     });
@@ -382,7 +383,7 @@ function renderVariableStep(palette: HTMLElement, prompt: PromptItem, vars: stri
     const insertBtn = document.createElement("button");
     insertBtn.type = "button";
     insertBtn.className = "cw-palette-btn cw-palette-btn--primary";
-    insertBtn.textContent = "Insert Prompt";
+    insertBtn.textContent = t("paletteInsertPrompt");
 
     const submit = () => {
         const values: Record<string, string> = {};
@@ -430,7 +431,7 @@ export async function openCommandPalette(): Promise<void> {
     try {
         allPrompts = sortPrompts(await getPrompts());
     } catch {
-        showToast("Extension updated! Please refresh the page.", { type: "error" });
+        showToast(t("errorExtensionUpdated"), { type: "error" });
         return;
     }
 
@@ -440,6 +441,9 @@ export async function openCommandPalette(): Promise<void> {
     const overlay = document.createElement("div");
     overlay.className = OVERLAY_CLASS;
     overlay.setAttribute("data-markdown-copy", "exclude");
+    if (isRtlLocale()) {
+        overlay.setAttribute("dir", "rtl");
+    }
 
     const palette = document.createElement("div");
     palette.className = "cw-palette";
@@ -454,13 +458,13 @@ export async function openCommandPalette(): Promise<void> {
     const searchInput = document.createElement("input");
     searchInput.type = "text";
     searchInput.className = "cw-palette-search";
-    searchInput.placeholder = "Search saved prompts by title, content, or tag...";
+    searchInput.placeholder = t("paletteSearchPlaceholder");
 
     const saveThreadBtn = document.createElement("button");
     saveThreadBtn.type = "button";
     saveThreadBtn.className = "cw-palette-action-pill";
-    saveThreadBtn.textContent = "Save Thread";
-    saveThreadBtn.title = "Save entire conversation as a Markdown note";
+    saveThreadBtn.textContent = t("paletteSaveThread");
+    saveThreadBtn.title = t("paletteSaveThreadTitle");
     saveThreadBtn.addEventListener("click", () => {
         closeCommandPalette();
         void handleSaveFullThread();
@@ -477,7 +481,7 @@ export async function openCommandPalette(): Promise<void> {
 
     const footer = document.createElement("div");
     footer.className = "cw-palette-footer";
-    footer.textContent = "↑↓ Navigate · Enter Insert · Esc Close";
+    footer.textContent = t("paletteFooterHint");
     palette.appendChild(footer);
 
     const renderList = () => {
@@ -487,8 +491,8 @@ export async function openCommandPalette(): Promise<void> {
             empty.className = "cw-palette-empty";
             empty.textContent =
                 allPrompts.length === 0
-                    ? 'No prompts saved yet. Click "Save Prompt" on any message in ChatGPT.'
-                    : "No matching prompts found.";
+                    ? t("paletteEmptyNoPrompts")
+                    : t("paletteEmptyNoMatch");
             listEl.appendChild(empty);
             return;
         }
@@ -512,7 +516,10 @@ export async function openCommandPalette(): Promise<void> {
             if (vars.length > 0) {
                 const varBadge = document.createElement("span");
                 varBadge.className = "cw-palette-badge cw-palette-badge--var";
-                varBadge.textContent = `{{${vars.length} var${vars.length > 1 ? "s" : ""}}}`;
+                varBadge.textContent =
+                    vars.length > 1
+                        ? t("badgeVarPlural", [String(vars.length)])
+                        : t("badgeVarSingular", [String(vars.length)]);
                 badges.appendChild(varBadge);
             }
 
@@ -611,10 +618,10 @@ function injectFabTrigger() {
     fab.type = "button";
     fab.className = FAB_CLASS;
     fab.setAttribute("data-markdown-copy", "exclude");
-    fab.title = `Open ChatGPT Vault Prompt Picker (${shortcutLabel})`;
+    fab.title = t("fabTitle", [shortcutLabel]);
 
     const text = document.createElement("span");
-    text.textContent = "⚡ Prompts";
+    text.textContent = `⚡ ${t("fabLabel")}`;
 
     const kbd = document.createElement("kbd");
     kbd.textContent = shortcutLabel;

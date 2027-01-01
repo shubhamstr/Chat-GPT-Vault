@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "Beheer chats in ChatGPT als een pro"
+  },
+  "untitled": {
+    "message": "Naamloos"
+  },
+  "cancel": {
+    "message": "Annuleren"
+  },
+  "save": {
+    "message": "Opslaan"
+  },
+  "close": {
+    "message": "Sluiten"
+  },
+  "done": {
+    "message": "Gereed"
+  },
+  "dismiss": {
+    "message": "Sluiten"
+  },
+  "back": {
+    "message": "Terug"
+  },
+  "copyFailed": {
+    "message": "Kopiëren mislukt"
+  },
+  "copiedToClipboard": {
+    "message": "Gekopieerd naar klembord"
+  },
+  "errorExtensionUpdated": {
+    "message": "Extensie bijgewerkt! Vernieuw de pagina."
+  },
+  "storageUnavailableError": {
+    "message": "Extensieopslag is niet beschikbaar. Vernieuw de pagina."
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (Uitgeschakeld)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (Open chatgpt.com om te activeren)"
+  },
+  "menuSaveNote": {
+    "message": "Selectie opslaan als notitie"
+  },
+  "menuSavePrompt": {
+    "message": "Selectie opslaan als prompt"
+  },
+  "toastSelectionSavedNote": {
+    "message": "Selectie opgeslagen als notitie!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "Selectie opgeslagen als prompt!"
+  },
+  "btnSavePrompt": {
+    "message": "Prompt opslaan"
+  },
+  "btnSavedPrompt": {
+    "message": "Prompt opgeslagen"
+  },
+  "btnSaveNote": {
+    "message": "Notitie opslaan"
+  },
+  "btnSavedNote": {
+    "message": "Notitie opgeslagen"
+  },
+  "btnSavedTitle": {
+    "message": "Al in ChatGPT Vault — klik om titel of tags te bewerken"
+  },
+  "btnCopy": {
+    "message": "Kopiëren"
+  },
+  "btnCopyTitle": {
+    "message": "Platte tekst kopiëren"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown kopiëren"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "Opgemaakte Markdown kopiëren"
+  },
+  "toastPromptInserted": {
+    "message": "Prompt ingevoegd!"
+  },
+  "errorComposerNotFound": {
+    "message": "Kan het ChatGPT-invoerveld niet vinden."
+  },
+  "toastNoteUpdated": {
+    "message": "Notitie bijgewerkt!"
+  },
+  "toastPromptUpdated": {
+    "message": "Prompt bijgewerkt!"
+  },
+  "errorUpdateNote": {
+    "message": "Fout bij bijwerken van notitie"
+  },
+  "errorUpdatePrompt": {
+    "message": "Fout bij bijwerken van prompt"
+  },
+  "errorEmptyPrompt": {
+    "message": "Kan een lege prompt niet opslaan"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "Al opgeslagen — bewerk titel/tags"
+  },
+  "toastPromptSaved": {
+    "message": "Prompt opgeslagen!"
+  },
+  "errorSavePrompt": {
+    "message": "Fout bij opslaan van prompt"
+  },
+  "errorEmptyNote": {
+    "message": "Kan een lege notitie niet opslaan"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "Notitie opgeslagen als Markdown!"
+  },
+  "errorSaveNote": {
+    "message": "Fout bij opslaan van notitie"
+  },
+  "errorNoMessagesFound": {
+    "message": "Geen berichten gevonden om op te slaan"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "Geen berichten gevonden op deze pagina."
+  },
+  "toastThreadAlreadySaved": {
+    "message": "Gesprek al opgeslagen — bewerk titel/tags"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 ber.)"
+  },
+  "threadSavedWithCount": {
+    "message": "Gesprek opgeslagen ($1 berichten)!"
+  },
+  "errorSaveFullThread": {
+    "message": "Fout bij opslaan van volledig gesprek"
+  },
+  "toastCopiedPlain": {
+    "message": "Gekopieerd naar klembord!"
+  },
+  "errorCopyText": {
+    "message": "Fout bij kopiëren van tekst"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown gekopieerd naar klembord!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Fout bij kopiëren van Markdown"
+  },
+  "toastLabelTitle": {
+    "message": "Titel"
+  },
+  "toastLabelTags": {
+    "message": "Tags (komma-gescheiden)"
+  },
+  "toastPlaceholderTags": {
+    "message": "bijv. tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "Invoerveld niet gevonden — prompt gekopieerd"
+  },
+  "paletteFillVarsTitle": {
+    "message": "Variabelen invullen voor \"$1\""
+  },
+  "paletteVarPlaceholder": {
+    "message": "Voer waarde in voor $1..."
+  },
+  "paletteInsertPrompt": {
+    "message": "Prompt invoegen"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "Zoek opgeslagen prompts op titel, inhoud of tag..."
+  },
+  "paletteSaveThread": {
+    "message": "Gesprek opslaan"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "Hele gesprek opslaan als Markdown-notitie"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ Navigeren · Enter Invoegen · Esc Sluiten"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "Nog geen prompts opgeslagen. Klik op \"Prompt opslaan\" bij een bericht in ChatGPT."
+  },
+  "paletteEmptyNoMatch": {
+    "message": "Geen overeenkomende prompts gevonden."
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 var}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 vars}}"
+  },
+  "fabLabel": {
+    "message": "Prompts"
+  },
+  "fabTitle": {
+    "message": "ChatGPT Vault Prompt-kiezer openen ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "Notitie verwijderd"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "Verwijderen van notitie mislukt"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "Prompt verwijderd"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "Verwijderen van prompt mislukt"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "Bijwerken van notitie mislukt"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "Bijwerken van prompt mislukt"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "Geen actief ChatGPT-tabblad — prompt gekopieerd"
+  },
+  "popupNoticeInserted": {
+    "message": "Ingevoegd in ChatGPT!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "Gekopieerd — vernieuw het ChatGPT-tabblad om direct in te voegen"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "Ingevulde prompt gekopieerd!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault ingeschakeld op ChatGPT"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault gepauzeerd op ChatGPT"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "Bijwerken van extensiestatus mislukt"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "Open eerst een ChatGPT-gesprek"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "Gesprek opgeslagen!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "Vernieuw het ChatGPT-tabblad en probeer opnieuw"
+  },
+  "headerSaveThreadTitle": {
+    "message": "Hele ChatGPT-gesprek opslaan als Markdown-notitie"
+  },
+  "headerExportImportTitle": {
+    "message": "Vault exporteren / importeren (JSON & Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT Vault uitschakelen op ChatGPT"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT Vault inschakelen op ChatGPT"
+  },
+  "headerDisableTitle": {
+    "message": "Ingeschakeld — klik om uit te schakelen op ChatGPT"
+  },
+  "headerEnableTitle": {
+    "message": "Uitgeschakeld — klik om in te schakelen op ChatGPT"
+  },
+  "pausedBannerText": {
+    "message": "Gepauzeerd op ChatGPT — paginaknoppen & sneltoets zijn verborgen."
+  },
+  "pausedBannerEnable": {
+    "message": "Inschakelen"
+  },
+  "tabNotes": {
+    "message": "Notities"
+  },
+  "tabPrompts": {
+    "message": "Prompts"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "Zoeken..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "Zoek notities, inhoud of tags..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "Zoek prompts, inhoud of tags..."
+  },
+  "searchClearTitle": {
+    "message": "Zoekopdracht wissen"
+  },
+  "sortTitle": {
+    "message": "Items sorteren"
+  },
+  "sortPinnedNewest": {
+    "message": "Vastgezet + Nieuw"
+  },
+  "sortNewest": {
+    "message": "Nieuwste"
+  },
+  "sortOldest": {
+    "message": "Oudste"
+  },
+  "sortTitleAZ": {
+    "message": "Titel A–Z"
+  },
+  "tagFilterAll": {
+    "message": "Alles"
+  },
+  "loadingVault": {
+    "message": "Vault laden..."
+  },
+  "itemNoteUpdated": {
+    "message": "Notitie bijgewerkt"
+  },
+  "itemPromptUpdated": {
+    "message": "Prompt bijgewerkt"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown gekopieerd naar klembord"
+  },
+  "itemUnknownDate": {
+    "message": "Onbekende datum"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "Geen overeenkomende notities gevonden"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "Geen overeenkomende prompts gevonden"
+  },
+  "emptyNoNotes": {
+    "message": "Nog geen notities opgeslagen"
+  },
+  "emptyNoPrompts": {
+    "message": "Nog geen prompts opgeslagen"
+  },
+  "emptyClearFilterHint": {
+    "message": "Probeer je zoekopdracht of tagfilter te wissen."
+  },
+  "emptyNotesHint": {
+    "message": "Klik op \"Notitie opslaan\" bij een antwoord van de assistent in ChatGPT."
+  },
+  "emptyPromptsHint": {
+    "message": "Klik op \"Prompt opslaan\" bij een bericht in ChatGPT of rechtsklik op geselecteerde tekst."
+  },
+  "editTitlePlaceholder": {
+    "message": "Titel"
+  },
+  "editContentPlaceholder": {
+    "message": "Inhoud..."
+  },
+  "pinIndicatorTitle": {
+    "message": "Vastgezet"
+  },
+  "badgeMarkdownTitle": {
+    "message": "Opgeslagen als Markdown"
+  },
+  "badgeVarsTitle": {
+    "message": "Sjabloonvariabelen: $1"
+  },
+  "sourcePromptAsked": {
+    "message": "Gevraagd:"
+  },
+  "showLess": {
+    "message": "Minder tonen"
+  },
+  "showMore": {
+    "message": "Meer tonen"
+  },
+  "tagRemoveTitle": {
+    "message": "Klik om tag te verwijderen"
+  },
+  "tagAddPlaceholder": {
+    "message": "Tag(s) toevoegen..."
+  },
+  "tagAddButton": {
+    "message": "Tag toevoegen"
+  },
+  "itemSourceLinkTitle": {
+    "message": "Bronchat openen"
+  },
+  "itemSourceLinkLabel": {
+    "message": "Bron"
+  },
+  "itemInsertTitle": {
+    "message": "Direct invoegen in ChatGPT-invoerveld"
+  },
+  "itemInsertLabel": {
+    "message": "Invoegen"
+  },
+  "itemUnpinTitle": {
+    "message": "Losmaken"
+  },
+  "itemPinTitle": {
+    "message": "Bovenaan vastzetten"
+  },
+  "itemCancelEditTitle": {
+    "message": "Bewerken annuleren"
+  },
+  "itemEditTitle": {
+    "message": "Titel & inhoud bewerken"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "Variabelen invullen & kopiëren"
+  },
+  "itemCopyTextTitle": {
+    "message": "Tekst kopiëren"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "Kopiëren als Markdown (met metadata)"
+  },
+  "itemDownloadedMd": {
+    "message": ".md-bestand gedownload"
+  },
+  "itemExportMdTitle": {
+    "message": "Exporteren als .md-bestand"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "Notitie verwijderen"
+  },
+  "itemDeletePromptTitle": {
+    "message": "Prompt verwijderen"
+  },
+  "varModalTitle": {
+    "message": "Sjabloonvariabelen invullen"
+  },
+  "varModalPlaceholder": {
+    "message": "Voer $1 in..."
+  },
+  "varModalPreview": {
+    "message": "Voorbeeld"
+  },
+  "varModalInsertBtn": {
+    "message": "Invoegen in ChatGPT"
+  },
+  "varModalCopyBtn": {
+    "message": "Ingevulde prompt kopiëren"
+  },
+  "dataModalTitle": {
+    "message": "Vault exporteren / importeren"
+  },
+  "dataModalExportLabel": {
+    "message": "Exporteren ($1 notities, $2 prompts)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON-back-up exporteren"
+  },
+  "dataModalExportMdBtn": {
+    "message": "Alles exporteren (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON-back-up importeren"
+  },
+  "dataModalImportMerge": {
+    "message": "Samenvoegen (bestaande behouden)"
+  },
+  "dataModalImportReplace": {
+    "message": "Alles vervangen"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "Kies JSON-bestand..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 notities & $2 prompts geëxporteerd als JSON."
+  },
+  "dataModalExportJsonFailed": {
+    "message": "Exporteren als JSON mislukt."
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 notities & $2 prompts geëxporteerd als Markdown."
+  },
+  "dataModalExportMdFailed": {
+    "message": "Exporteren als Markdown mislukt."
+  },
+  "dataModalMergedStatus": {
+    "message": "Samengevoegd! Vault bevat nu $1 notities & $2 prompts."
+  },
+  "dataModalReplacedStatus": {
+    "message": "Vervangen! $1 notities & $2 prompts geïmporteerd."
+  },
+  "dataModalImportFailed": {
+    "message": "Importeren van back-upbestand mislukt."
+  },
+  "errorInvalidBackupObject": {
+    "message": "Ongeldig back-upbestand: JSON-object verwacht."
+  },
+  "errorEmptyBackup": {
+    "message": "Back-upbestand bevat geen geldige notities of prompts."
   }
 }

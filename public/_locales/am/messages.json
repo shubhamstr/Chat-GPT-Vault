@@ -4,5 +4,491 @@
   },
   "extensionDescription": {
     "message": "በChatGPT ውስጥ ውይይቶችን እንደ ባለሙያ ያስተዳድሩ"
+  },
+  "untitled": {
+    "message": "ርዕስ የሌለው"
+  },
+  "cancel": {
+    "message": "ሰርዝ"
+  },
+  "save": {
+    "message": "አስቀምጥ"
+  },
+  "close": {
+    "message": "ዝጋ"
+  },
+  "done": {
+    "message": "ተከናውኗል"
+  },
+  "dismiss": {
+    "message": "አሰናብት"
+  },
+  "back": {
+    "message": "ተመለስ"
+  },
+  "copyFailed": {
+    "message": "መቅዳት አልተሳካም"
+  },
+  "copiedToClipboard": {
+    "message": "ወደ ክሊፕቦርድ ተቀድቷል"
+  },
+  "errorExtensionUpdated": {
+    "message": "ኤክስቴንሽኑ ተዘምኗል! እባክዎ ገጹን ያድሱ።"
+  },
+  "storageUnavailableError": {
+    "message": "የኤክስቴንሽን ማከማቻ አይገኝም። እባክዎ ገጹን ያድሱ።"
+  },
+  "actionTitleDisabled": {
+    "message": "ChatGPT Vault (ተሰናክሏል)"
+  },
+  "actionTitleInactive": {
+    "message": "ChatGPT Vault (ለማንቃት chatgpt.com ን ይክፈቱ)"
+  },
+  "menuSaveNote": {
+    "message": "ምርጫውን እንደ ማስታወሻ አስቀምጥ"
+  },
+  "menuSavePrompt": {
+    "message": "ምርጫውን እንደ ፕሮምፕት አስቀምጥ"
+  },
+  "toastSelectionSavedNote": {
+    "message": "ምርጫው እንደ ማስታወሻ ተቀምጧል!"
+  },
+  "toastSelectionSavedPrompt": {
+    "message": "ምርጫው እንደ ፕሮምፕት ተቀምጧል!"
+  },
+  "btnSavePrompt": {
+    "message": "ፕሮምፕት አስቀምጥ"
+  },
+  "btnSavedPrompt": {
+    "message": "ፕሮምፕት ተቀምጧል"
+  },
+  "btnSaveNote": {
+    "message": "ማስታወሻ አስቀምጥ"
+  },
+  "btnSavedNote": {
+    "message": "ማስታወሻ ተቀምጧል"
+  },
+  "btnSavedTitle": {
+    "message": "ቀድሞውኑ በChatGPT Vault ውስጥ አለ — ርዕስ ወይም መለያዎችን ለማርትዕ ጠቅ ያድርጉ"
+  },
+  "btnCopy": {
+    "message": "ቅዳ"
+  },
+  "btnCopyTitle": {
+    "message": "ተራ ጽሑፍ ቅዳ"
+  },
+  "btnCopyMarkdown": {
+    "message": "Markdown ቅዳ"
+  },
+  "btnCopyMarkdownTitle": {
+    "message": "ቅርጸት ያለው Markdown ቅዳ"
+  },
+  "toastPromptInserted": {
+    "message": "ፕሮምፕት ገብቷል!"
+  },
+  "errorComposerNotFound": {
+    "message": "የChatGPT መጻፊያ ሳጥን ማግኘት አልተቻለም።"
+  },
+  "toastNoteUpdated": {
+    "message": "ማስታወሻ ተዘምኗል!"
+  },
+  "toastPromptUpdated": {
+    "message": "ፕሮምፕት ተዘምኗል!"
+  },
+  "errorUpdateNote": {
+    "message": "ማስታወሻ በማዘመን ላይ ስህተት ተፈጥሯል"
+  },
+  "errorUpdatePrompt": {
+    "message": "ፕሮምፕት በማዘመን ላይ ስህተት ተፈጥሯል"
+  },
+  "errorEmptyPrompt": {
+    "message": "ባዶ ፕሮምፕት ማስቀመጥ አይቻልም"
+  },
+  "toastAlreadySavedEdit": {
+    "message": "ቀድሞ ተቀምጧል — ርዕስ/መለያዎችን ያርትዑ"
+  },
+  "toastPromptSaved": {
+    "message": "ፕሮምፕት ተቀምጧል!"
+  },
+  "errorSavePrompt": {
+    "message": "ፕሮምፕት በማስቀመጥ ላይ ስህተት ተፈጥሯል"
+  },
+  "errorEmptyNote": {
+    "message": "ባዶ ማስታወሻ ማስቀመጥ አይቻልም"
+  },
+  "toastNoteSavedMarkdown": {
+    "message": "ማስታወሻ እንደ Markdown ተቀምጧል!"
+  },
+  "errorSaveNote": {
+    "message": "ማስታወሻ በማስቀመጥ ላይ ስህተት ተፈጥሯል"
+  },
+  "errorNoMessagesFound": {
+    "message": "ለማስቀመጥ ምንም መልዕክቶች አልተገኙም"
+  },
+  "errorNoMessagesOnPage": {
+    "message": "በዚህ ገጽ ላይ ምንም መልዕክቶች አልተገኙም።"
+  },
+  "toastThreadAlreadySaved": {
+    "message": "ውይይቱ ቀድሞ ተቀምጧል — ርዕስ/መለያዎችን ያርትዑ"
+  },
+  "threadTitleWithCount": {
+    "message": "$1 ($2 መልዕክቶች)"
+  },
+  "threadSavedWithCount": {
+    "message": "ውይይቱ ተቀምጧል ($1 መልዕክቶች)!"
+  },
+  "errorSaveFullThread": {
+    "message": "ሙሉ ውይይቱን በማስቀመጥ ላይ ስህተት ተፈጥሯል"
+  },
+  "toastCopiedPlain": {
+    "message": "ወደ ክሊፕቦርድ ተቀድቷል!"
+  },
+  "errorCopyText": {
+    "message": "ጽሑፍ በመቅዳት ላይ ስህተት ተፈጥሯል"
+  },
+  "toastCopiedMarkdown": {
+    "message": "Markdown ወደ ክሊፕቦርድ ተቀድቷል!"
+  },
+  "errorCopyMarkdown": {
+    "message": "Markdown በመቅዳት ላይ ስህተት ተፈጥሯል"
+  },
+  "toastLabelTitle": {
+    "message": "ርዕስ"
+  },
+  "toastLabelTags": {
+    "message": "መለያዎች (በኮማ የተለዩ)"
+  },
+  "toastPlaceholderTags": {
+    "message": "ለምሳሌ tutorial, python"
+  },
+  "toastComposerNotFoundCopied": {
+    "message": "መጻፊያው አልተገኘም — በምትኩ ፕሮምፕቱ ተቀድቷል"
+  },
+  "paletteFillVarsTitle": {
+    "message": "ለ\"$1\" ተለዋዋጮችን ይሙሉ"
+  },
+  "paletteVarPlaceholder": {
+    "message": "ለ$1 እሴት ያስገቡ..."
+  },
+  "paletteInsertPrompt": {
+    "message": "ፕሮምፕት አስገባ"
+  },
+  "paletteSearchPlaceholder": {
+    "message": "የተቀመጡ ፕሮምፕቶችን በርዕስ፣ ይዘት ወይም መለያ ይፈልጉ..."
+  },
+  "paletteSaveThread": {
+    "message": "ውይይት አስቀምጥ"
+  },
+  "paletteSaveThreadTitle": {
+    "message": "ሙሉ ውይይቱን እንደ Markdown ማስታወሻ አስቀምጥ"
+  },
+  "paletteFooterHint": {
+    "message": "↑↓ ያስሱ · Enter ያስገቡ · Esc ይዝጉ"
+  },
+  "paletteEmptyNoPrompts": {
+    "message": "እስካሁን ምንም ፕሮምፕቶች አልተቀመጡም። በChatGPT ውስጥ በማንኛውም መልዕክት ላይ \"ፕሮምፕት አስቀምጥ\" ን ጠቅ ያድርጉ።"
+  },
+  "paletteEmptyNoMatch": {
+    "message": "ምንም የሚዛመዱ ፕሮምፕቶች አልተገኙም።"
+  },
+  "badgeVarSingular": {
+    "message": "{{$1 ተለዋዋጭ}}"
+  },
+  "badgeVarPlural": {
+    "message": "{{$1 ተለዋዋጮች}}"
+  },
+  "fabLabel": {
+    "message": "ፕሮምፕቶች"
+  },
+  "fabTitle": {
+    "message": "የChatGPT Vault ፕሮምፕት መምረጫን ክፈት ($1)"
+  },
+  "popupNoticeNoteDeleted": {
+    "message": "ማስታወሻ ተሰርዟል"
+  },
+  "popupNoticeDeleteNoteFailed": {
+    "message": "ማስታወሻን መሰረዝ አልተሳካም"
+  },
+  "popupNoticePromptDeleted": {
+    "message": "ፕሮምፕት ተሰርዟል"
+  },
+  "popupNoticeDeletePromptFailed": {
+    "message": "ፕሮምፕትን መሰረዝ አልተሳካም"
+  },
+  "popupNoticeUpdateNoteFailed": {
+    "message": "ማስታወሻን ማዘመን አልተሳካም"
+  },
+  "popupNoticeUpdatePromptFailed": {
+    "message": "ፕሮምፕትን ማዘመን አልተሳካም"
+  },
+  "popupNoticeNoActiveTabCopied": {
+    "message": "ንቁ የChatGPT ትር የለም — በምትኩ ፕሮምፕቱ ተቀድቷል"
+  },
+  "popupNoticeInserted": {
+    "message": "ወደ ChatGPT ገብቷል!"
+  },
+  "popupNoticeCopiedRefreshTab": {
+    "message": "በምትኩ ተቀድቷል — በቀጥታ ለማስገባት የChatGPT ትርን ያድሱ"
+  },
+  "popupNoticeCopiedFilledPrompt": {
+    "message": "የተሞላው ፕሮምፕት ተቀድቷል!"
+  },
+  "popupNoticeEnabled": {
+    "message": "ChatGPT Vault በChatGPT ላይ ነቅቷል"
+  },
+  "popupNoticePaused": {
+    "message": "ChatGPT Vault በChatGPT ላይ ቆሟል"
+  },
+  "popupNoticeToggleFailed": {
+    "message": "የኤክስቴንሽን ሁኔታን ማዘመን አልተሳካም"
+  },
+  "popupNoticeOpenChatFirst": {
+    "message": "በመጀመሪያ የChatGPT ውይይት ይክፈቱ"
+  },
+  "popupNoticeThreadSaved": {
+    "message": "ውይይት ተቀምጧል!"
+  },
+  "popupNoticeRefreshAndRetry": {
+    "message": "የChatGPT ትርን ያድሱ እና እንደገና ይሞክሩ"
+  },
+  "headerSaveThreadTitle": {
+    "message": "ሙሉ የChatGPT ውይይቱን እንደ Markdown ማስታወሻ አስቀምጥ"
+  },
+  "headerExportImportTitle": {
+    "message": "Vault ወደ ውጭ ላክ / አስገባ (JSON እና Markdown)"
+  },
+  "headerDisableAria": {
+    "message": "ChatGPT Vault ን በChatGPT ላይ አሰናክል"
+  },
+  "headerEnableAria": {
+    "message": "ChatGPT Vault ን በChatGPT ላይ አንቃ"
+  },
+  "headerDisableTitle": {
+    "message": "ነቅቷል — በChatGPT ላይ ለማሰናከል ጠቅ ያድርጉ"
+  },
+  "headerEnableTitle": {
+    "message": "ተሰናክሏል — በChatGPT ላይ ለማንቃት ጠቅ ያድርጉ"
+  },
+  "pausedBannerText": {
+    "message": "በChatGPT ላይ ቆሟል — የገጽ አዝራሮች እና አቋራጭ ተደብቀዋል።"
+  },
+  "pausedBannerEnable": {
+    "message": "አንቃ"
+  },
+  "tabNotes": {
+    "message": "ማስታወሻዎች"
+  },
+  "tabPrompts": {
+    "message": "ፕሮምፕቶች"
+  },
+  "searchDefaultPlaceholder": {
+    "message": "ፈልግ..."
+  },
+  "searchNotesPlaceholder": {
+    "message": "ማስታወሻዎችን፣ ይዘትን ወይም መለያዎችን ፈልግ..."
+  },
+  "searchPromptsPlaceholder": {
+    "message": "ፕሮምፕቶችን፣ ይዘትን ወይም መለያዎችን ፈልግ..."
+  },
+  "searchClearTitle": {
+    "message": "ፍለጋን አጽዳ"
+  },
+  "sortTitle": {
+    "message": "ንጥሎችን ደርድር"
+  },
+  "sortPinnedNewest": {
+    "message": "የተሰኩ + አዲስ"
+  },
+  "sortNewest": {
+    "message": "አዲሱ"
+  },
+  "sortOldest": {
+    "message": "አሮጌው"
+  },
+  "sortTitleAZ": {
+    "message": "ርዕስ A–Z"
+  },
+  "tagFilterAll": {
+    "message": "ሁሉም"
+  },
+  "loadingVault": {
+    "message": "Vault በመጫን ላይ..."
+  },
+  "itemNoteUpdated": {
+    "message": "ማስታወሻ ተዘምኗል"
+  },
+  "itemPromptUpdated": {
+    "message": "ፕሮምፕት ተዘምኗል"
+  },
+  "itemCopiedMarkdown": {
+    "message": "Markdown ወደ ክሊፕቦርድ ተቀድቷል"
+  },
+  "itemUnknownDate": {
+    "message": "ያልታወቀ ቀን"
+  },
+  "emptyNoMatchingNotes": {
+    "message": "ምንም የሚዛመዱ ማስታወሻዎች አልተገኙም"
+  },
+  "emptyNoMatchingPrompts": {
+    "message": "ምንም የሚዛመዱ ፕሮምፕቶች አልተገኙም"
+  },
+  "emptyNoNotes": {
+    "message": "እስካሁን ምንም ማስታወሻዎች አልተቀመጡም"
+  },
+  "emptyNoPrompts": {
+    "message": "እስካሁን ምንም ፕሮምፕቶች አልተቀመጡም"
+  },
+  "emptyClearFilterHint": {
+    "message": "ፍለጋዎን ወይም የመለያ ማጣሪያውን ለማጽዳት ይሞክሩ።"
+  },
+  "emptyNotesHint": {
+    "message": "በChatGPT ውስጥ በማንኛውም የረዳት መልስ ላይ \"ማስታወሻ አስቀምጥ\" ን ጠቅ ያድርጉ።"
+  },
+  "emptyPromptsHint": {
+    "message": "በChatGPT ውስጥ በማንኛውም መልዕክት ላይ \"ፕሮምፕት አስቀምጥ\" ን ጠቅ ያድርጉ፣ ወይም የተመረጠውን ጽሑፍ በቀኝ ጠቅ ያድርጉ።"
+  },
+  "editTitlePlaceholder": {
+    "message": "ርዕስ"
+  },
+  "editContentPlaceholder": {
+    "message": "ይዘት..."
+  },
+  "pinIndicatorTitle": {
+    "message": "የተሰካ"
+  },
+  "badgeMarkdownTitle": {
+    "message": "እንደ Markdown ተቀምጧል"
+  },
+  "badgeVarsTitle": {
+    "message": "የአብነት ተለዋዋጮች፡ $1"
+  },
+  "sourcePromptAsked": {
+    "message": "የተጠየቀው፡"
+  },
+  "showLess": {
+    "message": "በትንሹ አሳይ"
+  },
+  "showMore": {
+    "message": "ተጨማሪ አሳይ"
+  },
+  "tagRemoveTitle": {
+    "message": "መለያን ለማስወገድ ጠቅ ያድርጉ"
+  },
+  "tagAddPlaceholder": {
+    "message": "መለያ(ዎች) ያክሉ..."
+  },
+  "tagAddButton": {
+    "message": "መለያ አክል"
+  },
+  "itemSourceLinkTitle": {
+    "message": "ምንጭ ውይይት ክፈት"
+  },
+  "itemSourceLinkLabel": {
+    "message": "ምንጭ"
+  },
+  "itemInsertTitle": {
+    "message": "በቀጥታ ወደ ChatGPT መጻፊያ አስገባ"
+  },
+  "itemInsertLabel": {
+    "message": "አስገባ"
+  },
+  "itemUnpinTitle": {
+    "message": "ንቀል"
+  },
+  "itemPinTitle": {
+    "message": "ወደ ላይ ስካ"
+  },
+  "itemCancelEditTitle": {
+    "message": "አርትዖትን ሰርዝ"
+  },
+  "itemEditTitle": {
+    "message": "ርዕስ እና ይዘት አርትዕ"
+  },
+  "itemFillVarsCopyTitle": {
+    "message": "ተለዋዋጮችን ሙላ እና ቅዳ"
+  },
+  "itemCopyTextTitle": {
+    "message": "ጽሑፍ ቅዳ"
+  },
+  "itemCopyMdMetaTitle": {
+    "message": "እንደ Markdown ቅዳ (ከሜታዳታ ጋር)"
+  },
+  "itemDownloadedMd": {
+    "message": "የ.md ፋይል ወርዷል"
+  },
+  "itemExportMdTitle": {
+    "message": "እንደ .md ፋይል ላክ"
+  },
+  "itemDeleteNoteTitle": {
+    "message": "ማስታወሻ ሰርዝ"
+  },
+  "itemDeletePromptTitle": {
+    "message": "ፕሮምፕት ሰርዝ"
+  },
+  "varModalTitle": {
+    "message": "የአብነት ተለዋዋጮችን ሙላ"
+  },
+  "varModalPlaceholder": {
+    "message": "$1 ያስገቡ..."
+  },
+  "varModalPreview": {
+    "message": "ቅድመ-እይታ"
+  },
+  "varModalInsertBtn": {
+    "message": "ወደ ChatGPT አስገባ"
+  },
+  "varModalCopyBtn": {
+    "message": "የተሞላውን ፕሮምፕት ቅዳ"
+  },
+  "dataModalTitle": {
+    "message": "Vault ወደ ውጭ ላክ / አስገባ"
+  },
+  "dataModalExportLabel": {
+    "message": "ወደ ውጭ ላክ ($1 ማስታወሻዎች፣ $2 ፕሮምፕቶች)"
+  },
+  "dataModalExportJsonBtn": {
+    "message": "JSON ምትኬ ላክ"
+  },
+  "dataModalExportMdBtn": {
+    "message": "ሁሉንም ላክ (.md)"
+  },
+  "dataModalImportLabel": {
+    "message": "JSON ምትኬ አስገባ"
+  },
+  "dataModalImportMerge": {
+    "message": "አዋህድ (ያሉትን አቆይ)"
+  },
+  "dataModalImportReplace": {
+    "message": "ሁሉንም ተካ"
+  },
+  "dataModalChooseFileBtn": {
+    "message": "የJSON ፋይል ምረጥ..."
+  },
+  "dataModalExportedJsonStatus": {
+    "message": "$1 ማስታወሻዎች እና $2 ፕሮምፕቶች እንደ JSON ተልከዋል።"
+  },
+  "dataModalExportJsonFailed": {
+    "message": "JSON መላክ አልተሳካም።"
+  },
+  "dataModalExportedMdStatus": {
+    "message": "$1 ማስታወሻዎች እና $2 ፕሮምፕቶች እንደ Markdown ተልከዋል።"
+  },
+  "dataModalExportMdFailed": {
+    "message": "Markdown መላክ አልተሳካም።"
+  },
+  "dataModalMergedStatus": {
+    "message": "ተዋህዷል! Vault አሁን $1 ማስታወሻዎች እና $2 ፕሮምፕቶች አሉት።"
+  },
+  "dataModalReplacedStatus": {
+    "message": "ተተክቷል! $1 ማስታወሻዎች እና $2 ፕሮምፕቶች ገብተዋል።"
+  },
+  "dataModalImportFailed": {
+    "message": "የምትኬ ፋይሉን ማስገባት አልተሳካም።"
+  },
+  "errorInvalidBackupObject": {
+    "message": "ልክ ያልሆነ የምትኬ ፋይል፡ የJSON ነገር ይጠበቃል።"
+  },
+  "errorEmptyBackup": {
+    "message": "የምትኬ ፋይሉ ምንም ትክክለኛ ማስታወሻዎች ወይም ፕሮምፕቶች አልያዘም።"
   }
 }
